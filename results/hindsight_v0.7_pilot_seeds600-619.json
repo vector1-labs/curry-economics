@@ -1,0 +1,254 @@
+{
+ "seeds": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605,
+  606,
+  607,
+  608,
+  609,
+  610,
+  611,
+  612,
+  613,
+  614,
+  615,
+  616,
+  617,
+  618,
+  619
+ ],
+ "fractions": [
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "layouts": {
+  "clustered": {
+   "amoeba_hindsight": {
+    "recall_mean": [
+     0.113,
+     0.342,
+     0.535,
+     0.832,
+     0.975,
+     0.998
+    ],
+    "false_findings_mean": [
+     1.05,
+     0,
+     0.05,
+     0,
+     0.2,
+     0
+    ]
+   },
+   "amoeba_learned": {
+    "recall_mean": [
+     0.13,
+     0.292,
+     0.552,
+     0.78,
+     0.94,
+     0.998
+    ],
+    "false_findings_mean": [
+     1.4,
+     0.1,
+     0.05,
+     0,
+     0,
+     0
+    ]
+   },
+   "walker_learned": {
+    "recall_mean": [
+     0.122,
+     0.26,
+     0.382,
+     0.65,
+     0.877,
+     0.998
+    ],
+    "false_findings_mean": [
+     1.8,
+     0.2,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "uniform_learned": {
+    "recall_mean": [
+     0.103,
+     0.263,
+     0.45,
+     0.668,
+     0.905,
+     0.998
+    ],
+    "false_findings_mean": [
+     0.55,
+     0.2,
+     0.15,
+     0,
+     0,
+     0
+    ]
+   },
+   "hindsight_minus_amoeba_learned_at_30%": {
+    "mean": -0.017,
+    "se": 0.039,
+    "ahead": 9,
+    "behind": 8
+   },
+   "hindsight_minus_amoeba_learned_at_50%": {
+    "mean": 0.052,
+    "se": 0.057,
+    "ahead": 10,
+    "behind": 6
+   },
+   "hindsight_minus_walker_learned_at_30%": {
+    "mean": 0.153,
+    "se": 0.052,
+    "ahead": 16,
+    "behind": 4
+   },
+   "hindsight_minus_walker_learned_at_50%": {
+    "mean": 0.182,
+    "se": 0.034,
+    "ahead": 16,
+    "behind": 2
+   },
+   "hindsight_minus_uniform_learned_at_30%": {
+    "mean": 0.085,
+    "se": 0.05,
+    "ahead": 11,
+    "behind": 6
+   },
+   "hindsight_minus_uniform_learned_at_50%": {
+    "mean": 0.163,
+    "se": 0.048,
+    "ahead": 15,
+    "behind": 5
+   }
+  },
+  "scattered": {
+   "amoeba_hindsight": {
+    "recall_mean": [
+     0.108,
+     0.262,
+     0.417,
+     0.633,
+     0.88,
+     0.997
+    ],
+    "false_findings_mean": [
+     1.15,
+     0.1,
+     0.25,
+     0.1,
+     0.05,
+     0
+    ]
+   },
+   "amoeba_learned": {
+    "recall_mean": [
+     0.113,
+     0.282,
+     0.422,
+     0.647,
+     0.86,
+     0.997
+    ],
+    "false_findings_mean": [
+     0.95,
+     0.1,
+     0.15,
+     0,
+     0,
+     0
+    ]
+   },
+   "walker_learned": {
+    "recall_mean": [
+     0.08,
+     0.237,
+     0.392,
+     0.603,
+     0.848,
+     0.997
+    ],
+    "false_findings_mean": [
+     1.4,
+     0.05,
+     0.3,
+     0.05,
+     0,
+     0
+    ]
+   },
+   "uniform_learned": {
+    "recall_mean": [
+     0.133,
+     0.285,
+     0.445,
+     0.688,
+     0.875,
+     0.997
+    ],
+    "false_findings_mean": [
+     0.45,
+     0.2,
+     0.15,
+     0,
+     0,
+     0
+    ]
+   },
+   "hindsight_minus_amoeba_learned_at_30%": {
+    "mean": -0.005,
+    "se": 0.03,
+    "ahead": 8,
+    "behind": 12
+   },
+   "hindsight_minus_amoeba_learned_at_50%": {
+    "mean": -0.013,
+    "se": 0.02,
+    "ahead": 6,
+    "behind": 10
+   },
+   "hindsight_minus_walker_learned_at_30%": {
+    "mean": 0.025,
+    "se": 0.026,
+    "ahead": 11,
+    "behind": 6
+   },
+   "hindsight_minus_walker_learned_at_50%": {
+    "mean": 0.03,
+    "se": 0.029,
+    "ahead": 11,
+    "behind": 5
+   },
+   "hindsight_minus_uniform_learned_at_30%": {
+    "mean": -0.028,
+    "se": 0.034,
+    "ahead": 7,
+    "behind": 12
+   },
+   "hindsight_minus_uniform_learned_at_50%": {
+    "mean": -0.055,
+    "se": 0.023,
+    "ahead": 6,
+    "behind": 12
+   }
+  }
+ }
+}

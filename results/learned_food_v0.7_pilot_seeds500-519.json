@@ -1,0 +1,482 @@
+{
+ "seeds": [
+  500,
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518,
+  519
+ ],
+ "fractions": [
+  0.05,
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "mix": {
+  "cheap_edge": 12,
+  "cheap_path": 10,
+  "conflict": 8
+ },
+ "layouts": {
+  "clustered": {
+   "amoeba_learned": {
+    "recall_mean": [
+     0.053,
+     0.16,
+     0.298,
+     0.457,
+     0.687,
+     0.892,
+     0.998
+    ],
+    "recall_sd": [
+     0.067,
+     0.141,
+     0.191,
+     0.191,
+     0.191,
+     0.127,
+     0.007
+    ],
+    "false_findings_mean": [
+     2.7,
+     1.3,
+     0,
+     0.05,
+     0.05,
+     0.15,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.604,
+     "cheap_path": 0.43,
+     "conflict": 0.269
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.995,
+     "conflict": 1.0
+    }
+   },
+   "walker_learned": {
+    "recall_mean": [
+     0.05,
+     0.135,
+     0.287,
+     0.423,
+     0.7,
+     0.933,
+     0.998
+    ],
+    "recall_sd": [
+     0.069,
+     0.125,
+     0.146,
+     0.212,
+     0.198,
+     0.045,
+     0.007
+    ],
+    "false_findings_mean": [
+     2.35,
+     1.1,
+     0,
+     0.2,
+     0.35,
+     0.1,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.571,
+     "cheap_path": 0.37,
+     "conflict": 0.269
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.995,
+     "conflict": 1.0
+    }
+   },
+   "bfs_learned": {
+    "recall_mean": [
+     0.018,
+     0.078,
+     0.182,
+     0.29,
+     0.607,
+     0.833,
+     0.998
+    ],
+    "recall_sd": [
+     0.037,
+     0.085,
+     0.129,
+     0.161,
+     0.203,
+     0.156,
+     0.007
+    ],
+    "false_findings_mean": [
+     3.1,
+     2.1,
+     0.1,
+     0.1,
+     0.05,
+     0,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.421,
+     "cheap_path": 0.23,
+     "conflict": 0.169
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.995,
+     "conflict": 1.0
+    }
+   },
+   "uniform_learned": {
+    "recall_mean": [
+     0.048,
+     0.102,
+     0.242,
+     0.412,
+     0.632,
+     0.875,
+     0.998
+    ],
+    "recall_sd": [
+     0.048,
+     0.071,
+     0.103,
+     0.1,
+     0.088,
+     0.066,
+     0.007
+    ],
+    "false_findings_mean": [
+     2.65,
+     1.35,
+     0.4,
+     0.45,
+     0.2,
+     0,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.496,
+     "cheap_path": 0.435,
+     "conflict": 0.256
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.995,
+     "conflict": 1.0
+    }
+   },
+   "amoeba_told": {
+    "recall_mean": [
+     0.047,
+     0.117,
+     0.21,
+     0.26,
+     0.353,
+     0.395,
+     0.4
+    ],
+    "recall_sd": [
+     0.058,
+     0.117,
+     0.139,
+     0.119,
+     0.085,
+     0.022,
+     0.0
+    ],
+    "false_findings_mean": [
+     0,
+     0,
+     0.15,
+     0,
+     0.15,
+     0,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.65,
+     "cheap_path": 0.0,
+     "conflict": 0.0
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.0,
+     "conflict": 0.0
+    }
+   },
+   "amoeba_learned_minus_walker_learned_at_30pct": {
+    "mean": 0.033,
+    "se": 0.065,
+    "seeds_ahead": 11,
+    "seeds_behind": 9
+   },
+   "amoeba_learned_minus_bfs_learned_at_30pct": {
+    "mean": 0.167,
+    "se": 0.052,
+    "seeds_ahead": 12,
+    "seeds_behind": 7
+   },
+   "amoeba_learned_minus_uniform_learned_at_30pct": {
+    "mean": 0.045,
+    "se": 0.049,
+    "seeds_ahead": 13,
+    "seeds_behind": 7
+   },
+   "amoeba_learned_minus_amoeba_told_at_30pct": {
+    "mean": 0.197,
+    "se": 0.039,
+    "seeds_ahead": 19,
+    "seeds_behind": 1
+   }
+  },
+  "scattered": {
+   "amoeba_learned": {
+    "recall_mean": [
+     0.033,
+     0.092,
+     0.238,
+     0.388,
+     0.63,
+     0.852,
+     1.0
+    ],
+    "recall_sd": [
+     0.032,
+     0.053,
+     0.087,
+     0.091,
+     0.123,
+     0.08,
+     0.0
+    ],
+    "false_findings_mean": [
+     2.95,
+     1.25,
+     0.3,
+     0.2,
+     0.15,
+     0.15,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.467,
+     "cheap_path": 0.365,
+     "conflict": 0.3
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 1.0,
+     "conflict": 1.0
+    }
+   },
+   "walker_learned": {
+    "recall_mean": [
+     0.032,
+     0.083,
+     0.237,
+     0.385,
+     0.603,
+     0.842,
+     1.0
+    ],
+    "recall_sd": [
+     0.03,
+     0.056,
+     0.079,
+     0.089,
+     0.108,
+     0.071,
+     0.0
+    ],
+    "false_findings_mean": [
+     3.2,
+     2.05,
+     0,
+     0.15,
+     0.05,
+     0.05,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.463,
+     "cheap_path": 0.375,
+     "conflict": 0.281
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 1.0,
+     "conflict": 1.0
+    }
+   },
+   "bfs_learned": {
+    "recall_mean": [
+     0.037,
+     0.085,
+     0.195,
+     0.328,
+     0.548,
+     0.803,
+     1.0
+    ],
+    "recall_sd": [
+     0.034,
+     0.037,
+     0.054,
+     0.102,
+     0.115,
+     0.083,
+     0.0
+    ],
+    "false_findings_mean": [
+     3.05,
+     2.3,
+     0,
+     0.1,
+     0.05,
+     0,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.421,
+     "cheap_path": 0.27,
+     "conflict": 0.263
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 1.0,
+     "conflict": 1.0
+    }
+   },
+   "uniform_learned": {
+    "recall_mean": [
+     0.05,
+     0.142,
+     0.285,
+     0.472,
+     0.715,
+     0.888,
+     1.0
+    ],
+    "recall_sd": [
+     0.041,
+     0.067,
+     0.091,
+     0.083,
+     0.095,
+     0.055,
+     0.0
+    ],
+    "false_findings_mean": [
+     2.2,
+     1,
+     0.35,
+     0.45,
+     0.2,
+     0,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.554,
+     "cheap_path": 0.47,
+     "conflict": 0.35
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 1.0,
+     "conflict": 1.0
+    }
+   },
+   "amoeba_told": {
+    "recall_mean": [
+     0.03,
+     0.07,
+     0.127,
+     0.2,
+     0.29,
+     0.368,
+     0.4
+    ],
+    "recall_sd": [
+     0.03,
+     0.039,
+     0.061,
+     0.057,
+     0.042,
+     0.025,
+     0.0
+    ],
+    "false_findings_mean": [
+     0.1,
+     0,
+     0.1,
+     0,
+     0,
+     0.1,
+     0.1
+    ],
+    "by_type_at_30pct": {
+     "cheap_edge": 0.5,
+     "cheap_path": 0.0,
+     "conflict": 0.0
+    },
+    "by_type_at_100pct": {
+     "cheap_edge": 1.0,
+     "cheap_path": 0.0,
+     "conflict": 0.0
+    }
+   },
+   "amoeba_learned_minus_walker_learned_at_30pct": {
+    "mean": 0.003,
+    "se": 0.027,
+    "seeds_ahead": 9,
+    "seeds_behind": 9
+   },
+   "amoeba_learned_minus_bfs_learned_at_30pct": {
+    "mean": 0.06,
+    "se": 0.024,
+    "seeds_ahead": 15,
+    "seeds_behind": 5
+   },
+   "amoeba_learned_minus_uniform_learned_at_30pct": {
+    "mean": -0.083,
+    "se": 0.027,
+    "seeds_ahead": 5,
+    "seeds_behind": 13
+   },
+   "amoeba_learned_minus_amoeba_told_at_30pct": {
+    "mean": 0.188,
+    "se": 0.018,
+    "seeds_ahead": 20,
+    "seeds_behind": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "bids": 7004,
+ "firms": 120,
+ "firms_with_5_or_more_bids": 74,
+ "contracts": 3754,
+ "collusive_bids": 632,
+ "share_of_bids_that_are_collusive": 0.0902,
+ "convicted_firms": [
+  "COORSBROTHERS",
+  "H.MEYER",
+  "LOUISTRAUTH"
+ ],
+ "organization_settings": {
+  "findings": 418,
+  "kinds_of_finding": {
+   "bid edge": 281,
+   "win edge": 137
+  },
+  "share_of_findings_touching_a_collusive_bid": 0.0957,
+  "share_of_collusive_bid_and_win_edges_found": 0.0471,
+  "rank_of_convicted_firms_by_findings_per_bid": {
+   "COORSBROTHERS": 27,
+   "H.MEYER": 30,
+   "LOUISTRAUTH": 37
+  }
+ },
+ "ledger_settings": {
+  "findings": 459,
+  "kinds_of_finding": {
+   "bid edge": 288,
+   "win edge": 171
+  },
+  "share_of_findings_touching_a_collusive_bid": 0.0392,
+  "share_of_collusive_bid_and_win_edges_found": 0.0212,
+  "rank_of_convicted_firms_by_findings_per_bid": {
+   "COORSBROTHERS": 37,
+   "H.MEYER": 39,
+   "LOUISTRAUTH": 43
+  }
+ },
+ "rival_rankings": {
+  "number_of_bids": {
+   "COORSBROTHERS": 15,
+   "H.MEYER": 6,
+   "LOUISTRAUTH": 7
+  },
+  "win_rate": {
+   "COORSBROTHERS": 70,
+   "H.MEYER": 32,
+   "LOUISTRAUTH": 62
+  },
+  "mean_price": {
+   "COORSBROTHERS": 21,
+   "H.MEYER": 48,
+   "LOUISTRAUTH": 51
+  }
+ }
+}

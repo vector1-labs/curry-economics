@@ -1,0 +1,113 @@
+{
+ "share": 0.25,
+ "pay_per_worker": 82895,
+ "household_spending_per_person": 56549,
+ "displaced_workers_m": 32.2,
+ "cases": {
+  "central": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 0.5,
+    "rho": 0.5,
+    "omega": 0.8
+   },
+   "price_gain_per_person": 1898,
+   "stake_that_holds_ratio": 0.206,
+   "dividend_per_person_at_that_stake": 7600,
+   "dividend_per_person_at_full_stake": 36827,
+   "stake_that_makes_displaced_whole": 2.2,
+   "groups": {
+    "displaced, no new work": {
+     "people_m": 16.1,
+     "change_no_stake": -80997,
+     "change_with_stake": -73397
+    },
+    "displaced, new work": {
+     "people_m": 16.1,
+     "change_no_stake": -14681,
+     "change_with_stake": -7081
+    },
+    "worker not displaced": {
+     "people_m": 122.3,
+     "change_no_stake": 1898,
+     "change_with_stake": 9498
+    },
+    "not in work": {
+     "people_m": 177.3,
+     "change_no_stake": 1898,
+     "change_with_stake": 9498
+    }
+   }
+  },
+  "harsh": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 0.0,
+    "rho": 0.0,
+    "omega": 0.8
+   },
+   "price_gain_per_person": 0,
+   "stake_that_holds_ratio": 0.24,
+   "dividend_per_person_at_that_stake": 9519,
+   "dividend_per_person_at_full_stake": 39643,
+   "stake_that_makes_displaced_whole": 2.09,
+   "groups": {
+    "displaced, no new work": {
+     "people_m": 32.2,
+     "change_no_stake": -82895,
+     "change_with_stake": -73377
+    },
+    "displaced, new work": {
+     "people_m": 0.0,
+     "change_no_stake": -16579,
+     "change_with_stake": -7060
+    },
+    "worker not displaced": {
+     "people_m": 122.3,
+     "change_no_stake": 0,
+     "change_with_stake": 9519
+    },
+    "not in work": {
+     "people_m": 177.3,
+     "change_no_stake": 0,
+     "change_with_stake": 9519
+    }
+   }
+  },
+  "kind": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 1.0,
+    "rho": 1.0,
+    "omega": 1.0
+   },
+   "price_gain_per_person": 3797,
+   "stake_that_holds_ratio": 0.167,
+   "dividend_per_person_at_that_stake": 5681,
+   "dividend_per_person_at_full_stake": 34011,
+   "stake_that_makes_displaced_whole": 2.33,
+   "groups": {
+    "displaced, no new work": {
+     "people_m": 0.0,
+     "change_no_stake": -79099,
+     "change_with_stake": -73418
+    },
+    "displaced, new work": {
+     "people_m": 32.2,
+     "change_no_stake": 3797,
+     "change_with_stake": 9477
+    },
+    "worker not displaced": {
+     "people_m": 122.3,
+     "change_no_stake": 3797,
+     "change_with_stake": 9477
+    },
+    "not in work": {
+     "people_m": 177.3,
+     "change_no_stake": 3797,
+     "change_with_stake": 9477
+    }
+   }
+  }
+ }
+}

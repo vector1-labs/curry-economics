@@ -1,0 +1,38 @@
+{
+ "rule": "operating result as share of revenue, scaled 1 to 10 as for sectors; no dependence adjustment; unpriced inputs flagged, not valued",
+ "labs": [
+  {
+   "lab": "OpenAI",
+   "period": "Q2 2026",
+   "revenue_bn": 6.7,
+   "operating_result_bn": -12.3,
+   "rating": 1,
+   "basis": "press-reported, unaudited"
+  },
+  {
+   "lab": "Anthropic",
+   "period": "first nine months of 2026",
+   "revenue_bn": 33.2,
+   "operating_result_bn": -1.26,
+   "rating": 4,
+   "basis": "IPO filing via secondary compilations; nine-month figures unaudited"
+  },
+  {
+   "lab": "xAI",
+   "period": "Q1 2026",
+   "revenue_bn": 0.818,
+   "operating_result_bn": -2.47,
+   "rating": 1,
+   "basis": "SpaceX filing via press"
+  }
+ ],
+ "sources": [
+  "https://explodingtopics.com/blog/anthropic-revenue",
+  "https://quashbugs.com/blog/anthropic-statistics-funding-valuation-revenue",
+  "https://bloggersideas.io/blog/openai-revenue",
+  "https://aifundingtracker.com/is-openai-losing-money/",
+  "https://finance.yahoo.com/markets/stocks/articles/financials-look-reckless-lifting-xai-000608351.html",
+  "https://www.troveo.ai/resources/ai-training-data-statistics",
+  "https://lawfold.com/ai-training-data-copyright-violation-lawsuit-2026/"
+ ]
+}

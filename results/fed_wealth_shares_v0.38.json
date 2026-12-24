@@ -1,0 +1,13 @@
+{
+ "quarter": "2026:Q3",
+ "corporate_equities_bottom90": 0.116,
+ "corporate_equities_top1": 0.468,
+ "unincorporated_business_bottom90": 0.192,
+ "unincorporated_top1": 0.499,
+ "real_estate_bottom90": 0.598,
+ "db_pension_bottom90": 0.625,
+ "dc_pension_bottom90": 0.427,
+ "net_worth_bottom90": 0.324,
+ "net_worth_top1": 0.29,
+ "source": "Federal Reserve Distributional Financial Accounts, dfa-networth-levels.csv"
+}

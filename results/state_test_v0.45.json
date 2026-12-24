@@ -1,0 +1,259 @@
+{
+ "year": "2023",
+ "n": 51,
+ "bar": "support if rho >= 0.30 and p < 0.05; against if rho <= 0",
+ "main": {
+  "rho": -0.248,
+  "p": 0.0796
+ },
+ "three_measure": {
+  "rho": -0.239,
+  "p": 0.0916
+ },
+ "partial_output": {
+  "rho": 0.024,
+  "p": 0.8671
+ },
+ "without_DE_DC": {
+  "rho": -0.332,
+  "p": 0.0196
+ },
+ "each": {
+  "le": {
+   "rho": -0.186,
+   "p": 0.1919
+  },
+  "pov": {
+   "rho": 0.134,
+   "p": 0.3487
+  },
+  "inc": {
+   "rho": -0.319,
+   "p": 0.0224
+  },
+  "rent": {
+   "rho": 0.04,
+   "p": 0.7792
+  },
+  "gdp_pc": {
+   "rho": -0.41,
+   "p": 0.0028
+  }
+ },
+ "output_vs_composite": {
+  "rho": 0.645,
+  "p": 0.0
+ },
+ "ratio_range": [
+  0.596,
+  0.723
+ ],
+ "ratio_sd": 0.0206,
+ "states": {
+  "Alabama": {
+   "curry": 0.6988,
+   "comp4": -1.023
+  },
+  "Alaska": {
+   "curry": 0.6966,
+   "comp4": 0.124
+  },
+  "Arizona": {
+   "curry": 0.6845,
+   "comp4": -0.708
+  },
+  "Arkansas": {
+   "curry": 0.6952,
+   "comp4": -0.682
+  },
+  "California": {
+   "curry": 0.6947,
+   "comp4": -0.123
+  },
+  "Colorado": {
+   "curry": 0.6867,
+   "comp4": 0.421
+  },
+  "Connecticut": {
+   "curry": 0.6581,
+   "comp4": 0.805
+  },
+  "Delaware": {
+   "curry": 0.5959,
+   "comp4": -0.074
+  },
+  "District of Columbia": {
+   "curry": 0.7227,
+   "comp4": 0.833
+  },
+  "Florida": {
+   "curry": 0.6848,
+   "comp4": -0.926
+  },
+  "Georgia": {
+   "curry": 0.6691,
+   "comp4": -0.837
+  },
+  "Hawaii": {
+   "curry": 0.7101,
+   "comp4": -0.056
+  },
+  "Idaho": {
+   "curry": 0.6927,
+   "comp4": 0.099
+  },
+  "Illinois": {
+   "curry": 0.6762,
+   "comp4": 0.397
+  },
+  "Indiana": {
+   "curry": 0.6882,
+   "comp4": -0.09
+  },
+  "Iowa": {
+   "curry": 0.6716,
+   "comp4": 0.681
+  },
+  "Kansas": {
+   "curry": 0.6853,
+   "comp4": 0.472
+  },
+  "Kentucky": {
+   "curry": 0.6988,
+   "comp4": -0.949
+  },
+  "Louisiana": {
+   "curry": 0.674,
+   "comp4": -1.727
+  },
+  "Maine": {
+   "curry": 0.6959,
+   "comp4": 0.228
+  },
+  "Maryland": {
+   "curry": 0.7116,
+   "comp4": 0.164
+  },
+  "Massachusetts": {
+   "curry": 0.678,
+   "comp4": 0.725
+  },
+  "Michigan": {
+   "curry": 0.6963,
+   "comp4": -0.376
+  },
+  "Minnesota": {
+   "curry": 0.6828,
+   "comp4": 0.78
+  },
+  "Mississippi": {
+   "curry": 0.7027,
+   "comp4": -1.595
+  },
+  "Missouri": {
+   "curry": 0.685,
+   "comp4": 0.095
+  },
+  "Montana": {
+   "curry": 0.6873,
+   "comp4": 0.328
+  },
+  "Nebraska": {
+   "curry": 0.6441,
+   "comp4": 0.956
+  },
+  "Nevada": {
+   "curry": 0.683,
+   "comp4": -0.817
+  },
+  "New Hampshire": {
+   "curry": 0.687,
+   "comp4": 0.655
+  },
+  "New Jersey": {
+   "curry": 0.6929,
+   "comp4": 0.512
+  },
+  "New Mexico": {
+   "curry": 0.7112,
+   "comp4": -1.163
+  },
+  "New York": {
+   "curry": 0.6525,
+   "comp4": 0.326
+  },
+  "North Carolina": {
+   "curry": 0.6809,
+   "comp4": -0.506
+  },
+  "North Dakota": {
+   "curry": 0.6755,
+   "comp4": 1.2
+  },
+  "Ohio": {
+   "curry": 0.6714,
+   "comp4": -0.117
+  },
+  "Oklahoma": {
+   "curry": 0.6931,
+   "comp4": -0.582
+  },
+  "Oregon": {
+   "curry": 0.7105,
+   "comp4": -0.188
+  },
+  "Pennsylvania": {
+   "curry": 0.6895,
+   "comp4": 0.102
+  },
+  "Rhode Island": {
+   "curry": 0.6908,
+   "comp4": 0.366
+  },
+  "South Carolina": {
+   "curry": 0.7026,
+   "comp4": -0.782
+  },
+  "South Dakota": {
+   "curry": 0.6435,
+   "comp4": 1.045
+  },
+  "Tennessee": {
+   "curry": 0.6803,
+   "comp4": -0.368
+  },
+  "Texas": {
+   "curry": 0.6704,
+   "comp4": -0.424
+  },
+  "Utah": {
+   "curry": 0.6768,
+   "comp4": 0.583
+  },
+  "Vermont": {
+   "curry": 0.7001,
+   "comp4": 0.617
+  },
+  "Virginia": {
+   "curry": 0.6956,
+   "comp4": 0.394
+  },
+  "Washington": {
+   "curry": 0.6978,
+   "comp4": 0.46
+  },
+  "West Virginia": {
+   "curry": 0.6969,
+   "comp4": -1.02
+  },
+  "Wisconsin": {
+   "curry": 0.694,
+   "comp4": 0.68
+  },
+  "Wyoming": {
+   "curry": 0.694,
+   "comp4": 1.088
+  }
+ },
+ "verdict": "against"
+}

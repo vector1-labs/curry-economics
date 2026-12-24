@@ -1,0 +1,2343 @@
+{
+ "year": 2023,
+ "note": "Rebuilt by experiments/build_inputs.py from the raw BEA tables; owners' gain copied from the file in use",
+ "nodes": [
+  {
+   "id": "111CA",
+   "name": "Farms",
+   "short": "Farms",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 37.803,
+    "T": 3.344,
+    "OI": 122.281,
+    "R": 2.486,
+    "ps": 1.0,
+    "G": 1.26
+   },
+   "L": {
+    "wag": 37.8,
+    "tx": 3.34,
+    "sur": 181.93,
+    "K": 798.51,
+    "dep": 59.64,
+    "norm": 47.91,
+    "exc": 74.37,
+    "inv": 62.13,
+    "reinv": 2.49
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.817,
+    "b": 0.19,
+    "why": "food; farm runoff and emissions",
+    "nd": 0.904,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "113FF",
+   "name": "Forestry, fishing, and related activities",
+   "short": "Forestry and fishing",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 34.2,
+    "T": 2.605,
+    "OI": 6.508,
+    "R": 0.0,
+    "ps": 0.9882,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 34.2,
+    "tx": 2.6,
+    "sur": 15.28,
+    "K": 92.42,
+    "dep": 8.77,
+    "norm": 5.54,
+    "exc": 0.96,
+    "inv": 7.4,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "timber and fish; depletion",
+    "nd": 0.846
+   }
+  },
+  {
+   "id": "211",
+   "name": "Oil and gas extraction",
+   "short": "Oil and gas extraction",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 16.306,
+    "T": 49.787,
+    "OI": 53.738,
+    "R": 0.0,
+    "ps": 0.7755,
+    "G": 96.55
+   },
+   "L": {
+    "wag": 16.31,
+    "tx": 49.79,
+    "sur": 164.57,
+    "K": 1537.25,
+    "dep": 110.84,
+    "norm": 92.24,
+    "exc": -38.5,
+    "inv": 108.04,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "energy; climate and air pollution",
+    "nd": 0.788
+   }
+  },
+  {
+   "id": "212",
+   "name": "Mining, except oil and gas",
+   "short": "Mining",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 15.275,
+    "T": 7.714,
+    "OI": 19.717,
+    "R": 1.6528,
+    "ps": 0.9692,
+    "G": 44.11
+   },
+   "L": {
+    "wag": 15.28,
+    "tx": 7.71,
+    "sur": 39.0,
+    "K": 301.07,
+    "dep": 19.29,
+    "norm": 18.06,
+    "exc": 1.65,
+    "inv": 27.45,
+    "reinv": 1.65
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "materials; land and water damage",
+    "nd": 0.773
+   }
+  },
+  {
+   "id": "213",
+   "name": "Support activities for mining",
+   "short": "Mining support",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 41.906,
+    "T": 2.557,
+    "OI": 34.862,
+    "R": 5.872,
+    "ps": 0.9411,
+    "G": 28.75
+   },
+   "L": {
+    "wag": 41.91,
+    "tx": 2.56,
+    "sur": 51.29,
+    "K": 183.48,
+    "dep": 16.43,
+    "norm": 11.01,
+    "exc": 23.85,
+    "inv": 22.3,
+    "reinv": 5.87
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "serves extraction",
+    "nd": 0.76
+   }
+  },
+  {
+   "id": "22",
+   "name": "Utilities",
+   "short": "Utilities",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 93.352,
+    "T": 79.502,
+    "OI": 116.874,
+    "R": 0.0,
+    "ps": 0.9195,
+    "G": 48.31
+   },
+   "L": {
+    "wag": 93.35,
+    "tx": 79.5,
+    "sur": 264.14,
+    "K": 3704.18,
+    "dep": 147.26,
+    "norm": 222.25,
+    "exc": -105.38,
+    "inv": 270.08,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.373,
+    "b": null,
+    "why": "power, gas, water; emissions",
+    "nd": 0.831,
+    "h0": 0.1,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "23",
+   "name": "Construction",
+   "short": "Construction",
+   "fam": "Resources, utilities, building",
+   "H": {
+    "W": 823.367,
+    "T": 14.767,
+    "OI": 444.571,
+    "R": 21.962,
+    "ps": 0.9589,
+    "G": 43.99
+   },
+   "L": {
+    "wag": 823.37,
+    "tx": 14.77,
+    "sur": 508.1,
+    "K": 471.92,
+    "dep": 63.53,
+    "norm": 28.31,
+    "exc": 416.26,
+    "inv": 85.49,
+    "reinv": 21.96
+   },
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "shelter and infrastructure",
+    "nd": 0.782
+   }
+  },
+  {
+   "id": "321",
+   "name": "Wood products",
+   "short": "Wood products",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 29.84,
+    "T": 0.896,
+    "OI": 21.963,
+    "R": 2.281,
+    "ps": 0.9787,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 29.84,
+    "tx": 0.9,
+    "sur": 28.13,
+    "K": 68.6,
+    "dep": 6.16,
+    "norm": 4.12,
+    "exc": 17.85,
+    "inv": 8.44,
+    "reinv": 2.28
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "building material",
+    "nd": 0.763
+   }
+  },
+  {
+   "id": "327",
+   "name": "Nonmetallic mineral products",
+   "short": "Stone, glass, cement",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 34.699,
+    "T": 1.942,
+    "OI": 22.087,
+    "R": 2.412,
+    "ps": 0.9748,
+    "G": 56.75
+   },
+   "L": {
+    "wag": 34.7,
+    "tx": 1.94,
+    "sur": 35.63,
+    "K": 142.0,
+    "dep": 13.54,
+    "norm": 8.52,
+    "exc": 13.57,
+    "inv": 15.95,
+    "reinv": 2.41
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.187,
+    "b": null,
+    "why": "building material; cement emissions",
+    "nd": 0.769,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "331",
+   "name": "Primary metals",
+   "short": "Primary metals",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 38.855,
+    "T": 3.231,
+    "OI": 22.673,
+    "R": 2.919,
+    "ps": 0.9633,
+    "G": 10.25
+   },
+   "L": {
+    "wag": 38.85,
+    "tx": 3.23,
+    "sur": 39.6,
+    "K": 252.57,
+    "dep": 16.92,
+    "norm": 15.15,
+    "exc": 7.52,
+    "inv": 19.84,
+    "reinv": 2.92
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.06,
+    "b": null,
+    "why": "industrial input; emissions",
+    "nd": 0.749
+   }
+  },
+  {
+   "id": "332",
+   "name": "Fabricated metal products",
+   "short": "Fabricated metals",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 114.482,
+    "T": 4.696,
+    "OI": 34.991,
+    "R": 4.597,
+    "ps": 0.9646,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 114.48,
+    "tx": 4.7,
+    "sur": 57.95,
+    "K": 283.84,
+    "dep": 22.95,
+    "norm": 17.03,
+    "exc": 17.96,
+    "inv": 27.55,
+    "reinv": 4.6
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "industrial input",
+    "nd": 0.77
+   }
+  },
+  {
+   "id": "333",
+   "name": "Machinery",
+   "short": "Machinery",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 103.328,
+    "T": 4.66,
+    "OI": 44.202,
+    "R": 7.454,
+    "ps": 0.9372,
+    "G": 92.82
+   },
+   "L": {
+    "wag": 103.33,
+    "tx": 4.66,
+    "sur": 76.15,
+    "K": 333.53,
+    "dep": 31.95,
+    "norm": 20.01,
+    "exc": 24.19,
+    "inv": 39.4,
+    "reinv": 7.45
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "tools and machines",
+    "nd": 0.76
+   }
+  },
+  {
+   "id": "334",
+   "name": "Computer and electronic products",
+   "short": "Computers and electronics",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 142.641,
+    "T": 10.827,
+    "OI": -36.863,
+    "R": 0.0,
+    "ps": 0.8312,
+    "G": 1514.03
+   },
+   "L": {
+    "wag": 142.64,
+    "tx": 10.83,
+    "sur": 97.52,
+    "K": 709.41,
+    "dep": 134.38,
+    "norm": 42.56,
+    "exc": -79.43,
+    "inv": 149.08,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "computers, devices, medical equipment",
+    "nd": 0.783
+   }
+  },
+  {
+   "id": "335",
+   "name": "Electrical equipment, appliances, and components",
+   "short": "Electrical equipment",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 40.605,
+    "T": 1.051,
+    "OI": 16.972,
+    "R": 2.381,
+    "ps": 0.9326,
+    "G": 54.24
+   },
+   "L": {
+    "wag": 40.6,
+    "tx": 1.05,
+    "sur": 28.44,
+    "K": 108.49,
+    "dep": 11.46,
+    "norm": 6.51,
+    "exc": 10.46,
+    "inv": 13.85,
+    "reinv": 2.38
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "appliances and power equipment",
+    "nd": 0.729
+   }
+  },
+  {
+   "id": "3361MV",
+   "name": "Motor vehicles, bodies and trailers, and parts",
+   "short": "Motor vehicles",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 80.326,
+    "T": 4.751,
+    "OI": 15.46,
+    "R": 0.0,
+    "ps": 0.931,
+    "G": 124.28
+   },
+   "L": {
+    "wag": 80.33,
+    "tx": 4.75,
+    "sur": 75.35,
+    "K": 366.19,
+    "dep": 59.89,
+    "norm": 21.97,
+    "exc": -6.51,
+    "inv": 67.08,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "mobility; crashes and emissions",
+    "nd": 0.676
+   }
+  },
+  {
+   "id": "3364OT",
+   "name": "Other transportation equipment",
+   "short": "Aircraft, ships, other vehicles",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 80.115,
+    "T": 3.796,
+    "OI": 56.622,
+    "R": 3.234,
+    "ps": 0.931,
+    "G": 142.37
+   },
+   "L": {
+    "wag": 80.11,
+    "tx": 3.8,
+    "sur": 85.47,
+    "K": 232.25,
+    "dep": 28.85,
+    "norm": 13.94,
+    "exc": 42.69,
+    "inv": 32.08,
+    "reinv": 3.23
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "aircraft, ships; a large share is weapons",
+    "nd": 0.812
+   }
+  },
+  {
+   "id": "337",
+   "name": "Furniture and related products",
+   "short": "Furniture",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 23.413,
+    "T": 0.509,
+    "OI": 2.908,
+    "R": 0.312,
+    "ps": 0.971,
+    "G": -0.97
+   },
+   "L": {
+    "wag": 23.41,
+    "tx": 0.51,
+    "sur": 6.36,
+    "K": 36.06,
+    "dep": 3.45,
+    "norm": 2.16,
+    "exc": 0.74,
+    "inv": 3.76,
+    "reinv": 0.31
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "household goods",
+    "nd": 0.676
+   }
+  },
+  {
+   "id": "339",
+   "name": "Miscellaneous manufacturing",
+   "short": "Other manufacturing",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 51.366,
+    "T": 2.316,
+    "OI": 25.535,
+    "R": 3.458,
+    "ps": 0.9257,
+    "G": 5.08
+   },
+   "L": {
+    "wag": 51.37,
+    "tx": 2.32,
+    "sur": 46.06,
+    "K": 162.26,
+    "dep": 20.52,
+    "norm": 9.74,
+    "exc": 15.8,
+    "inv": 23.98,
+    "reinv": 3.46
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "includes medical supplies",
+    "nd": 0.85
+   }
+  },
+  {
+   "id": "311FT",
+   "name": "Food and beverage and tobacco products",
+   "short": "Food, drink, tobacco",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 150.485,
+    "T": 25.203,
+    "OI": 111.575,
+    "R": 12.368,
+    "ps": 0.971,
+    "G": -25.08
+   },
+   "L": {
+    "wag": 150.49,
+    "tx": 25.2,
+    "sur": 154.16,
+    "K": 536.96,
+    "dep": 42.58,
+    "norm": 32.22,
+    "exc": 79.36,
+    "inv": 54.95,
+    "reinv": 12.37
+   },
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "food; tobacco, alcohol and sugar harm",
+    "nd": 0.901
+   }
+  },
+  {
+   "id": "313TT",
+   "name": "Textile mills and textile product mills",
+   "short": "Textiles",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 12.199,
+    "T": 0.762,
+    "OI": -0.483,
+    "R": 0.0,
+    "ps": 0.9684,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 12.2,
+    "tx": 0.76,
+    "sur": 3.36,
+    "K": 53.22,
+    "dep": 3.85,
+    "norm": 3.19,
+    "exc": -3.68,
+    "inv": 4.37,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "textiles",
+    "nd": 0.711
+   }
+  },
+  {
+   "id": "315AL",
+   "name": "Apparel and leather and allied products",
+   "short": "Apparel",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 7.611,
+    "T": 0.371,
+    "OI": 2.865,
+    "R": 0.0,
+    "ps": 0.9378,
+    "G": -37.9
+   },
+   "L": {
+    "wag": 7.61,
+    "tx": 0.37,
+    "sur": 4.6,
+    "K": 22.63,
+    "dep": 1.74,
+    "norm": 1.36,
+    "exc": 1.51,
+    "inv": 1.29,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "clothing, part fashion",
+    "nd": 0.699
+   }
+  },
+  {
+   "id": "322",
+   "name": "Paper products",
+   "short": "Paper products",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 34.377,
+    "T": 2.277,
+    "OI": 21.689,
+    "R": 1.995,
+    "ps": 0.9583,
+    "G": -6.88
+   },
+   "L": {
+    "wag": 34.38,
+    "tx": 2.28,
+    "sur": 36.29,
+    "K": 163.79,
+    "dep": 14.6,
+    "norm": 9.83,
+    "exc": 11.86,
+    "inv": 16.59,
+    "reinv": 1.99
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.03,
+    "b": null,
+    "why": "paper and packaging",
+    "nd": 0.779
+   }
+  },
+  {
+   "id": "323",
+   "name": "Printing and related support activities",
+   "short": "Printing",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 26.315,
+    "T": 0.957,
+    "OI": 12.202,
+    "R": 0.0,
+    "ps": 0.9684,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 26.32,
+    "tx": 0.96,
+    "sur": 17.59,
+    "K": 56.46,
+    "dep": 5.39,
+    "norm": 3.39,
+    "exc": 8.81,
+    "inv": 4.77,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "printing",
+    "nd": 0.75
+   }
+  },
+  {
+   "id": "324",
+   "name": "Petroleum and coal products",
+   "short": "Refining",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 16.355,
+    "T": 5.061,
+    "OI": 153.836,
+    "R": 0.0,
+    "ps": 0.9137,
+    "G": 40.15
+   },
+   "L": {
+    "wag": 16.36,
+    "tx": 5.06,
+    "sur": 183.4,
+    "K": 342.41,
+    "dep": 29.56,
+    "norm": 20.54,
+    "exc": 133.29,
+    "inv": 28.25,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "fuel; climate and air pollution",
+    "nd": 0.788
+   }
+  },
+  {
+   "id": "325",
+   "name": "Chemical products",
+   "short": "Chemicals and pharma",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 73.992,
+    "T": 21.858,
+    "OI": 219.383,
+    "R": 68.881,
+    "ps": 0.8993,
+    "G": 94.57
+   },
+   "L": {
+    "wag": 73.99,
+    "tx": 21.86,
+    "sur": 371.42,
+    "K": 1531.32,
+    "dep": 152.03,
+    "norm": 91.88,
+    "exc": 127.5,
+    "inv": 220.91,
+    "reinv": 68.88
+   },
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "medicines and materials; pollution, opioid harm",
+    "nd": 0.816
+   }
+  },
+  {
+   "id": "326",
+   "name": "Plastics and rubber products",
+   "short": "Plastics and rubber",
+   "fam": "Manufacturing",
+   "H": {
+    "W": 58.071,
+    "T": 2.616,
+    "OI": 16.994,
+    "R": 1.244,
+    "ps": 0.9644,
+    "G": -0.09
+   },
+   "L": {
+    "wag": 58.07,
+    "tx": 2.62,
+    "sur": 33.17,
+    "K": 160.44,
+    "dep": 16.17,
+    "norm": 9.63,
+    "exc": 7.37,
+    "inv": 17.42,
+    "reinv": 1.24
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.04,
+    "b": null,
+    "why": "plastics; waste",
+    "nd": 0.768
+   }
+  },
+  {
+   "id": "42",
+   "name": "Wholesale trade",
+   "short": "Wholesale trade",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 664.829,
+    "T": 313.016,
+    "OI": 525.79,
+    "R": 35.019,
+    "ps": 0.8975,
+    "G": 33.46
+   },
+   "L": {
+    "wag": 664.83,
+    "tx": 313.02,
+    "sur": 627.29,
+    "K": 977.79,
+    "dep": 101.5,
+    "norm": 58.67,
+    "exc": 467.12,
+    "inv": 136.52,
+    "reinv": 35.02
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "distribution",
+    "nd": 0.767
+   }
+  },
+  {
+   "id": "441",
+   "name": "Motor vehicle and parts dealers",
+   "short": "Car dealers",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 130.266,
+    "T": 67.988,
+    "OI": 84.919,
+    "R": 3.132,
+    "ps": 0.9353,
+    "G": 15.21
+   },
+   "L": {
+    "wag": 130.27,
+    "tx": 67.99,
+    "sur": 102.01,
+    "K": 310.4,
+    "dep": 17.09,
+    "norm": 18.62,
+    "exc": 66.29,
+    "inv": 20.22,
+    "reinv": 3.13
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.02,
+    "b": null,
+    "why": "vehicle sales",
+    "nd": 0.591
+   }
+  },
+  {
+   "id": "445",
+   "name": "Food and beverage stores",
+   "short": "Grocery stores",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 128.432,
+    "T": 35.902,
+    "OI": 26.084,
+    "R": 2.803,
+    "ps": 0.9941,
+    "G": 6.91
+   },
+   "L": {
+    "wag": 128.43,
+    "tx": 35.9,
+    "sur": 48.6,
+    "K": 364.82,
+    "dep": 22.52,
+    "norm": 21.89,
+    "exc": 4.19,
+    "inv": 25.32,
+    "reinv": 2.8
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "food retail",
+    "nd": 0.948
+   }
+  },
+  {
+   "id": "452",
+   "name": "General merchandise stores",
+   "short": "General merchandise stores",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 119.393,
+    "T": 56.899,
+    "OI": -9.285,
+    "R": 0.0,
+    "ps": 0.9922,
+    "G": 90.79
+   },
+   "L": {
+    "wag": 119.39,
+    "tx": 56.9,
+    "sur": 20.29,
+    "K": 410.01,
+    "dep": 29.57,
+    "norm": 24.6,
+    "exc": -33.89,
+    "inv": 42.61,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "general retail",
+    "nd": 0.633
+   }
+  },
+  {
+   "id": "4A0",
+   "name": "Other retail",
+   "short": "Other retail",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 387.507,
+    "T": 180.315,
+    "OI": 295.158,
+    "R": 32.225,
+    "ps": 0.9798,
+    "G": 93.64
+   },
+   "L": {
+    "wag": 387.51,
+    "tx": 180.31,
+    "sur": 387.05,
+    "K": 1153.91,
+    "dep": 91.89,
+    "norm": 69.23,
+    "exc": 225.92,
+    "inv": 124.11,
+    "reinv": 32.22
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "other retail",
+    "nd": 0.649
+   }
+  },
+  {
+   "id": "481",
+   "name": "Air transportation",
+   "short": "Air transportation",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 77.253,
+    "T": 34.861,
+    "OI": 30.348,
+    "R": 0.0,
+    "ps": 0.7092,
+    "G": 5.18
+   },
+   "L": {
+    "wag": 77.25,
+    "tx": 34.86,
+    "sur": 51.96,
+    "K": 343.96,
+    "dep": 21.61,
+    "norm": 20.64,
+    "exc": 9.71,
+    "inv": 21.16,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "travel; emissions",
+    "nd": 0.578
+   }
+  },
+  {
+   "id": "482",
+   "name": "Rail transportation",
+   "short": "Rail transportation",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 22.659,
+    "T": -1.538,
+    "OI": 14.878,
+    "R": 0.0,
+    "ps": 0.9722,
+    "G": -10.37
+   },
+   "L": {
+    "wag": 22.66,
+    "tx": -1.54,
+    "sur": 30.6,
+    "K": 522.93,
+    "dep": 15.72,
+    "norm": 31.38,
+    "exc": -16.5,
+    "inv": 18.5,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.249,
+    "b": null,
+    "why": "freight and passenger rail",
+    "nd": 0.786,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "483",
+   "name": "Water transportation",
+   "short": "Water transportation",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 7.322,
+    "T": 1.357,
+    "OI": 6.46,
+    "R": 1.002,
+    "ps": 0.8889,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 7.32,
+    "tx": 1.36,
+    "sur": 13.3,
+    "K": 76.44,
+    "dep": 6.84,
+    "norm": 4.59,
+    "exc": 1.87,
+    "inv": 7.84,
+    "reinv": 1.0
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.555,
+    "b": null,
+    "why": "shipping; emissions",
+    "nd": 0.658,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "484",
+   "name": "Truck transportation",
+   "short": "Truck transportation",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 123.449,
+    "T": 6.169,
+    "OI": 80.679,
+    "R": 12.605,
+    "ps": 0.9885,
+    "G": 1.97
+   },
+   "L": {
+    "wag": 123.45,
+    "tx": 6.17,
+    "sur": 114.42,
+    "K": 212.63,
+    "dep": 33.74,
+    "norm": 12.76,
+    "exc": 67.92,
+    "inv": 46.34,
+    "reinv": 12.6
+   },
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.399,
+    "b": 0.19,
+    "why": "freight; emissions and crashes",
+    "nd": 0.772,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "485",
+   "name": "Transit and ground passenger transportation",
+   "short": "Transit and ground passenger",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 33.484,
+    "T": 2.778,
+    "OI": 25.538,
+    "R": 0.0,
+    "ps": 0.949,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 33.48,
+    "tx": 2.78,
+    "sur": 32.46,
+    "K": 69.25,
+    "dep": 6.92,
+    "norm": 4.15,
+    "exc": 21.38,
+    "inv": 6.56,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.199,
+    "b": null,
+    "why": "public transit",
+    "nd": 0.652,
+    "h0": 0.01,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "486",
+   "name": "Pipeline transportation",
+   "short": "Pipelines",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 10.491,
+    "T": 4.745,
+    "OI": 21.584,
+    "R": 0.0,
+    "ps": 0.9176,
+    "G": 31.31
+   },
+   "L": {
+    "wag": 10.49,
+    "tx": 4.75,
+    "sur": 37.35,
+    "K": 396.98,
+    "dep": 15.76,
+    "norm": 23.82,
+    "exc": -2.23,
+    "inv": 17.0,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "fuel transport; leaks",
+    "nd": 0.785
+   }
+  },
+  {
+   "id": "487OS",
+   "name": "Other transportation and support activities",
+   "short": "Other transport services",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 138.801,
+    "T": 3.568,
+    "OI": 44.657,
+    "R": 9.432,
+    "ps": 0.9608,
+    "G": -9.39
+   },
+   "L": {
+    "wag": 138.8,
+    "tx": 3.57,
+    "sur": 64.78,
+    "K": 232.05,
+    "dep": 20.12,
+    "norm": 13.92,
+    "exc": 30.73,
+    "inv": 29.55,
+    "reinv": 9.43
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "transport support, couriers",
+    "nd": 0.731
+   }
+  },
+  {
+   "id": "493",
+   "name": "Warehousing and storage",
+   "short": "Warehousing",
+   "fam": "Trade and transport",
+   "H": {
+    "W": 119.36,
+    "T": 1.435,
+    "OI": -2.395,
+    "R": 0.0,
+    "ps": 0.9864,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 119.36,
+    "tx": 1.44,
+    "sur": 4.48,
+    "K": 105.34,
+    "dep": 6.87,
+    "norm": 6.32,
+    "exc": -8.72,
+    "inv": 12.44,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "storage",
+    "nd": 0.735
+   }
+  },
+  {
+   "id": "511",
+   "name": "Publishing industries, except internet (includes software)",
+   "short": "Publishing and software",
+   "fam": "Information",
+   "H": {
+    "W": 139.704,
+    "T": 7.686,
+    "OI": 124.089,
+    "R": 27.677,
+    "ps": 0.7801,
+    "G": 513.7
+   },
+   "L": {
+    "wag": 139.7,
+    "tx": 7.69,
+    "sur": 219.47,
+    "K": 466.81,
+    "dep": 95.39,
+    "norm": 28.01,
+    "exc": 96.08,
+    "inv": 123.06,
+    "reinv": 27.68
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0.1,
+    "h": 0.01,
+    "b": null,
+    "why": "software and publishing; lock-in",
+    "nd": 0.801
+   }
+  },
+  {
+   "id": "512",
+   "name": "Motion picture and sound recording industries",
+   "short": "Film and music",
+   "fam": "Information",
+   "H": {
+    "W": 37.084,
+    "T": 6.518,
+    "OI": 21.214,
+    "R": 0.0,
+    "ps": 0.8469,
+    "G": 15.46
+   },
+   "L": {
+    "wag": 37.08,
+    "tx": 6.52,
+    "sur": 67.71,
+    "K": 389.36,
+    "dep": 46.5,
+    "norm": 23.36,
+    "exc": -2.15,
+    "inv": 53.9,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.55,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "entertainment",
+    "nd": 0.781
+   }
+  },
+  {
+   "id": "513",
+   "name": "Broadcasting and telecommunications",
+   "short": "Broadcasting and telecom",
+   "fam": "Information",
+   "H": {
+    "W": 106.35,
+    "T": 35.623,
+    "OI": 163.588,
+    "R": 26.836,
+    "ps": 0.8428,
+    "G": -100.28
+   },
+   "L": {
+    "wag": 106.35,
+    "tx": 35.62,
+    "sur": 325.74,
+    "K": 1905.01,
+    "dep": 162.15,
+    "norm": 114.3,
+    "exc": 49.29,
+    "inv": 188.99,
+    "reinv": 26.84
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0.1,
+    "h": 0.02,
+    "b": null,
+    "why": "communications; advertising-funded part",
+    "nd": 0.843
+   }
+  },
+  {
+   "id": "514",
+   "name": "Data processing, internet publishing, and other information services",
+   "short": "Internet and data services",
+   "fam": "Information",
+   "H": {
+    "W": 156.598,
+    "T": 8.95,
+    "OI": 147.394,
+    "R": 93.457,
+    "ps": 0.7472,
+    "G": 552.83
+   },
+   "L": {
+    "wag": 156.6,
+    "tx": 8.95,
+    "sur": 317.3,
+    "K": 777.16,
+    "dep": 169.91,
+    "norm": 46.63,
+    "exc": 100.76,
+    "inv": 263.36,
+    "reinv": 93.46
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0.2,
+    "h": 0.05,
+    "b": null,
+    "why": "search, social, cloud; advertising and attention capture",
+    "nd": 0.759
+   }
+  },
+  {
+   "id": "521CI",
+   "name": "Federal Reserve banks, credit intermediation, and related activities",
+   "short": "Banking and credit",
+   "fam": "Finance and property",
+   "H": {
+    "W": 344.766,
+    "T": 24.116,
+    "OI": 375.365,
+    "R": 4.707,
+    "ps": 0.8607,
+    "G": 238.56
+   },
+   "L": {
+    "wag": 344.77,
+    "tx": 24.12,
+    "sur": 542.45,
+    "K": 1290.81,
+    "dep": 167.09,
+    "norm": 77.45,
+    "exc": 297.92,
+    "inv": 171.79,
+    "reinv": 4.71
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0.632,
+    "h": 0.02,
+    "b": null,
+    "why": "payments and credit are needed; part is fee and spread extraction",
+    "nd": 0.728,
+    "z0": 0.25,
+    "zsrc": "evidence"
+   }
+  },
+  {
+   "id": "523",
+   "name": "Securities, commodity contracts, and investments",
+   "short": "Securities and investments",
+   "fam": "Finance and property",
+   "H": {
+    "W": 336.636,
+    "T": 8.188,
+    "OI": -35.148,
+    "R": 0.0,
+    "ps": 0.6722,
+    "G": 189.4
+   },
+   "L": {
+    "wag": 336.64,
+    "tx": 8.19,
+    "sur": 16.52,
+    "K": 312.0,
+    "dep": 51.66,
+    "norm": 18.72,
+    "exc": -53.87,
+    "inv": 67.75,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.3,
+    "z": 0.608,
+    "h": 0.03,
+    "b": null,
+    "why": "much trading is zero-sum between parties",
+    "nd": 0.607,
+    "z0": 0.5,
+    "zsrc": "part evidence, part judged"
+   }
+  },
+  {
+   "id": "524",
+   "name": "Insurance carriers and related activities",
+   "short": "Insurance",
+   "fam": "Finance and property",
+   "H": {
+    "W": 359.811,
+    "T": 45.396,
+    "OI": 241.198,
+    "R": 6.678,
+    "ps": 0.8775,
+    "G": 41.94
+   },
+   "L": {
+    "wag": 359.81,
+    "tx": 45.4,
+    "sur": 307.17,
+    "K": 441.07,
+    "dep": 65.97,
+    "norm": 26.46,
+    "exc": 214.73,
+    "inv": 72.65,
+    "reinv": 6.68
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.189,
+    "h": 0.01,
+    "b": null,
+    "why": "risk pooling; part is overhead and claims denial",
+    "nd": 0.777,
+    "z0": 0.2,
+    "zsrc": "evidence"
+   }
+  },
+  {
+   "id": "525",
+   "name": "Funds, trusts, and other financial vehicles",
+   "short": "Funds and trusts",
+   "fam": "Finance and property",
+   "H": {
+    "W": 18.214,
+    "T": 0.809,
+    "OI": 19.821,
+    "R": 6.066,
+    "ps": 0.7736,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 18.21,
+    "tx": 0.81,
+    "sur": 24.32,
+    "K": 68.74,
+    "dep": 4.5,
+    "norm": 4.12,
+    "exc": 15.7,
+    "inv": 10.57,
+    "reinv": 6.07
+   },
+   "A": {
+    "n": 0.4,
+    "z": 0.676,
+    "h": 0.01,
+    "b": null,
+    "why": "asset management fees",
+    "nd": 0.404,
+    "z0": 0.4,
+    "zsrc": "evidence"
+   }
+  },
+  {
+   "id": "HS",
+   "name": "Housing",
+   "short": "Housing (rents)",
+   "fam": "Finance and property",
+   "H": {
+    "W": 5.393,
+    "T": 319.323,
+    "OI": 1600.011,
+    "R": 0.0,
+    "ps": 1.0,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 5.39,
+    "tx": 319.32,
+    "sur": 2285.73
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": 0.6,
+    "why": "shelter",
+    "nd": 0.755,
+    "e": 0.956
+   }
+  },
+  {
+   "id": "ORE",
+   "name": "Other real estate",
+   "short": "Real estate",
+   "fam": "Finance and property",
+   "H": {
+    "W": 136.624,
+    "T": 41.305,
+    "OI": 542.41,
+    "R": 32.414,
+    "ps": 0.9257,
+    "G": 17.76
+   },
+   "L": {
+    "wag": 136.62,
+    "tx": 41.3,
+    "sur": 629.74,
+    "K": 2165.4,
+    "dep": 87.33,
+    "norm": 129.92,
+    "exc": 412.49,
+    "inv": 119.75,
+    "reinv": 32.41
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.3,
+    "h": 0.01,
+    "b": null,
+    "why": "property services; land rent",
+    "nd": 0.717,
+    "e": 0.806
+   }
+  },
+  {
+   "id": "532RL",
+   "name": "Rental and leasing services and lessors of intangible assets",
+   "short": "Leasing and licensing",
+   "fam": "Finance and property",
+   "H": {
+    "W": 57.55,
+    "T": 31.424,
+    "OI": 197.31,
+    "R": 0.0,
+    "ps": 0.9536,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 57.55,
+    "tx": 31.42,
+    "sur": 279.5,
+    "K": 599.47,
+    "dep": 82.19,
+    "norm": 35.97,
+    "exc": 161.34,
+    "inv": 77.39,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.5,
+    "z": 0.4,
+    "h": 0.01,
+    "b": null,
+    "why": "rental, and licensing of brands and patents",
+    "nd": 0.705
+   }
+  },
+  {
+   "id": "5411",
+   "name": "Legal services",
+   "short": "Legal services",
+   "fam": "Professional services",
+   "H": {
+    "W": 175.567,
+    "T": 23.759,
+    "OI": 157.007,
+    "R": 0.0,
+    "ps": 0.8167,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 175.57,
+    "tx": 23.76,
+    "sur": 162.93,
+    "K": 61.47,
+    "dep": 5.92,
+    "norm": 3.69,
+    "exc": 153.32,
+    "inv": 4.71,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.55,
+    "z": 0.35,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "justice is needed; much is adversarial cost",
+    "nd": 0.699
+   }
+  },
+  {
+   "id": "5415",
+   "name": "Computer systems design and related services",
+   "short": "Computer systems design",
+   "fam": "Professional services",
+   "H": {
+    "W": 514.11,
+    "T": 10.855,
+    "OI": -13.998,
+    "R": 0.0,
+    "ps": 0.8167,
+    "G": -25.1
+   },
+   "L": {
+    "wag": 514.11,
+    "tx": 10.86,
+    "sur": 40.48,
+    "K": 181.04,
+    "dep": 54.48,
+    "norm": 10.86,
+    "exc": -24.86,
+    "inv": 62.59,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "computer services",
+    "nd": 0.769
+   }
+  },
+  {
+   "id": "5412OP",
+   "name": "Miscellaneous professional, scientific, and technical services",
+   "short": "Other professional services",
+   "fam": "Professional services",
+   "H": {
+    "W": 1306.504,
+    "T": 22.286,
+    "OI": 289.711,
+    "R": 49.144,
+    "ps": 0.8167,
+    "G": -5.12
+   },
+   "L": {
+    "wag": 1306.5,
+    "tx": 22.29,
+    "sur": 427.7,
+    "K": 932.49,
+    "dep": 137.99,
+    "norm": 55.95,
+    "exc": 233.76,
+    "inv": 187.13,
+    "reinv": 49.14
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0.15,
+    "h": 0.01,
+    "b": null,
+    "why": "engineering and research, also advertising and consulting",
+    "nd": 0.762
+   }
+  },
+  {
+   "id": "55",
+   "name": "Management of companies and enterprises",
+   "short": "Head offices",
+   "fam": "Professional services",
+   "H": {
+    "W": 423.877,
+    "T": 12.748,
+    "OI": -2.925,
+    "R": 0.0,
+    "ps": 0.7953,
+    "G": 62.1
+   },
+   "L": {
+    "wag": 423.88,
+    "tx": 12.75,
+    "sur": 43.04,
+    "K": 538.24,
+    "dep": 45.96,
+    "norm": 32.29,
+    "exc": -35.22,
+    "inv": 45.32,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.5,
+    "z": 0.2,
+    "h": 0.01,
+    "b": null,
+    "why": "head offices",
+    "nd": 0.735
+   }
+  },
+  {
+   "id": "561",
+   "name": "Administrative and support services",
+   "short": "Administrative services",
+   "fam": "Professional services",
+   "H": {
+    "W": 582.389,
+    "T": 15.953,
+    "OI": 147.367,
+    "R": 12.724,
+    "ps": 0.9432,
+    "G": 6.34
+   },
+   "L": {
+    "wag": 582.39,
+    "tx": 15.95,
+    "sur": 205.03,
+    "K": 309.32,
+    "dep": 57.66,
+    "norm": 18.56,
+    "exc": 128.81,
+    "inv": 70.38,
+    "reinv": 12.72
+   },
+   "A": {
+    "n": 0.65,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "staffing, security, cleaning",
+    "nd": 0.732
+   }
+  },
+  {
+   "id": "562",
+   "name": "Waste management and remediation services",
+   "short": "Waste management",
+   "fam": "Professional services",
+   "H": {
+    "W": 45.001,
+    "T": 5.129,
+    "OI": 19.921,
+    "R": 4.78,
+    "ps": 0.97,
+    "G": 18.48
+   },
+   "L": {
+    "wag": 45.0,
+    "tx": 5.13,
+    "sur": 31.0,
+    "K": 159.79,
+    "dep": 11.08,
+    "norm": 9.59,
+    "exc": 10.33,
+    "inv": 15.86,
+    "reinv": 4.78
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.87,
+    "b": null,
+    "why": "waste handling",
+    "nd": 0.755,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  {
+   "id": "61",
+   "name": "Educational services",
+   "short": "Education",
+   "fam": "Health and education",
+   "H": {
+    "W": 217.968,
+    "T": 12.459,
+    "OI": -14.2,
+    "R": 0.0,
+    "ps": 0.9527,
+    "G": 0.1
+   },
+   "L": {
+    "wag": 217.97,
+    "tx": 12.46,
+    "sur": 23.27,
+    "K": 912.45,
+    "dep": 37.47,
+    "norm": 54.75,
+    "exc": -68.95,
+    "inv": 48.87,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "learning",
+    "nd": 0.487,
+    "e": 0.87
+   }
+  },
+  {
+   "id": "621",
+   "name": "Ambulatory health care services",
+   "short": "Outpatient health care",
+   "fam": "Health and education",
+   "H": {
+    "W": 759.777,
+    "T": 10.578,
+    "OI": 168.265,
+    "R": 20.689,
+    "ps": 0.8257,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 759.78,
+    "tx": 10.58,
+    "sur": 220.57,
+    "K": 595.47,
+    "dep": 52.31,
+    "norm": 35.73,
+    "exc": 132.54,
+    "inv": 73.0,
+    "reinv": 20.69
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "health care",
+    "nd": 0.757,
+    "e": 0.5
+   }
+  },
+  {
+   "id": "622",
+   "name": "Hospitals",
+   "short": "Hospitals",
+   "fam": "Health and education",
+   "H": {
+    "W": 516.619,
+    "T": 18.882,
+    "OI": 3.255,
+    "R": 0.0,
+    "ps": 0.8959,
+    "G": 12.19
+   },
+   "L": {
+    "wag": 516.62,
+    "tx": 18.88,
+    "sur": 95.03,
+    "K": 1502.08,
+    "dep": 91.78,
+    "norm": 90.12,
+    "exc": -86.87,
+    "inv": 117.7,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "health care",
+    "nd": 0.755,
+    "e": 0.5
+   }
+  },
+  {
+   "id": "623",
+   "name": "Nursing and residential care facilities",
+   "short": "Nursing and residential care",
+   "fam": "Health and education",
+   "H": {
+    "W": 174.471,
+    "T": 8.35,
+    "OI": 2.854,
+    "R": 0.0,
+    "ps": 0.9889,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 174.47,
+    "tx": 8.35,
+    "sur": 11.72,
+    "K": 171.0,
+    "dep": 8.87,
+    "norm": 10.26,
+    "exc": -7.41,
+    "inv": 11.44,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "care",
+    "nd": 0.758,
+    "e": 0.5
+   }
+  },
+  {
+   "id": "624",
+   "name": "Social assistance",
+   "short": "Social assistance",
+   "fam": "Health and education",
+   "H": {
+    "W": 187.325,
+    "T": -5.038,
+    "OI": 11.798,
+    "R": 1.505,
+    "ps": 0.9889,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 187.32,
+    "tx": -5.04,
+    "sur": 17.93,
+    "K": 113.27,
+    "dep": 6.13,
+    "norm": 6.8,
+    "exc": 5.0,
+    "inv": 7.64,
+    "reinv": 1.5
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "social support",
+    "nd": 0.492
+   }
+  },
+  {
+   "id": "711AS",
+   "name": "Performing arts, spectator sports, museums, and related activities",
+   "short": "Arts and sports",
+   "fam": "Leisure and other services",
+   "H": {
+    "W": 75.09,
+    "T": 9.237,
+    "OI": 42.903,
+    "R": 8.456,
+    "ps": 0.8691,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 75.09,
+    "tx": 9.24,
+    "sur": 65.85,
+    "K": 281.9,
+    "dep": 22.95,
+    "norm": 16.91,
+    "exc": 25.99,
+    "inv": 31.4,
+    "reinv": 8.46
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "culture and sport",
+    "nd": 0.591
+   }
+  },
+  {
+   "id": "713",
+   "name": "Amusements, gambling, and recreation industries",
+   "short": "Amusement and gambling",
+   "fam": "Leisure and other services",
+   "H": {
+    "W": 90.035,
+    "T": 25.752,
+    "OI": 8.654,
+    "R": 0.0,
+    "ps": 0.9813,
+    "G": -12.82
+   },
+   "L": {
+    "wag": 90.03,
+    "tx": 25.75,
+    "sur": 28.03,
+    "K": 353.76,
+    "dep": 19.38,
+    "norm": 21.23,
+    "exc": -12.57,
+    "inv": 29.11,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.45,
+    "z": 0.1,
+    "h": 0.1,
+    "b": null,
+    "why": "recreation; gambling harm",
+    "nd": 0.455
+   }
+  },
+  {
+   "id": "721",
+   "name": "Accommodation",
+   "short": "Accommodation",
+   "fam": "Leisure and other services",
+   "H": {
+    "W": 88.384,
+    "T": 34.119,
+    "OI": 61.631,
+    "R": 0.0,
+    "ps": 0.9871,
+    "G": 23.7
+   },
+   "L": {
+    "wag": 88.38,
+    "tx": 34.12,
+    "sur": 85.76,
+    "K": 582.08,
+    "dep": 24.13,
+    "norm": 34.92,
+    "exc": 26.71,
+    "inv": 17.01,
+    "reinv": 0.0
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "lodging",
+    "nd": 0.546
+   }
+  },
+  {
+   "id": "722",
+   "name": "Food services and drinking places",
+   "short": "Restaurants and bars",
+   "fam": "Leisure and other services",
+   "H": {
+    "W": 441.074,
+    "T": 97.273,
+    "OI": 204.71,
+    "R": 7.036,
+    "ps": 0.9972,
+    "G": 4.84
+   },
+   "L": {
+    "wag": 441.07,
+    "tx": 97.27,
+    "sur": 235.5,
+    "K": 420.64,
+    "dep": 30.8,
+    "norm": 25.24,
+    "exc": 179.47,
+    "inv": 37.83,
+    "reinv": 7.04
+   },
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "meals",
+    "nd": 0.686
+   }
+  },
+  {
+   "id": "81",
+   "name": "Other services, except government",
+   "short": "Other services",
+   "fam": "Leisure and other services",
+   "H": {
+    "W": 515.618,
+    "T": 41.005,
+    "OI": 149.258,
+    "R": 0.871,
+    "ps": 0.9572,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 515.62,
+    "tx": 41.01,
+    "sur": 205.16,
+    "K": 960.63,
+    "dep": 55.9,
+    "norm": 57.64,
+    "exc": 91.62,
+    "inv": 56.77,
+    "reinv": 0.87
+   },
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "repair, personal and civic services",
+    "nd": 0.684
+   }
+  },
+  {
+   "id": "GFGD",
+   "name": "Federal general government (defense)",
+   "short": "Federal defense",
+   "fam": "Government",
+   "H": {
+    "W": 289.664,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0.0,
+    "ps": 0.9438,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 289.66,
+    "tx": 0.0,
+    "sur": 192.44
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.05,
+    "b": null,
+    "why": "defense",
+    "nd": 0.9
+   }
+  },
+  {
+   "id": "GFGN",
+   "name": "Federal general government (nondefense)",
+   "short": "Federal nondefense",
+   "fam": "Government",
+   "H": {
+    "W": 213.973,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0.0,
+    "ps": 0.9438,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 213.97,
+    "tx": 0.0,
+    "sur": 153.87
+   },
+   "A": {
+    "n": 0.85,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "federal services",
+    "nd": 0.899
+   }
+  },
+  {
+   "id": "GFE",
+   "name": "Federal government enterprises",
+   "short": "Federal enterprises",
+   "fam": "Government",
+   "H": {
+    "W": 67.117,
+    "T": -11.496,
+    "OI": 0.0,
+    "R": 0.0,
+    "ps": 0.9978,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 67.12,
+    "tx": -11.5,
+    "sur": 10.42
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "postal service and federal utilities",
+    "nd": 0.733
+   }
+  },
+  {
+   "id": "GSLG",
+   "name": "State and local general government",
+   "short": "State and local government",
+   "fam": "Government",
+   "H": {
+    "W": 1549.73,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0.0,
+    "ps": 0.9438,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 1549.73,
+    "tx": 0.0,
+    "sur": 244.46
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0.03,
+    "h": 0.01,
+    "b": null,
+    "why": "schools, police, roads, public health",
+    "nd": 0.875
+   }
+  },
+  {
+   "id": "GSLE",
+   "name": "State and local government enterprises",
+   "short": "State and local enterprises",
+   "fam": "Government",
+   "H": {
+    "W": 132.016,
+    "T": -36.441,
+    "OI": 0.0,
+    "R": 0.0,
+    "ps": 0.9438,
+    "G": 0.0
+   },
+   "L": {
+    "wag": 132.02,
+    "tx": -36.44,
+    "sur": 65.46
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "public utilities and transit",
+    "nd": 0.755
+   }
+  }
+ ]
+}

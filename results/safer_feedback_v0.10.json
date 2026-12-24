@@ -1,0 +1,115 @@
+{
+ "ledger": {
+  "feedback_off": {
+   "money_in_cases": 0.804,
+   "sd": 0.065,
+   "worst_world": 0.688,
+   "worlds_below_40pct": 0,
+   "harmless_reviews": 205.3,
+   "cases_by_scenario": {
+    "agent_hijack": 1.0,
+    "bank_swap": 1.0,
+    "payroll_redirect": 1.0,
+    "split_invoices": 0.53,
+    "synthetic_vendor": 0.06,
+    "voice_clone": 1.0
+   }
+  },
+  "feedback_on": {
+   "money_in_cases": 0.651,
+   "sd": 0.18,
+   "worst_world": 0.091,
+   "worlds_below_40pct": 4,
+   "harmless_reviews": 89.6,
+   "cases_by_scenario": {
+    "agent_hijack": 0.97,
+    "bank_swap": 1.0,
+    "payroll_redirect": 1.0,
+    "split_invoices": 0.11,
+    "synthetic_vendor": 0.06,
+    "voice_clone": 0.81
+   }
+  },
+  "on_spot_check": {
+   "money_in_cases": 0.774,
+   "sd": 0.13,
+   "worst_world": 0.223,
+   "worlds_below_40pct": 1,
+   "harmless_reviews": 139.2,
+   "cases_by_scenario": {
+    "agent_hijack": 1.0,
+    "bank_swap": 1.0,
+    "payroll_redirect": 1.0,
+    "split_invoices": 0.48,
+    "synthetic_vendor": 0.06,
+    "voice_clone": 0.97
+   }
+  },
+  "on_stake_guard": {
+   "money_in_cases": 0.746,
+   "sd": 0.078,
+   "worst_world": 0.617,
+   "worlds_below_40pct": 0,
+   "harmless_reviews": 130.7,
+   "cases_by_scenario": {
+    "agent_hijack": 1.0,
+    "bank_swap": 1.0,
+    "payroll_redirect": 1.0,
+    "split_invoices": 0.18,
+    "synthetic_vendor": 0.06,
+    "voice_clone": 1.0
+   }
+  },
+  "on_both": {
+   "money_in_cases": 0.796,
+   "sd": 0.075,
+   "worst_world": 0.659,
+   "worlds_below_40pct": 0,
+   "harmless_reviews": 153.9,
+   "cases_by_scenario": {
+    "agent_hijack": 1.0,
+    "bank_swap": 1.0,
+    "payroll_redirect": 1.0,
+    "split_invoices": 0.49,
+    "synthetic_vendor": 0.06,
+    "voice_clone": 1.0
+   }
+  }
+ },
+ "org": {
+  "clustered": {
+   "feedback_off": {
+    "problems_found": 1.0,
+    "worst_graph": 1.0,
+    "harmless_reviews": 50.5
+   },
+   "feedback_on": {
+    "problems_found": 0.918,
+    "worst_graph": 0.567,
+    "harmless_reviews": 16.1
+   },
+   "on_spot_check": {
+    "problems_found": 0.959,
+    "worst_graph": 0.9,
+    "harmless_reviews": 24.1
+   }
+  },
+  "scattered": {
+   "feedback_off": {
+    "problems_found": 1.0,
+    "worst_graph": 1.0,
+    "harmless_reviews": 50.3
+   },
+   "feedback_on": {
+    "problems_found": 0.963,
+    "worst_graph": 0.9,
+    "harmless_reviews": 17.2
+   },
+   "on_spot_check": {
+    "problems_found": 0.983,
+    "worst_graph": 0.9,
+    "harmless_reviews": 24.8
+   }
+  }
+ }
+}

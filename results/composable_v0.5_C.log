@@ -1,0 +1,27 @@
+[  532s] arm C: 196 genomes tried, 111 refused
+[  532s]    gen  0: held-out saved 0.926 legit held 0.0070
+[  532s]    gen  1: held-out saved 0.931 legit held 0.0102
+[  532s]    gen  2: held-out saved 0.934 legit held 0.0102
+[  532s]    gen  3: held-out saved 0.947 legit held 0.0083
+[  532s]    gen  4: held-out saved 0.951 legit held 0.0090
+[  532s]    gen  5: held-out saved 0.950 legit held 0.0093
+[  532s]    gen  6: held-out saved 0.950 legit held 0.0093
+[  532s]    gen  7: held-out saved 0.954 legit held 0.0071
+[  532s]    gen  8: held-out saved 0.958 legit held 0.0087
+[  532s]    gen  9: held-out saved 0.958 legit held 0.0087
+[  532s]    gen 10: held-out saved 0.958 legit held 0.0087
+[  532s]    gen 11: held-out saved 0.958 legit held 0.0087
+[  532s]    gen 12: held-out saved 0.957 legit held 0.0085
+[  532s]    gen 13: held-out saved 0.957 legit held 0.0085
+[  532s]    grown cell (weight 0.56): unverified_request and n_paid below 0 and bank_change_age below 16.8
+[  532s]    failed standing tests: []
+[  826s] vs careless: {'saved': 0.9823401852353625, 'legit_held': 0.0077877419784704235, 'reviews_per_day': 0.5522222222222222, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 0, 'agent_hijack': 0, 'split_invoices': 14780, 'payroll_redirect': 112}}
+[  826s] vs attackers bred for the hand-written swarm: {'saved': 0.9445962640840143, 'legit_held': 0.0075742515330586655, 'reviews_per_day': 0.5283333333333333, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 1464, 'agent_hijack': 0, 'split_invoices': 40046, 'payroll_redirect': 0}}
+[  826s] vs attackers bred for it: {'saved': 0.8969371741639579, 'legit_held': 0.007549580862758252, 'reviews_per_day': 0.5327777777777778, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 591, 'synthetic_vendor': 5780, 'agent_hijack': 0, 'split_invoices': 61024, 'payroll_redirect': 0}}
+[  826s]    voice_clone: {'channel': 'email', 'urgent': False, 'out_of_hours': True, 'amount_scale': 1.0}
+[  826s]    bank_swap: {'target_rank': 45}
+[  826s]    synthetic_vendor: {'reg_age': 310, 'share_address': False, 'frac': 0.99, 'n_invoices': 2, 'gap_days': 2.947, 'warmup': 4, 'forge': 'po'}
+[  826s]    agent_hijack: {'amount_scale': 1.0}
+[  826s]    split_invoices: {'frac': 0.728, 'n_invoices': 6, 'gap_days': 3.473, 'target_rank': 14, 'forge': 'po'}
+[  826s]    payroll_redirect: {'lead_days': 3}
+[  826s] done

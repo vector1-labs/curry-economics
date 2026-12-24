@@ -1,0 +1,26 @@
+{
+ "worlds": 5,
+ "intermediaries_per_world": 39,
+ "toll_booths_per_world": 6,
+ "gatekeepers_per_world": 3,
+ "four_readings": {
+  "auc": 1.0,
+  "toll_booths_in_top_6": 1.0,
+  "median_rank_of_gatekeepers": 33
+ },
+ "slime_mold_overuse_x_excess_take": {
+  "auc": 0.913,
+  "toll_booths_in_top_6": 0.7,
+  "median_rank_of_gatekeepers": 16
+ },
+ "share_kept": {
+  "auc": 0.856,
+  "toll_booths_in_top_6": 0.533,
+  "median_rank_of_gatekeepers": 2
+ },
+ "money_kept": {
+  "auc": 0.888,
+  "toll_booths_in_top_6": 0.6,
+  "median_rank_of_gatekeepers": 4
+ }
+}

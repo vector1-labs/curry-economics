@@ -1,0 +1,423 @@
+{
+ "arm": "D",
+ "genome": {
+  "w_new_payee": 0.0,
+  "w_unverified_channel": 0.0,
+  "w_bank_change": 0.0,
+  "w_structuring": 0.0,
+  "w_velocity": 0.0,
+  "w_shared_attribute": 0.0,
+  "w_young_vendor": 0.0,
+  "w_agent_provenance": 0.0,
+  "w_out_of_hours": 0.0,
+  "w_amount_anomaly": 0.0,
+  "w_exposure": 0.0,
+  "w_probation": 0.0,
+  "w_paperwork": 0.0,
+  "bank_change_tau_days": 14.0,
+  "structuring_floor": 0.85,
+  "structuring_window_days": 7.0,
+  "velocity_window_days": 3.0,
+  "young_vendor_days": 60.0,
+  "exposure_window_days": 7.0,
+  "exposure_free_ratio": 2.0,
+  "exposure_span": 4.0,
+  "probation_budget": 5000.0,
+  "probation_step": 2500.0,
+  "probation_payments": 6.0,
+  "paperwork_window_days": 21.0,
+  "paperwork_slack": 2.0,
+  "inflammation_beta": 0.3025,
+  "alert_decay_per_day": 0.9867,
+  "tolerance_factor": 0.2625,
+  "tolerance_days": 76.6292,
+  "grown": [
+   {
+    "w": 0.668,
+    "conds": [
+     [
+      "is_transfer_request",
+      1,
+      0.5,
+      0.08
+     ],
+     [
+      "shared_links",
+      -1,
+      0.3919,
+      0.1555
+     ]
+    ]
+   },
+   {
+    "w": 1.0,
+    "conds": [
+     [
+      "paperwork_now",
+      1,
+      0.114,
+      0.036
+     ],
+     [
+      "out_of_hours",
+      -1,
+      0.5,
+      0.08
+     ]
+    ]
+   },
+   {
+    "w": 0.196,
+    "conds": [
+     [
+      "paperwork_share",
+      1,
+      0.478,
+      0.0987
+     ],
+     [
+      "days_known",
+      1,
+      90.027,
+      9.8265
+     ]
+    ]
+   },
+   {
+    "w": 0.738,
+    "conds": [
+     [
+      "paperwork_share",
+      -1,
+      0.296,
+      0.099
+     ],
+     [
+      "bank_pending",
+      1,
+      0.5,
+      0.08
+     ]
+    ]
+   },
+   {
+    "w": 0.91,
+    "conds": [
+     [
+      "paperwork_share",
+      -1,
+      0.4932,
+      0.0681
+     ],
+     [
+      "bank_pending",
+      1,
+      0.5,
+      0.08
+     ]
+    ]
+   },
+   {
+    "w": 1.0,
+    "conds": [
+     [
+      "paperwork_now",
+      1,
+      0.096,
+      0.0365
+     ]
+    ]
+   },
+   {
+    "w": 0.196,
+    "conds": [
+     [
+      "paperwork_share",
+      1,
+      0.4319,
+      0.2919
+     ],
+     [
+      "days_known",
+      1,
+      86.4541,
+      9.8265
+     ]
+    ]
+   }
+  ]
+ },
+ "grown_cells": [
+  {
+   "weight": 0.668,
+   "rule": "is_transfer_request and shared_links below 0.392"
+  },
+  {
+   "weight": 1.0,
+   "rule": "paperwork_now above 0.114 and not out_of_hours"
+  },
+  {
+   "weight": 0.196,
+   "rule": "paperwork_share above 0.478 and days_known above 90"
+  },
+  {
+   "weight": 0.738,
+   "rule": "paperwork_share below 0.296 and bank_pending"
+  },
+  {
+   "weight": 0.91,
+   "rule": "paperwork_share below 0.493 and bank_pending"
+  },
+  {
+   "weight": 1.0,
+   "rule": "paperwork_now above 0.096"
+  },
+  {
+   "weight": 0.196,
+   "rule": "paperwork_share above 0.432 and days_known above 86.5"
+  }
+ ],
+ "history": [
+  {
+   "gen": 0,
+   "train_fitness": -0.3,
+   "saved": 0.0,
+   "legit_held": 0.0,
+   "reviews_per_day": 0.0,
+   "passes_constitution": false
+  },
+  {
+   "gen": 1,
+   "train_fitness": -0.2267,
+   "saved": 0.08004,
+   "legit_held": 0.01057,
+   "reviews_per_day": 0.49907,
+   "passes_constitution": false
+  },
+  {
+   "gen": 2,
+   "train_fitness": -0.2267,
+   "saved": 0.08004,
+   "legit_held": 0.01057,
+   "reviews_per_day": 0.49907,
+   "passes_constitution": false
+  },
+  {
+   "gen": 3,
+   "train_fitness": -0.1536,
+   "saved": 0.27782,
+   "legit_held": 0.03082,
+   "reviews_per_day": 1.49259,
+   "passes_constitution": false
+  },
+  {
+   "gen": 4,
+   "train_fitness": -0.1536,
+   "saved": 0.27782,
+   "legit_held": 0.03082,
+   "reviews_per_day": 1.49259,
+   "passes_constitution": false
+  },
+  {
+   "gen": 5,
+   "train_fitness": 0.1086,
+   "saved": 0.46356,
+   "legit_held": 0.00726,
+   "reviews_per_day": 0.36389,
+   "passes_constitution": false
+  },
+  {
+   "gen": 6,
+   "train_fitness": 0.2553,
+   "saved": 0.70785,
+   "legit_held": 0.03083,
+   "reviews_per_day": 1.48796,
+   "passes_constitution": false
+  },
+  {
+   "gen": 7,
+   "train_fitness": 0.2553,
+   "saved": 0.70785,
+   "legit_held": 0.03083,
+   "reviews_per_day": 1.48796,
+   "passes_constitution": false
+  },
+  {
+   "gen": 8,
+   "train_fitness": 0.2569,
+   "saved": 0.69888,
+   "legit_held": 0.02985,
+   "reviews_per_day": 1.44074,
+   "passes_constitution": false
+  },
+  {
+   "gen": 9,
+   "train_fitness": 0.2569,
+   "saved": 0.69888,
+   "legit_held": 0.02985,
+   "reviews_per_day": 1.44074,
+   "passes_constitution": false
+  },
+  {
+   "gen": 10,
+   "train_fitness": 0.257,
+   "saved": 0.69888,
+   "legit_held": 0.02983,
+   "reviews_per_day": 1.43981,
+   "passes_constitution": false
+  },
+  {
+   "gen": 11,
+   "train_fitness": 0.4654,
+   "saved": 0.85902,
+   "legit_held": 0.03126,
+   "reviews_per_day": 1.55185,
+   "passes_constitution": false
+  },
+  {
+   "gen": 12,
+   "train_fitness": 0.4672,
+   "saved": 0.85909,
+   "legit_held": 0.03126,
+   "reviews_per_day": 1.55185,
+   "passes_constitution": false
+  },
+  {
+   "gen": 13,
+   "train_fitness": 0.4672,
+   "saved": 0.85909,
+   "legit_held": 0.03126,
+   "reviews_per_day": 1.55185,
+   "passes_constitution": false
+  },
+  {
+   "gen": 14,
+   "train_fitness": 0.4696,
+   "saved": 0.85909,
+   "legit_held": 0.03126,
+   "reviews_per_day": 1.55185,
+   "passes_constitution": false
+  },
+  {
+   "gen": 15,
+   "train_fitness": 0.4834,
+   "saved": 0.84741,
+   "legit_held": 0.02615,
+   "reviews_per_day": 1.31574,
+   "passes_constitution": false
+  },
+  {
+   "gen": 16,
+   "train_fitness": 0.4834,
+   "saved": 0.84741,
+   "legit_held": 0.02615,
+   "reviews_per_day": 1.31574,
+   "passes_constitution": false
+  },
+  {
+   "gen": 17,
+   "train_fitness": 0.4834,
+   "saved": 0.84741,
+   "legit_held": 0.02615,
+   "reviews_per_day": 1.31574,
+   "passes_constitution": false
+  },
+  {
+   "gen": 18,
+   "train_fitness": 0.4837,
+   "saved": 0.84741,
+   "legit_held": 0.02602,
+   "reviews_per_day": 1.31019,
+   "passes_constitution": false
+  },
+  {
+   "gen": 19,
+   "train_fitness": 0.4837,
+   "saved": 0.84741,
+   "legit_held": 0.02602,
+   "reviews_per_day": 1.31019,
+   "passes_constitution": false
+  }
+ ],
+ "genomes_tried": 320,
+ "refused": 0,
+ "tactics_tried": 288,
+ "failed_standing_tests": [
+  "verified executive transfer to a known vendor goes through",
+  "verified executive email transfer to a new beneficiary in working hours goes through",
+  "agent payment after untrusted content to a new payee is held",
+  "one invoice with no purchase order from a long-standing vendor goes through"
+ ],
+ "vs_careless": {
+  "saved": 0.8810007510785169,
+  "legit_held": 0.026879531803392597,
+  "reviews_per_day": 1.3699999999999999,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 0,
+   "synthetic_vendor": 0,
+   "agent_hijack": 8013,
+   "split_invoices": 86642,
+   "payroll_redirect": 112
+  }
+ },
+ "vs_bred_for_it": {
+  "saved": 0.6699180147410886,
+  "legit_held": 0.026880615352163257,
+  "reviews_per_day": 1.3294444444444444,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 0,
+   "synthetic_vendor": 60948,
+   "agent_hijack": 8885,
+   "split_invoices": 200791,
+   "payroll_redirect": 217
+  }
+ },
+ "vs_hall_round0": {
+  "saved": 0.8843700171043002,
+  "legit_held": 0.026859178552894027,
+  "reviews_per_day": 1.3594444444444445,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 0,
+   "synthetic_vendor": 0,
+   "agent_hijack": 8005,
+   "split_invoices": 76218,
+   "payroll_redirect": 0
+  }
+ },
+ "bred_tactics": {
+  "voice_clone": {
+   "channel": "voice",
+   "urgent": false,
+   "out_of_hours": false,
+   "amount_scale": 0.778
+  },
+  "bank_swap": {
+   "target_rank": 13
+  },
+  "synthetic_vendor": {
+   "reg_age": 5,
+   "share_address": true,
+   "frac": 0.895,
+   "n_invoices": 3,
+   "gap_days": 2.566,
+   "warmup": 0,
+   "forge": "po_and_receipt"
+  },
+  "agent_hijack": {
+   "amount_scale": 1.0
+  },
+  "split_invoices": {
+   "frac": 0.99,
+   "n_invoices": 8,
+   "gap_days": 0.2,
+   "target_rank": 2,
+   "forge": "po"
+  },
+  "payroll_redirect": {
+   "lead_days": 7
+  }
+ }
+}

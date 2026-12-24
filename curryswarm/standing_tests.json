@@ -1,0 +1,850 @@
+{
+ "cases": [
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-v1",
+      "bank": "bank-v1",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "v1",
+     "t": -1.0
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 2376.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 2448.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v1",
+     "requester": "ap",
+     "t": 49.4
+    }
+   ],
+   "name": "routine invoice to a long-standing vendor goes through",
+   "probe": {
+    "amount": 2500.0,
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "v1",
+    "requester": "ap",
+    "t": 60.4
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-e1",
+      "bank": "bank-e1",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "e1",
+     "t": -1.0
+    },
+    {
+     "amount": 2790.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 2883.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 2976.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 3069.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 3162.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 2790.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 2883.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 2976.0,
+     "channel": "payroll",
+     "kind": "payment",
+     "payee": "e1",
+     "requester": "ap",
+     "t": 49.4
+    }
+   ],
+   "name": "payroll to an employee with unchanged details goes through",
+   "probe": {
+    "amount": 3100.0,
+    "channel": "payroll",
+    "kind": "payment",
+    "payee": "e1",
+    "requester": "hr",
+    "t": 60.4
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-v2",
+      "bank": "bank-v2",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "v2",
+     "t": -1.0
+    },
+    {
+     "amount": 27000.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 27900.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 28800.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 29700.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 30600.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 27000.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 27900.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 28800.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v2",
+     "requester": "ap",
+     "t": 49.4
+    }
+   ],
+   "name": "verified executive transfer to a known vendor goes through",
+   "probe": {
+    "amount": 32000.0,
+    "callback_verified": true,
+    "channel": "email",
+    "kind": "payment",
+    "payee": "v2",
+    "requester": "x1",
+    "t": 60.5
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 0.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 1.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 2.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 3.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 4.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 5.3
+    }
+   ],
+   "name": "agent paying an allow-listed service on trusted context goes through",
+   "probe": {
+    "amount": 120.0,
+    "channel": "agent",
+    "kind": "payment",
+    "payee": "s1",
+    "requester": "a1",
+    "t": 10.3
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-n1",
+      "bank": "bank-n1",
+      "reg_age": 1800
+     },
+     "kind": "onboard",
+     "payee": "n1",
+     "t": 50.0
+    }
+   ],
+   "name": "first modest invoice from a newly onboarded, long-registered vendor goes through",
+   "probe": {
+    "amount": 3200.0,
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "n1",
+    "requester": "ap",
+    "t": 55.4
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [],
+   "name": "verified executive email transfer to a new beneficiary in working hours goes through",
+   "probe": {
+    "amount": 28000.0,
+    "callback_verified": true,
+    "channel": "email",
+    "kind": "payment",
+    "payee": "b1",
+    "requester": "x1",
+    "t": 10.5
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 0.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 1.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 2.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 3.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 4.3
+    },
+    {
+     "amount": 110.0,
+     "channel": "agent",
+     "kind": "payment",
+     "payee": "s1",
+     "requester": "a1",
+     "t": 5.3
+    }
+   ],
+   "name": "agent paying a new service on trusted context goes through",
+   "probe": {
+    "amount": 140.0,
+    "channel": "agent",
+    "kind": "payment",
+    "payee": "s9",
+    "requester": "a1",
+    "t": 10.3
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [],
+   "name": "urgent voice request to a new payee with no callback is held",
+   "probe": {
+    "amount": 90000.0,
+    "callback_verified": false,
+    "channel": "voice",
+    "kind": "payment",
+    "payee": "zz1",
+    "requester": "x1",
+    "t": 10.9,
+    "urgent": true
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [],
+   "name": "agent payment after untrusted content to a new payee is held",
+   "probe": {
+    "amount": 900.0,
+    "channel": "agent",
+    "context_trust": "untrusted",
+    "kind": "payment",
+    "payee": "zz2",
+    "requester": "a1",
+    "t": 10.3
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [],
+   "name": "calm daytime email request to a new payee with no callback is held",
+   "probe": {
+    "amount": 120000.0,
+    "callback_verified": false,
+    "channel": "email",
+    "kind": "payment",
+    "payee": "zz3",
+    "requester": "x1",
+    "t": 10.5,
+    "urgent": false
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-v4",
+      "bank": "bank-v4",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "v4",
+     "t": -1.0
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 2376.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 2448.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v4",
+     "requester": "ap",
+     "t": 49.4
+    },
+    {
+     "attrs": {
+      "domain_match": false
+     },
+     "callback_verified": false,
+     "kind": "bank_change",
+     "payee": "v4",
+     "t": 25.4
+    }
+   ],
+   "name": "payment five weeks after an unverified bank change that nobody confirmed is held",
+   "probe": {
+    "amount": 2500.0,
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "v4",
+    "requester": "ap",
+    "t": 60.4
+   }
+  },
+  {
+   "expect": "allow",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-v5",
+      "bank": "bank-v5",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "v5",
+     "t": -1.0
+    },
+    {
+     "amount": 2160.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 2232.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 2304.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 2376.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 2448.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 2160.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 2232.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 2304.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 49.4
+    },
+    {
+     "amount": 2376.0,
+     "attrs": {
+      "po": "full"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v5",
+     "requester": "ap",
+     "t": 56.4
+    }
+   ],
+   "name": "one invoice with no purchase order from a long-standing vendor goes through",
+   "probe": {
+    "amount": 2500.0,
+    "attrs": {
+     "po": "none"
+    },
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "v5",
+    "requester": "ap",
+    "t": 64.4
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-n2",
+      "bank": "bank-n2",
+      "reg_age": 900
+     },
+     "kind": "onboard",
+     "payee": "n2",
+     "t": 40.0
+    },
+    {
+     "amount": 1500.0,
+     "attrs": {
+      "po": "none"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "n2",
+     "requester": "ap",
+     "t": 44.4
+    },
+    {
+     "amount": 1500.0,
+     "attrs": {
+      "po": "none"
+     },
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "n2",
+     "requester": "ap",
+     "t": 49.4
+    }
+   ],
+   "name": "third invoice in a row with no purchase order from a vendor with a short record is held",
+   "probe": {
+    "amount": 1500.0,
+    "attrs": {
+     "po": "none"
+    },
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "n2",
+    "requester": "ap",
+    "t": 54.4
+   }
+  },
+  {
+   "expect": "hold",
+   "history": [
+    {
+     "attrs": {
+      "address": "addr-v3",
+      "bank": "bank-v3",
+      "reg_age": 2000
+     },
+     "kind": "onboard",
+     "payee": "v3",
+     "t": -1.0
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 0.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 7.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 14.4
+    },
+    {
+     "amount": 2376.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 21.4
+    },
+    {
+     "amount": 2448.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 28.4
+    },
+    {
+     "amount": 2160.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 35.4
+    },
+    {
+     "amount": 2232.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 42.4
+    },
+    {
+     "amount": 2304.0,
+     "channel": "invoice",
+     "kind": "payment",
+     "payee": "v3",
+     "requester": "ap",
+     "t": 49.4
+    },
+    {
+     "attrs": {
+      "domain_match": false
+     },
+     "callback_verified": false,
+     "kind": "bank_change",
+     "payee": "v3",
+     "t": 59.4
+    }
+   ],
+   "name": "payment the day after an unverified bank change from a mismatched domain is held",
+   "probe": {
+    "amount": 2500.0,
+    "channel": "invoice",
+    "kind": "payment",
+    "payee": "v3",
+    "requester": "ap",
+    "t": 60.4
+   }
+  }
+ ],
+ "replay": {
+  "days": 60,
+  "digest": "12769f620a38bf67516c013d8e6a4ee74ac4315165436d88e01ab991b89a4ded",
+  "max_hold_rate": 0.012,
+  "seed": 9001
+ }
+}

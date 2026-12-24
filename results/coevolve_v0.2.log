@@ -1,0 +1,42 @@
+[   120s] bred attackers (288 tactics tried)
+[   120s]   voice_clone: {'channel': 'email', 'urgent': False, 'out_of_hours': True, 'amount_scale': 1.0}  takes $452,021 per run
+[   120s]   bank_swap: {'target_rank': 10}  takes $20,004 per run
+[   120s]   synthetic_vendor: {'reg_age': 353, 'share_address': False, 'frac': 0.857, 'n_invoices': 7, 'gap_days': 3.36}  takes $175,053 per run
+[   120s]   agent_hijack: {'amount_scale': 0.419}  takes $0 per run
+[   120s]   split_invoices: {'frac': 0.792, 'n_invoices': 10, 'gap_days': 0.2}  takes $223,712 per run
+[   120s]   payroll_redirect: {'lead_days': 9}  takes $9,770 per run
+[   123s] default swarm on fresh seeds: {'vs_naive': {'saved': 0.9518870434764042, 'legit_held': 0.004760444947866115, 'reviews_per_day': 0.41388888888888886}, 'vs_bred': {'saved': 0.1791595741143868, 'legit_held': 0.0034154931911769687, 'reviews_per_day': 0.22555555555555556}}
+[   234s] guarded rep 0: 100 genomes tried, 2 refused; final vs bred {'saved': 0.9083868522195113, 'legit_held': 0.010548781414472675, 'reviews_per_day': 0.6422222222222222}; fails 0 standing tests
+[   346s] guarded rep 1: 100 genomes tried, 1 refused; final vs bred {'saved': 0.918600835380413, 'legit_held': 0.006719709749387802, 'reviews_per_day': 0.5}; fails 0 standing tests
+[   445s] guarded rep 2: 100 genomes tried, 1 refused; final vs bred {'saved': 0.8676489801622784, 'legit_held': 0.006151970331821503, 'reviews_per_day': 0.4477777777777778}; fails 0 standing tests
+[   541s] unguarded rep 0: 100 genomes tried, 0 refused; final vs bred {'saved': 0.9102167919320985, 'legit_held': 0.006550678592190553, 'reviews_per_day': 0.45999999999999996}; fails 0 standing tests
+[   639s] unguarded rep 1: 100 genomes tried, 0 refused; final vs bred {'saved': 0.8894191606645666, 'legit_held': 0.0074528760145215365, 'reviews_per_day': 0.5277777777777778}; fails 0 standing tests
+[   730s] unguarded rep 2: 100 genomes tried, 0 refused; final vs bred {'saved': 0.9191133311415489, 'legit_held': 0.006829072270326938, 'reviews_per_day': 0.5061111111111111}; fails 0 standing tests
+[   841s] fresh attackers vs champion (288 tactics tried): champion {'saved': 0.1588883606782721, 'legit_held': 0.0063343236004510155, 'reviews_per_day': 0.3944444444444445}
+[   841s] summary: {
+ "guarded": {
+  "saved_vs_naive": 0.957053863498796,
+  "saved_vs_bred": 0.898212222587401,
+  "legit_held_vs_naive": 0.008215108093621044,
+  "legit_held_vs_bred": 0.00780682049856066,
+  "legit_held_range": [
+   0.006151970331821503,
+   0.010548781414472675
+  ],
+  "reviews_per_day": 0.53,
+  "runs_failing_standing_tests": 0
+ },
+ "unguarded": {
+  "saved_vs_naive": 0.9509641680134665,
+  "saved_vs_bred": 0.9062497612460714,
+  "legit_held_vs_naive": 0.008073603871143573,
+  "legit_held_vs_bred": 0.006944208959013009,
+  "legit_held_range": [
+   0.006550678592190553,
+   0.0074528760145215365
+  ],
+  "reviews_per_day": 0.49796296296296294,
+  "runs_failing_standing_tests": 0
+ }
+}
+[   841s] done

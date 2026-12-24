@@ -1,0 +1,170 @@
+{
+ "mne_physarum_gated_reviewed": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.0,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 1.0,
+   "in_top_10": 0.819,
+   "in_top_50": 0.889
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 1.0,
+   "in_top_10": 0.838,
+   "in_top_50": 0.9
+  },
+  "red_routes_on_top_10": 0.969,
+  "red_routes_on_top_50": 0.984,
+  "quiet_days_after_both_bursts_in_top_10": 0.879
+ },
+ "mne_physarum_gated_no_reviewer": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.0,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 1.0,
+   "in_top_10": 0.814,
+   "in_top_50": 0.872
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 1.0,
+   "in_top_10": 0.833,
+   "in_top_50": 0.885
+  },
+  "red_routes_on_top_10": 0.968,
+  "red_routes_on_top_50": 0.981,
+  "quiet_days_after_both_bursts_in_top_10": 0.879
+ },
+ "mne_physarum_ungated": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.0,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 88.5,
+   "in_top_10": 0.011,
+   "in_top_50": 0.417
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 57.0,
+   "in_top_10": 0.11,
+   "in_top_50": 0.475
+  },
+  "red_routes_on_top_10": 0.814,
+  "red_routes_on_top_50": 0.896,
+  "quiet_days_after_both_bursts_in_top_10": 0.0
+ },
+ "sprouting_blend_result_16": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.0,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 289.5,
+   "in_top_10": 0.003,
+   "in_top_50": 0.392
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 140.5,
+   "in_top_10": 0.102,
+   "in_top_50": 0.453
+  },
+  "red_routes_on_top_10": 0.812,
+  "red_routes_on_top_50": 0.877,
+  "quiet_days_after_both_bursts_in_top_10": 0.0
+ },
+ "count_most_accounts": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.5,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 36.0,
+   "in_top_10": 0.0,
+   "in_top_50": 0.919
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 36.0,
+   "in_top_10": 0.1,
+   "in_top_50": 0.927
+  },
+  "red_routes_on_top_10": 0.811,
+  "red_routes_on_top_50": 0.992,
+  "quiet_days_after_both_bursts_in_top_10": 0.0
+ },
+ "count_most_new_routes": {
+  "burst": {
+   "red_source_days": 40,
+   "median_rank": 1.0,
+   "in_top_10": 1.0,
+   "in_top_50": 1.0
+  },
+  "quiet": {
+   "red_source_days": 360,
+   "median_rank": 57.0,
+   "in_top_10": 0.0,
+   "in_top_50": 0.231
+  },
+  "all": {
+   "red_source_days": 400,
+   "median_rank": 56.0,
+   "in_top_10": 0.1,
+   "in_top_50": 0.307
+  },
+  "red_routes_on_top_10": 0.811,
+  "red_routes_on_top_50": 0.87,
+  "quiet_days_after_both_bursts_in_top_10": 0.0
+ },
+ "quiet_top10_mne_physarum_gated_reviewed_minus_mne_physarum_gated_no_reviewer": {
+  "mean": 0.006,
+  "se": 0.004,
+  "worlds_ahead": 2,
+  "worlds_behind": 0
+ },
+ "quiet_top10_mne_physarum_gated_reviewed_minus_mne_physarum_ungated": {
+  "mean": 0.808,
+  "se": 0.009,
+  "worlds_ahead": 20,
+  "worlds_behind": 0
+ },
+ "quiet_top10_mne_physarum_gated_reviewed_minus_sprouting_blend_result_16": {
+  "mean": 0.817,
+  "se": 0.01,
+  "worlds_ahead": 20,
+  "worlds_behind": 0
+ },
+ "quiet_top10_mne_physarum_gated_reviewed_minus_count_most_accounts": {
+  "mean": 0.819,
+  "se": 0.011,
+  "worlds_ahead": 20,
+  "worlds_behind": 0
+ },
+ "quiet_top10_mne_physarum_gated_reviewed_minus_count_most_new_routes": {
+  "mean": 0.819,
+  "se": 0.011,
+  "worlds_ahead": 20,
+  "worlds_behind": 0
+ }
+}

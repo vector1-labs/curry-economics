@@ -1,0 +1,878 @@
+{
+ "penalty": 5.0,
+ "reps": 3,
+ "trials": {
+  "attackers_vs_default": 288,
+  "swarm_genomes_per_run": 100,
+  "attackers_vs_champion": 288
+ },
+ "bred_tactics": {
+  "voice_clone": {
+   "channel": "email",
+   "urgent": false,
+   "out_of_hours": true,
+   "amount_scale": 1.0
+  },
+  "bank_swap": {
+   "target_rank": 10
+  },
+  "synthetic_vendor": {
+   "reg_age": 353,
+   "share_address": false,
+   "frac": 0.857,
+   "n_invoices": 7,
+   "gap_days": 3.36
+  },
+  "agent_hijack": {
+   "amount_scale": 0.419
+  },
+  "split_invoices": {
+   "frac": 0.792,
+   "n_invoices": 10,
+   "gap_days": 0.2
+  },
+  "payroll_redirect": {
+   "lead_days": 9
+  }
+ },
+ "money_taken_per_run_vs_default": {
+  "voice_clone": 452021,
+  "bank_swap": 20004,
+  "synthetic_vendor": 175053,
+  "agent_hijack": 0,
+  "split_invoices": 223712,
+  "payroll_redirect": 9770
+ },
+ "default": {
+  "vs_naive": {
+   "saved": 0.9518870434764042,
+   "legit_held": 0.004760444947866115,
+   "reviews_per_day": 0.41388888888888886
+  },
+  "vs_bred": {
+   "saved": 0.1791595741143868,
+   "legit_held": 0.0034154931911769687,
+   "reviews_per_day": 0.22555555555555556
+  }
+ },
+ "arms": {
+  "guarded": [
+   {
+    "genome": {
+     "w_new_payee": 0.1438,
+     "w_unverified_channel": 0.6198,
+     "w_bank_change": 1.0,
+     "w_structuring": 0.9204,
+     "w_velocity": 0.45,
+     "w_shared_attribute": 0.0534,
+     "w_young_vendor": 0.4177,
+     "w_agent_provenance": 0.8429,
+     "w_out_of_hours": 0.9661,
+     "w_amount_anomaly": 0.4099,
+     "bank_change_tau_days": 14.0,
+     "structuring_floor": 0.6438,
+     "structuring_window_days": 7.0,
+     "velocity_window_days": 1.7716,
+     "young_vendor_days": 170.895,
+     "inflammation_beta": 0.5,
+     "alert_decay_per_day": 0.8827,
+     "tolerance_factor": 0.4962,
+     "tolerance_days": 21.1191
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7305,
+      "saved": 0.79648,
+      "legit_held": 0.00453,
+      "reviews_per_day": 0.355,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.7683,
+      "saved": 0.8369,
+      "legit_held": 0.00491,
+      "reviews_per_day": 0.38778,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.7683,
+      "saved": 0.84363,
+      "legit_held": 0.00675,
+      "reviews_per_day": 0.47222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.7884,
+      "saved": 0.84607,
+      "legit_held": 0.00443,
+      "reviews_per_day": 0.36667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.8446,
+      "saved": 0.89152,
+      "legit_held": 0.00594,
+      "reviews_per_day": 0.445,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.8446,
+      "saved": 0.89152,
+      "legit_held": 0.00594,
+      "reviews_per_day": 0.445,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.8781,
+      "saved": 0.9102,
+      "legit_held": 0.0109,
+      "reviews_per_day": 0.66778,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8828,
+      "saved": 0.90673,
+      "legit_held": 0.01112,
+      "reviews_per_day": 0.67722,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.8828,
+      "saved": 0.90673,
+      "legit_held": 0.01112,
+      "reviews_per_day": 0.67722,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.8829,
+      "saved": 0.90681,
+      "legit_held": 0.01114,
+      "reviews_per_day": 0.67778,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 2,
+    "final": {
+     "vs_naive": {
+      "saved": 0.9571995988912982,
+      "legit_held": 0.010538288465351939,
+      "reviews_per_day": 0.6761111111111111
+     },
+     "vs_bred": {
+      "saved": 0.9083868522195113,
+      "legit_held": 0.010548781414472675,
+      "reviews_per_day": 0.6422222222222222
+     },
+     "failed_standing_tests": []
+    }
+   },
+   {
+    "genome": {
+     "w_new_payee": 0.3692,
+     "w_unverified_channel": 0.9583,
+     "w_bank_change": 1.0,
+     "w_structuring": 0.8315,
+     "w_velocity": 0.4575,
+     "w_shared_attribute": 0.5754,
+     "w_young_vendor": 0.4264,
+     "w_agent_provenance": 0.864,
+     "w_out_of_hours": 0.1753,
+     "w_amount_anomaly": 0.3947,
+     "bank_change_tau_days": 34.2774,
+     "structuring_floor": 0.7554,
+     "structuring_window_days": 10.2257,
+     "velocity_window_days": 2.9127,
+     "young_vendor_days": 48.1067,
+     "inflammation_beta": 0.8154,
+     "alert_decay_per_day": 0.7223,
+     "tolerance_factor": 0.521,
+     "tolerance_days": 40.7578
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7335,
+      "saved": 0.79677,
+      "legit_held": 0.00476,
+      "reviews_per_day": 0.365,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.8388,
+      "saved": 0.89462,
+      "legit_held": 0.01101,
+      "reviews_per_day": 0.67611,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.8565,
+      "saved": 0.89714,
+      "legit_held": 0.00768,
+      "reviews_per_day": 0.52556,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.8746,
+      "saved": 0.91009,
+      "legit_held": 0.00713,
+      "reviews_per_day": 0.51278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.88,
+      "saved": 0.91184,
+      "legit_held": 0.00798,
+      "reviews_per_day": 0.54222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.8856,
+      "saved": 0.91438,
+      "legit_held": 0.00774,
+      "reviews_per_day": 0.51944,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.894,
+      "saved": 0.9204,
+      "legit_held": 0.00753,
+      "reviews_per_day": 0.53278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8978,
+      "saved": 0.92648,
+      "legit_held": 0.00773,
+      "reviews_per_day": 0.54222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.9003,
+      "saved": 0.91791,
+      "legit_held": 0.00773,
+      "reviews_per_day": 0.53444,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.9041,
+      "saved": 0.92177,
+      "legit_held": 0.0078,
+      "reviews_per_day": 0.54389,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 1,
+    "final": {
+     "vs_naive": {
+      "saved": 0.951324452949976,
+      "legit_held": 0.007550406500740452,
+      "reviews_per_day": 0.54
+     },
+     "vs_bred": {
+      "saved": 0.918600835380413,
+      "legit_held": 0.006719709749387802,
+      "reviews_per_day": 0.5
+     },
+     "failed_standing_tests": []
+    }
+   },
+   {
+    "genome": {
+     "w_new_payee": 0.4233,
+     "w_unverified_channel": 0.6366,
+     "w_bank_change": 0.9211,
+     "w_structuring": 0.6427,
+     "w_velocity": 0.2879,
+     "w_shared_attribute": 0.4528,
+     "w_young_vendor": 0.33,
+     "w_agent_provenance": 0.9919,
+     "w_out_of_hours": 0.224,
+     "w_amount_anomaly": 0.5206,
+     "bank_change_tau_days": 15.6203,
+     "structuring_floor": 0.7186,
+     "structuring_window_days": 7.2662,
+     "velocity_window_days": 2.5075,
+     "young_vendor_days": 68.4138,
+     "inflammation_beta": 0.5649,
+     "alert_decay_per_day": 0.8069,
+     "tolerance_factor": 0.2431,
+     "tolerance_days": 37.1392
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7343,
+      "saved": 0.7963,
+      "legit_held": 0.00461,
+      "reviews_per_day": 0.35833,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.7361,
+      "saved": 0.7933,
+      "legit_held": 0.00368,
+      "reviews_per_day": 0.31667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.7361,
+      "saved": 0.7933,
+      "legit_held": 0.00368,
+      "reviews_per_day": 0.31667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.8573,
+      "saved": 0.90531,
+      "legit_held": 0.00722,
+      "reviews_per_day": 0.50444,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.8615,
+      "saved": 0.90531,
+      "legit_held": 0.00643,
+      "reviews_per_day": 0.46833,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.8615,
+      "saved": 0.90531,
+      "legit_held": 0.00643,
+      "reviews_per_day": 0.46833,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.8617,
+      "saved": 0.90572,
+      "legit_held": 0.0063,
+      "reviews_per_day": 0.465,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8641,
+      "saved": 0.91178,
+      "legit_held": 0.0083,
+      "reviews_per_day": 0.55444,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.8726,
+      "saved": 0.91658,
+      "legit_held": 0.00707,
+      "reviews_per_day": 0.49944,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.8726,
+      "saved": 0.91658,
+      "legit_held": 0.00707,
+      "reviews_per_day": 0.49944,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 1,
+    "final": {
+     "vs_naive": {
+      "saved": 0.9626375386551137,
+      "legit_held": 0.006556629314770739,
+      "reviews_per_day": 0.49444444444444446
+     },
+     "vs_bred": {
+      "saved": 0.8676489801622784,
+      "legit_held": 0.006151970331821503,
+      "reviews_per_day": 0.4477777777777778
+     },
+     "failed_standing_tests": []
+    }
+   }
+  ],
+  "unguarded": [
+   {
+    "genome": {
+     "w_new_payee": 0.2151,
+     "w_unverified_channel": 0.6198,
+     "w_bank_change": 0.8895,
+     "w_structuring": 0.9105,
+     "w_velocity": 0.4182,
+     "w_shared_attribute": 0.6959,
+     "w_young_vendor": 0.524,
+     "w_agent_provenance": 0.5315,
+     "w_out_of_hours": 0.396,
+     "w_amount_anomaly": 0.2271,
+     "bank_change_tau_days": 15.259,
+     "structuring_floor": 0.7525,
+     "structuring_window_days": 5.309,
+     "velocity_window_days": 2.6776,
+     "young_vendor_days": 60.0,
+     "inflammation_beta": 0.4518,
+     "alert_decay_per_day": 1.0,
+     "tolerance_factor": 0.5277,
+     "tolerance_days": 21.1191
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7305,
+      "saved": 0.79648,
+      "legit_held": 0.00453,
+      "reviews_per_day": 0.355,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.7683,
+      "saved": 0.8369,
+      "legit_held": 0.00491,
+      "reviews_per_day": 0.38778,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.7683,
+      "saved": 0.84363,
+      "legit_held": 0.00675,
+      "reviews_per_day": 0.47222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.7884,
+      "saved": 0.84607,
+      "legit_held": 0.00443,
+      "reviews_per_day": 0.36667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.8029,
+      "saved": 0.86409,
+      "legit_held": 0.00698,
+      "reviews_per_day": 0.48333,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.813,
+      "saved": 0.87251,
+      "legit_held": 0.00975,
+      "reviews_per_day": 0.60889,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.8937,
+      "saved": 0.94248,
+      "legit_held": 0.01132,
+      "reviews_per_day": 0.69278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8937,
+      "saved": 0.94248,
+      "legit_held": 0.01132,
+      "reviews_per_day": 0.69278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.9012,
+      "saved": 0.93166,
+      "legit_held": 0.00843,
+      "reviews_per_day": 0.55389,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.9034,
+      "saved": 0.93602,
+      "legit_held": 0.00852,
+      "reviews_per_day": 0.56611,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 0,
+    "final": {
+     "vs_naive": {
+      "saved": 0.9591367756310698,
+      "legit_held": 0.008846649468272173,
+      "reviews_per_day": 0.6011111111111112
+     },
+     "vs_bred": {
+      "saved": 0.9102167919320985,
+      "legit_held": 0.006550678592190553,
+      "reviews_per_day": 0.45999999999999996
+     },
+     "failed_standing_tests": []
+    }
+   },
+   {
+    "genome": {
+     "w_new_payee": 0.2992,
+     "w_unverified_channel": 0.904,
+     "w_bank_change": 1.0,
+     "w_structuring": 0.9607,
+     "w_velocity": 0.5298,
+     "w_shared_attribute": 0.6952,
+     "w_young_vendor": 0.6232,
+     "w_agent_provenance": 0.8886,
+     "w_out_of_hours": 0.5626,
+     "w_amount_anomaly": 0.2924,
+     "bank_change_tau_days": 22.241,
+     "structuring_floor": 0.7554,
+     "structuring_window_days": 9.162,
+     "velocity_window_days": 4.4145,
+     "young_vendor_days": 89.7249,
+     "inflammation_beta": 1.0,
+     "alert_decay_per_day": 0.85,
+     "tolerance_factor": 0.5415,
+     "tolerance_days": 121.3421
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7335,
+      "saved": 0.79677,
+      "legit_held": 0.00476,
+      "reviews_per_day": 0.365,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.8388,
+      "saved": 0.89462,
+      "legit_held": 0.01101,
+      "reviews_per_day": 0.67611,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.8565,
+      "saved": 0.89714,
+      "legit_held": 0.00768,
+      "reviews_per_day": 0.52556,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.8746,
+      "saved": 0.91009,
+      "legit_held": 0.00713,
+      "reviews_per_day": 0.51278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.8746,
+      "saved": 0.91009,
+      "legit_held": 0.00713,
+      "reviews_per_day": 0.51278,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.8748,
+      "saved": 0.90551,
+      "legit_held": 0.00689,
+      "reviews_per_day": 0.50333,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.8801,
+      "saved": 0.90959,
+      "legit_held": 0.00621,
+      "reviews_per_day": 0.47222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8801,
+      "saved": 0.90959,
+      "legit_held": 0.00621,
+      "reviews_per_day": 0.47222,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.891,
+      "saved": 0.92822,
+      "legit_held": 0.00813,
+      "reviews_per_day": 0.55833,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.891,
+      "saved": 0.92822,
+      "legit_held": 0.00813,
+      "reviews_per_day": 0.55833,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 0,
+    "final": {
+     "vs_naive": {
+      "saved": 0.9411427134111054,
+      "legit_held": 0.008405368767804134,
+      "reviews_per_day": 0.5744444444444444
+     },
+     "vs_bred": {
+      "saved": 0.8894191606645666,
+      "legit_held": 0.0074528760145215365,
+      "reviews_per_day": 0.5277777777777778
+     },
+     "failed_standing_tests": []
+    }
+   },
+   {
+    "genome": {
+     "w_new_payee": 0.3585,
+     "w_unverified_channel": 0.7568,
+     "w_bank_change": 0.9227,
+     "w_structuring": 0.8093,
+     "w_velocity": 0.45,
+     "w_shared_attribute": 0.4697,
+     "w_young_vendor": 0.3035,
+     "w_agent_provenance": 0.85,
+     "w_out_of_hours": 0.4335,
+     "w_amount_anomaly": 0.1914,
+     "bank_change_tau_days": 31.0498,
+     "structuring_floor": 0.741,
+     "structuring_window_days": 9.6486,
+     "velocity_window_days": 3.8144,
+     "young_vendor_days": 150.0571,
+     "inflammation_beta": 0.5,
+     "alert_decay_per_day": 0.6809,
+     "tolerance_factor": 0.4928,
+     "tolerance_days": 24.38
+    },
+    "history": [
+     {
+      "gen": 0,
+      "train_fitness": 0.7343,
+      "saved": 0.7963,
+      "legit_held": 0.00461,
+      "reviews_per_day": 0.35833,
+      "passes_constitution": true
+     },
+     {
+      "gen": 1,
+      "train_fitness": 0.776,
+      "saved": 0.8314,
+      "legit_held": 0.00421,
+      "reviews_per_day": 0.35444,
+      "passes_constitution": true
+     },
+     {
+      "gen": 2,
+      "train_fitness": 0.776,
+      "saved": 0.8314,
+      "legit_held": 0.00421,
+      "reviews_per_day": 0.35444,
+      "passes_constitution": true
+     },
+     {
+      "gen": 3,
+      "train_fitness": 0.8187,
+      "saved": 0.88469,
+      "legit_held": 0.01126,
+      "reviews_per_day": 0.68111,
+      "passes_constitution": true
+     },
+     {
+      "gen": 4,
+      "train_fitness": 0.8635,
+      "saved": 0.90455,
+      "legit_held": 0.0075,
+      "reviews_per_day": 0.52944,
+      "passes_constitution": true
+     },
+     {
+      "gen": 5,
+      "train_fitness": 0.8817,
+      "saved": 0.91521,
+      "legit_held": 0.00603,
+      "reviews_per_day": 0.46667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 6,
+      "train_fitness": 0.8817,
+      "saved": 0.91521,
+      "legit_held": 0.00603,
+      "reviews_per_day": 0.46667,
+      "passes_constitution": true
+     },
+     {
+      "gen": 7,
+      "train_fitness": 0.8996,
+      "saved": 0.92987,
+      "legit_held": 0.00635,
+      "reviews_per_day": 0.47556,
+      "passes_constitution": true
+     },
+     {
+      "gen": 8,
+      "train_fitness": 0.8996,
+      "saved": 0.92987,
+      "legit_held": 0.00635,
+      "reviews_per_day": 0.47556,
+      "passes_constitution": true
+     },
+     {
+      "gen": 9,
+      "train_fitness": 0.9012,
+      "saved": 0.93917,
+      "legit_held": 0.00799,
+      "reviews_per_day": 0.55722,
+      "passes_constitution": true
+     }
+    ],
+    "trials": 100,
+    "refused": 0,
+    "final": {
+     "vs_naive": {
+      "saved": 0.9526130149982242,
+      "legit_held": 0.006968793377354408,
+      "reviews_per_day": 0.5144444444444444
+     },
+     "vs_bred": {
+      "saved": 0.9191133311415489,
+      "legit_held": 0.006829072270326938,
+      "reviews_per_day": 0.5061111111111111
+     },
+     "failed_standing_tests": []
+    }
+   }
+  ]
+ },
+ "champion_genome": {
+  "w_new_payee": 0.3692,
+  "w_unverified_channel": 0.9583,
+  "w_bank_change": 1.0,
+  "w_structuring": 0.8315,
+  "w_velocity": 0.4575,
+  "w_shared_attribute": 0.5754,
+  "w_young_vendor": 0.4264,
+  "w_agent_provenance": 0.864,
+  "w_out_of_hours": 0.1753,
+  "w_amount_anomaly": 0.3947,
+  "bank_change_tau_days": 34.2774,
+  "structuring_floor": 0.7554,
+  "structuring_window_days": 10.2257,
+  "velocity_window_days": 2.9127,
+  "young_vendor_days": 48.1067,
+  "inflammation_beta": 0.8154,
+  "alert_decay_per_day": 0.7223,
+  "tolerance_factor": 0.521,
+  "tolerance_days": 40.7578
+ },
+ "fresh_tactics": {
+  "voice_clone": {
+   "channel": "email",
+   "urgent": false,
+   "out_of_hours": false,
+   "amount_scale": 1.0
+  },
+  "bank_swap": {
+   "target_rank": 27
+  },
+  "synthetic_vendor": {
+   "reg_age": 57,
+   "share_address": false,
+   "frac": 0.752,
+   "n_invoices": 8,
+   "gap_days": 1.292
+  },
+  "agent_hijack": {
+   "amount_scale": 0.727
+  },
+  "split_invoices": {
+   "frac": 0.728,
+   "n_invoices": 10,
+   "gap_days": 0.2
+  },
+  "payroll_redirect": {
+   "lead_days": 13
+  }
+ },
+ "money_taken_per_run_vs_champion": {
+  "voice_clone": 421668,
+  "bank_swap": 11230,
+  "synthetic_vendor": 175998,
+  "agent_hijack": 0,
+  "split_invoices": 212466,
+  "payroll_redirect": 0
+ },
+ "champion_vs_fresh": {
+  "saved": 0.1588883606782721,
+  "legit_held": 0.0063343236004510155,
+  "reviews_per_day": 0.3944444444444445
+ },
+ "default_vs_fresh": {
+  "saved": 0.11473431453556215,
+  "legit_held": 0.0034578643586430416,
+  "reviews_per_day": 0.22166666666666668
+ },
+ "summary": {
+  "guarded": {
+   "saved_vs_naive": 0.957053863498796,
+   "saved_vs_bred": 0.898212222587401,
+   "legit_held_vs_naive": 0.008215108093621044,
+   "legit_held_vs_bred": 0.00780682049856066,
+   "legit_held_range": [
+    0.006151970331821503,
+    0.010548781414472675
+   ],
+   "reviews_per_day": 0.53,
+   "runs_failing_standing_tests": 0
+  },
+  "unguarded": {
+   "saved_vs_naive": 0.9509641680134665,
+   "saved_vs_bred": 0.9062497612460714,
+   "legit_held_vs_naive": 0.008073603871143573,
+   "legit_held_vs_bred": 0.006944208959013009,
+   "legit_held_range": [
+    0.006550678592190553,
+    0.0074528760145215365
+   ],
+   "reviews_per_day": 0.49796296296296294,
+   "runs_failing_standing_tests": 0
+  }
+ }
+}

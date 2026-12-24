@@ -1,0 +1,99 @@
+{
+ "contracts_scored": 2141,
+ "collusive": 253,
+ "tube_rule": {
+  "auc": 0.877,
+  "rigged_share_in_top_5_percent": 0.252
+ },
+ "plain_count": {
+  "auc": 0.919,
+  "rigged_share_in_top_5_percent": 1.0
+ },
+ "few_bidders": {
+  "auc": 0.269,
+  "rigged_share_in_top_5_percent": 0.009
+ },
+ "rank_of_convicted_pairs_among_pairs": {
+  "pairs": 423,
+  "tube_rule": [
+   2,
+   6,
+   8
+  ],
+  "plain_count": [
+   1,
+   5,
+   6
+  ]
+ },
+ "rank_of_convicted_firms_among_firms": {
+  "firms": 110,
+  "tube_rule": [
+   3,
+   4,
+   11
+  ]
+ },
+ "strongest_tubes": [
+  [
+   "DAIRYMENS",
+   "HILLSIDE",
+   0.371,
+   false
+  ],
+  [
+   "H.MEYER",
+   "LOUISTRAUTH",
+   0.333,
+   true
+  ],
+  [
+   "GARVERDAIRY",
+   "HOWARDSDISTRIBU",
+   0.217,
+   false
+  ],
+  [
+   "ALLENDAIRY",
+   "ARPSDAIRY",
+   0.198,
+   false
+  ],
+  [
+   "FLAVORICH",
+   "JOHNSON'SDAIRY",
+   0.189,
+   false
+  ],
+  [
+   "COORSBROTHERS",
+   "LOUISTRAUTH",
+   0.184,
+   true
+  ],
+  [
+   "CLAXONDISTRIBUT",
+   "RATLIFFEDISTRBU",
+   0.169,
+   false
+  ],
+  [
+   "COORSBROTHERS",
+   "H.MEYER",
+   0.167,
+   true
+  ],
+  [
+   "BROUGHTON",
+   "VALLEYBELL",
+   0.164,
+   false
+  ],
+  [
+   "REITER",
+   "SUPERIOR",
+   0.152,
+   false
+  ]
+ ]
+}

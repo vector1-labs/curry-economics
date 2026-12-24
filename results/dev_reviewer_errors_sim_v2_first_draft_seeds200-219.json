@@ -1,0 +1,146 @@
+{
+ "mne_physarum|false_clear=0.0|false_escalate=0.0": {
+  "quiet_in_top_10": 0.519,
+  "se": 0.021
+ },
+ "mne_physarum|false_clear=0.0|false_escalate=0.1": {
+  "quiet_in_top_10": 0.444,
+  "se": 0.028
+ },
+ "mne_physarum|false_clear=0.0|false_escalate=0.3": {
+  "quiet_in_top_10": 0.394,
+  "se": 0.033
+ },
+ "mne_physarum|false_clear=0.1|false_escalate=0.0": {
+  "quiet_in_top_10": 0.486,
+  "se": 0.032
+ },
+ "mne_physarum|false_clear=0.1|false_escalate=0.1": {
+  "quiet_in_top_10": 0.431,
+  "se": 0.028
+ },
+ "mne_physarum|false_clear=0.1|false_escalate=0.3": {
+  "quiet_in_top_10": 0.378,
+  "se": 0.033
+ },
+ "mne_physarum|false_clear=0.3|false_escalate=0.0": {
+  "quiet_in_top_10": 0.428,
+  "se": 0.048
+ },
+ "mne_physarum|false_clear=0.3|false_escalate=0.1": {
+  "quiet_in_top_10": 0.358,
+  "se": 0.041
+ },
+ "mne_physarum|false_clear=0.3|false_escalate=0.3": {
+  "quiet_in_top_10": 0.347,
+  "se": 0.038
+ },
+ "new_routes_watch_list|false_clear=0.0|false_escalate=0.0": {
+  "quiet_in_top_10": 0.578,
+  "se": 0.017
+ },
+ "new_routes_watch_list|false_clear=0.0|false_escalate=0.1": {
+  "quiet_in_top_10": 0.578,
+  "se": 0.017
+ },
+ "new_routes_watch_list|false_clear=0.0|false_escalate=0.3": {
+  "quiet_in_top_10": 0.578,
+  "se": 0.017
+ },
+ "new_routes_watch_list|false_clear=0.1|false_escalate=0.0": {
+  "quiet_in_top_10": 0.322,
+  "se": 0.048
+ },
+ "new_routes_watch_list|false_clear=0.1|false_escalate=0.1": {
+  "quiet_in_top_10": 0.406,
+  "se": 0.045
+ },
+ "new_routes_watch_list|false_clear=0.1|false_escalate=0.3": {
+  "quiet_in_top_10": 0.381,
+  "se": 0.041
+ },
+ "new_routes_watch_list|false_clear=0.3|false_escalate=0.0": {
+  "quiet_in_top_10": 0.133,
+  "se": 0.029
+ },
+ "new_routes_watch_list|false_clear=0.3|false_escalate=0.1": {
+  "quiet_in_top_10": 0.211,
+  "se": 0.032
+ },
+ "new_routes_watch_list|false_clear=0.3|false_escalate=0.3": {
+  "quiet_in_top_10": 0.178,
+  "se": 0.025
+ },
+ "new_routes_voting_watch_list|false_clear=0.0|false_escalate=0.0": {
+  "quiet_in_top_10": 0.578,
+  "se": 0.017
+ },
+ "new_routes_voting_watch_list|false_clear=0.0|false_escalate=0.1": {
+  "quiet_in_top_10": 0.578,
+  "se": 0.017
+ },
+ "new_routes_voting_watch_list|false_clear=0.0|false_escalate=0.3": {
+  "quiet_in_top_10": 0.561,
+  "se": 0.006
+ },
+ "new_routes_voting_watch_list|false_clear=0.1|false_escalate=0.0": {
+  "quiet_in_top_10": 0.478,
+  "se": 0.052
+ },
+ "new_routes_voting_watch_list|false_clear=0.1|false_escalate=0.1": {
+  "quiet_in_top_10": 0.439,
+  "se": 0.058
+ },
+ "new_routes_voting_watch_list|false_clear=0.1|false_escalate=0.3": {
+  "quiet_in_top_10": 0.483,
+  "se": 0.044
+ },
+ "new_routes_voting_watch_list|false_clear=0.3|false_escalate=0.0": {
+  "quiet_in_top_10": 0.264,
+  "se": 0.058
+ },
+ "new_routes_voting_watch_list|false_clear=0.3|false_escalate=0.1": {
+  "quiet_in_top_10": 0.278,
+  "se": 0.063
+ },
+ "new_routes_voting_watch_list|false_clear=0.3|false_escalate=0.3": {
+  "quiet_in_top_10": 0.261,
+  "se": 0.059
+ },
+ "mne_physarum_2|false_clear=0.0|false_escalate=0.0": {
+  "quiet_in_top_10": 0.892,
+  "se": 0.006
+ },
+ "mne_physarum_2|false_clear=0.0|false_escalate=0.1": {
+  "quiet_in_top_10": 0.864,
+  "se": 0.031
+ },
+ "mne_physarum_2|false_clear=0.0|false_escalate=0.3": {
+  "quiet_in_top_10": 0.678,
+  "se": 0.065
+ },
+ "mne_physarum_2|false_clear=0.1|false_escalate=0.0": {
+  "quiet_in_top_10": 0.778,
+  "se": 0.062
+ },
+ "mne_physarum_2|false_clear=0.1|false_escalate=0.1": {
+  "quiet_in_top_10": 0.683,
+  "se": 0.074
+ },
+ "mne_physarum_2|false_clear=0.1|false_escalate=0.3": {
+  "quiet_in_top_10": 0.656,
+  "se": 0.067
+ },
+ "mne_physarum_2|false_clear=0.3|false_escalate=0.0": {
+  "quiet_in_top_10": 0.456,
+  "se": 0.09
+ },
+ "mne_physarum_2|false_clear=0.3|false_escalate=0.1": {
+  "quiet_in_top_10": 0.425,
+  "se": 0.087
+ },
+ "mne_physarum_2|false_clear=0.3|false_escalate=0.3": {
+  "quiet_in_top_10": 0.386,
+  "se": 0.072
+ }
+}

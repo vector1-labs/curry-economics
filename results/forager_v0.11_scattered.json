@@ -1,0 +1,195 @@
+{
+ "seeds": [
+  4000,
+  4099
+ ],
+ "fractions": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "layout": "scattered",
+ "messy": false,
+ "uniform": {
+  "found_share": [
+   0.131,
+   0.282,
+   0.438,
+   0.57,
+   0.686,
+   0.882,
+   0.995
+  ],
+  "false_findings": [
+   0.53,
+   0.17,
+   0.11,
+   0.05,
+   0.08,
+   0,
+   0
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 6,
+   "cheap_path": 5.18,
+   "conflict": 1.95
+  },
+  "graphs_with_everything_found_by_50pct": 0
+ },
+ "uniform_infer": {
+  "found_share": [
+   0.131,
+   0.288,
+   0.457,
+   0.595,
+   0.716,
+   0.919,
+   0.995
+  ],
+  "false_findings": [
+   0.53,
+   0.17,
+   0.11,
+   0.05,
+   0.08,
+   0,
+   0
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 6,
+   "cheap_path": 5.18,
+   "conflict": 2.52
+  },
+  "graphs_with_everything_found_by_50pct": 0
+ },
+ "amoeba_hindsight": {
+  "found_share": [
+   0.133,
+   0.284,
+   0.427,
+   0.535,
+   0.641,
+   0.873,
+   0.995
+  ],
+  "false_findings": [
+   0.84,
+   0.25,
+   0.18,
+   0.14,
+   0.17,
+   0.03,
+   0
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 6.3,
+   "cheap_path": 3.87,
+   "conflict": 2.63
+  },
+  "graphs_with_everything_found_by_50pct": 0
+ },
+ "forager_no_trace": {
+  "found_share": [
+   0.241,
+   0.469,
+   0.67,
+   0.821,
+   0.969,
+   0.994,
+   0.995
+  ],
+  "false_findings": [
+   0.26,
+   0.09,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 11.1,
+   "cheap_path": 8.87,
+   "conflict": 0.14
+  },
+  "graphs_with_everything_found_by_50pct": 71
+ },
+ "forager": {
+  "found_share": [
+   0.242,
+   0.517,
+   0.702,
+   0.802,
+   0.964,
+   0.995,
+   0.995
+  ],
+  "false_findings": [
+   0.18,
+   0.05,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 11.38,
+   "cheap_path": 9.67,
+   "conflict": 0
+  },
+  "graphs_with_everything_found_by_50pct": 76
+ },
+ "forager_minus_uniform_at_30pct": {
+  "mean": 0.264,
+  "se": 0.01,
+  "ahead": 99,
+  "behind": 0
+ },
+ "forager_minus_uniform_at_50pct": {
+  "mean": 0.278,
+  "se": 0.012,
+  "ahead": 96,
+  "behind": 3
+ },
+ "forager_minus_uniform_infer_at_30pct": {
+  "mean": 0.245,
+  "se": 0.01,
+  "ahead": 99,
+  "behind": 1
+ },
+ "forager_minus_uniform_infer_at_50pct": {
+  "mean": 0.248,
+  "se": 0.011,
+  "ahead": 95,
+  "behind": 3
+ },
+ "forager_minus_amoeba_hindsight_at_30pct": {
+  "mean": 0.275,
+  "se": 0.011,
+  "ahead": 99,
+  "behind": 1
+ },
+ "forager_minus_amoeba_hindsight_at_50pct": {
+  "mean": 0.323,
+  "se": 0.013,
+  "ahead": 97,
+  "behind": 2
+ },
+ "forager_minus_forager_no_trace_at_30pct": {
+  "mean": 0.031,
+  "se": 0.011,
+  "ahead": 37,
+  "behind": 19
+ },
+ "forager_minus_forager_no_trace_at_50pct": {
+  "mean": -0.005,
+  "se": 0.011,
+  "ahead": 20,
+  "behind": 15
+ }
+}

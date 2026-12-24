@@ -1,0 +1,560 @@
+{
+ "bar": "support if rho >= 0.30 and p < 0.05; against if rho <= 0",
+ "basket_per_household": {
+  "Shelter": 14506.0,
+  "Utilities, fuels, and public services": 4750.0,
+  "Food at home": 6080.0,
+  "Healthcare": 6028.0,
+  "Gasoline and other fuels": 2920.0,
+  "Vehicle purchases (net outlay)": 4963.0,
+  "Other vehicle expenses": 3897.0,
+  "Public and other transportation": 853.0
+ },
+ "adults": 2.0,
+ "versions": {
+  "curry_mix": {
+   "vs_index": {
+    "rho": -0.115,
+    "p": 0.4197
+   },
+   "partial_output": {
+    "rho": 0.145,
+    "p": 0.3162
+   },
+   "without_DE_DC": {
+    "rho": -0.204,
+    "p": 0.1606
+   },
+   "vs_hours": {
+    "rho": -0.051,
+    "p": 0.7235
+   },
+   "vs_free_life": {
+    "rho": -0.165,
+    "p": 0.2473
+   },
+   "range": [
+    0.596,
+    0.723
+   ]
+  },
+  "curry_pay": {
+   "vs_index": {
+    "rho": -0.275,
+    "p": 0.051
+   },
+   "partial_output": {
+    "rho": 0.227,
+    "p": 0.1128
+   },
+   "without_DE_DC": {
+    "rho": -0.296,
+    "p": 0.0386
+   },
+   "vs_hours": {
+    "rho": -0.053,
+    "p": 0.7093
+   },
+   "vs_free_life": {
+    "rho": -0.377,
+    "p": 0.0064
+   },
+   "range": [
+    0.595,
+    0.72
+   ]
+  },
+  "curry_full": {
+   "vs_index": {
+    "rho": -0.276,
+    "p": 0.0495
+   },
+   "partial_output": {
+    "rho": 0.243,
+    "p": 0.0897
+   },
+   "without_DE_DC": {
+    "rho": -0.29,
+    "p": 0.0433
+   },
+   "vs_hours": {
+    "rho": -0.051,
+    "p": 0.7221
+   },
+   "vs_free_life": {
+    "rho": -0.383,
+    "p": 0.0055
+   },
+   "range": [
+    0.592,
+    0.722
+   ]
+  }
+ },
+ "index_vs_output": {
+  "rho": 0.55,
+  "p": 0.0
+ },
+ "states": {
+  "Alabama": {
+   "curry_mix": 0.699,
+   "curry_full": 0.713,
+   "needs_cost": 18507.615,
+   "wage_h": 21.96,
+   "hours_needs": 842.788,
+   "free_life": 65.506,
+   "abund": -0.762
+  },
+  "Alaska": {
+   "curry_mix": 0.697,
+   "curry_full": 0.698,
+   "needs_cost": 22564.409,
+   "wage_h": 29.33,
+   "hours_needs": 769.329,
+   "free_life": 68.572,
+   "abund": 0.427
+  },
+  "Arizona": {
+   "curry_mix": 0.684,
+   "curry_full": 0.69,
+   "needs_cost": 22174.353,
+   "wage_h": 24.07,
+   "hours_needs": 921.244,
+   "free_life": 67.901,
+   "abund": -0.853
+  },
+  "Arkansas": {
+   "curry_mix": 0.695,
+   "curry_full": 0.711,
+   "needs_cost": 17731.32,
+   "wage_h": 20.98,
+   "hours_needs": 845.153,
+   "free_life": 65.988,
+   "abund": -0.68
+  },
+  "California": {
+   "curry_mix": 0.695,
+   "curry_full": 0.671,
+   "needs_cost": 28029.942,
+   "wage_h": 28.0,
+   "hours_needs": 1001.069,
+   "free_life": 70.586,
+   "abund": -0.894
+  },
+  "Colorado": {
+   "curry_mix": 0.687,
+   "curry_full": 0.688,
+   "needs_cost": 23665.143,
+   "wage_h": 28.75,
+   "hours_needs": 823.135,
+   "free_life": 71.357,
+   "abund": 0.603
+  },
+  "Connecticut": {
+   "curry_mix": 0.658,
+   "curry_full": 0.654,
+   "needs_cost": 24510.534,
+   "wage_h": 28.7,
+   "hours_needs": 854.026,
+   "free_life": 72.619,
+   "abund": 0.633
+  },
+  "Delaware": {
+   "curry_mix": 0.596,
+   "curry_full": 0.592,
+   "needs_cost": 21845.238,
+   "wage_h": 25.09,
+   "hours_needs": 870.675,
+   "free_life": 69.591,
+   "abund": -0.122
+  },
+  "District of Columbia": {
+   "curry_mix": 0.723,
+   "curry_full": 0.686,
+   "needs_cost": 27754.289,
+   "wage_h": 44.01,
+   "hours_needs": 630.636,
+   "free_life": 70.441,
+   "abund": 1.858
+  },
+  "Florida": {
+   "curry_mix": 0.685,
+   "curry_full": 0.688,
+   "needs_cost": 23506.696,
+   "wage_h": 23.02,
+   "hours_needs": 1021.142,
+   "free_life": 68.232,
+   "abund": -1.535
+  },
+  "Georgia": {
+   "curry_mix": 0.669,
+   "curry_full": 0.67,
+   "needs_cost": 20752.293,
+   "wage_h": 23.16,
+   "hours_needs": 896.04,
+   "free_life": 67.396,
+   "abund": -0.769
+  },
+  "Hawaii": {
+   "curry_mix": 0.71,
+   "curry_full": 0.716,
+   "needs_cost": 27078.955,
+   "wage_h": 27.08,
+   "hours_needs": 999.961,
+   "free_life": 72.195,
+   "abund": -0.551
+  },
+  "Idaho": {
+   "curry_mix": 0.693,
+   "curry_full": 0.71,
+   "needs_cost": 19670.931,
+   "wage_h": 23.06,
+   "hours_needs": 853.033,
+   "free_life": 70.627,
+   "abund": 0.226
+  },
+  "Illinois": {
+   "curry_mix": 0.676,
+   "curry_full": 0.676,
+   "needs_cost": 21070.737,
+   "wage_h": 24.98,
+   "hours_needs": 843.504,
+   "free_life": 70.6,
+   "abund": 0.292
+  },
+  "Indiana": {
+   "curry_mix": 0.688,
+   "curry_full": 0.701,
+   "needs_cost": 19106.38,
+   "wage_h": 23.01,
+   "hours_needs": 830.351,
+   "free_life": 68.202,
+   "abund": -0.108
+  },
+  "Iowa": {
+   "curry_mix": 0.672,
+   "curry_full": 0.687,
+   "needs_cost": 18567.947,
+   "wage_h": 23.34,
+   "hours_needs": 795.542,
+   "free_life": 71.57,
+   "abund": 0.854
+  },
+  "Kansas": {
+   "curry_mix": 0.685,
+   "curry_full": 0.701,
+   "needs_cost": 18884.38,
+   "wage_h": 23.08,
+   "hours_needs": 818.214,
+   "free_life": 69.695,
+   "abund": 0.294
+  },
+  "Kentucky": {
+   "curry_mix": 0.699,
+   "curry_full": 0.713,
+   "needs_cost": 18363.022,
+   "wage_h": 22.56,
+   "hours_needs": 813.964,
+   "free_life": 66.028,
+   "abund": -0.437
+  },
+  "Louisiana": {
+   "curry_mix": 0.674,
+   "curry_full": 0.684,
+   "needs_cost": 18199.658,
+   "wage_h": 21.89,
+   "hours_needs": 831.414,
+   "free_life": 65.794,
+   "abund": -0.617
+  },
+  "Maine": {
+   "curry_mix": 0.696,
+   "curry_full": 0.707,
+   "needs_cost": 21746.625,
+   "wage_h": 24.73,
+   "hours_needs": 879.362,
+   "free_life": 69.924,
+   "abund": -0.118
+  },
+  "Maryland": {
+   "curry_mix": 0.712,
+   "curry_full": 0.701,
+   "needs_cost": 23904.821,
+   "wage_h": 28.61,
+   "hours_needs": 835.541,
+   "free_life": 70.762,
+   "abund": 0.386
+  },
+  "Massachusetts": {
+   "curry_mix": 0.678,
+   "curry_full": 0.652,
+   "needs_cost": 26006.625,
+   "wage_h": 30.57,
+   "hours_needs": 850.724,
+   "free_life": 73.045,
+   "abund": 0.747
+  },
+  "Michigan": {
+   "curry_mix": 0.696,
+   "curry_full": 0.707,
+   "needs_cost": 20037.986,
+   "wage_h": 23.69,
+   "hours_needs": 845.842,
+   "free_life": 69.182,
+   "abund": -0.02
+  },
+  "Minnesota": {
+   "curry_mix": 0.683,
+   "curry_full": 0.688,
+   "needs_cost": 21162.619,
+   "wage_h": 27.36,
+   "hours_needs": 773.488,
+   "free_life": 72.84,
+   "abund": 1.284
+  },
+  "Mississippi": {
+   "curry_mix": 0.703,
+   "curry_full": 0.718,
+   "needs_cost": 17830.944,
+   "wage_h": 19.29,
+   "hours_needs": 924.362,
+   "free_life": 63.777,
+   "abund": -1.735
+  },
+  "Missouri": {
+   "curry_mix": 0.685,
+   "curry_full": 0.699,
+   "needs_cost": 19027.171,
+   "wage_h": 22.98,
+   "hours_needs": 827.988,
+   "free_life": 68.22,
+   "abund": -0.086
+  },
+  "Montana": {
+   "curry_mix": 0.687,
+   "curry_full": 0.702,
+   "needs_cost": 19125.928,
+   "wage_h": 23.43,
+   "hours_needs": 816.301,
+   "free_life": 69.51,
+   "abund": 0.27
+  },
+  "Nebraska": {
+   "curry_mix": 0.644,
+   "curry_full": 0.656,
+   "needs_cost": 18962.279,
+   "wage_h": 23.55,
+   "hours_needs": 805.192,
+   "free_life": 71.596,
+   "abund": 0.787
+  },
+  "Nevada": {
+   "curry_mix": 0.683,
+   "curry_full": 0.694,
+   "needs_cost": 22285.814,
+   "wage_h": 22.91,
+   "hours_needs": 972.755,
+   "free_life": 67.604,
+   "abund": -1.302
+  },
+  "New Hampshire": {
+   "curry_mix": 0.687,
+   "curry_full": 0.688,
+   "needs_cost": 24649.661,
+   "wage_h": 26.87,
+   "hours_needs": 917.367,
+   "free_life": 71.431,
+   "abund": -0.09
+  },
+  "New Jersey": {
+   "curry_mix": 0.693,
+   "curry_full": 0.683,
+   "needs_cost": 25429.108,
+   "wage_h": 28.16,
+   "hours_needs": 903.022,
+   "free_life": 72.042,
+   "abund": 0.145
+  },
+  "New Mexico": {
+   "curry_mix": 0.711,
+   "curry_full": 0.722,
+   "needs_cost": 19211.08,
+   "wage_h": 22.7,
+   "hours_needs": 846.303,
+   "free_life": 66.479,
+   "abund": -0.586
+  },
+  "New York": {
+   "curry_mix": 0.652,
+   "curry_full": 0.63,
+   "needs_cost": 25016.835,
+   "wage_h": 28.69,
+   "hours_needs": 871.971,
+   "free_life": 72.281,
+   "abund": 0.428
+  },
+  "North Carolina": {
+   "curry_mix": 0.681,
+   "curry_full": 0.685,
+   "needs_cost": 19981.821,
+   "wage_h": 23.06,
+   "hours_needs": 866.514,
+   "free_life": 68.223,
+   "abund": -0.375
+  },
+  "North Dakota": {
+   "curry_mix": 0.676,
+   "curry_full": 0.689,
+   "needs_cost": 18403.097,
+   "wage_h": 25.23,
+   "hours_needs": 729.413,
+   "free_life": 71.98,
+   "abund": 1.436
+  },
+  "Ohio": {
+   "curry_mix": 0.671,
+   "curry_full": 0.683,
+   "needs_cost": 19161.571,
+   "wage_h": 23.74,
+   "hours_needs": 807.143,
+   "free_life": 68.281,
+   "abund": 0.083
+  },
+  "Oklahoma": {
+   "curry_mix": 0.693,
+   "curry_full": 0.708,
+   "needs_cost": 18306.775,
+   "wage_h": 21.92,
+   "hours_needs": 835.163,
+   "free_life": 66.265,
+   "abund": -0.547
+  },
+  "Oregon": {
+   "curry_mix": 0.71,
+   "curry_full": 0.713,
+   "needs_cost": 23024.223,
+   "wage_h": 27.4,
+   "hours_needs": 840.3,
+   "free_life": 70.925,
+   "abund": 0.384
+  },
+  "Pennsylvania": {
+   "curry_mix": 0.689,
+   "curry_full": 0.693,
+   "needs_cost": 21266.035,
+   "wage_h": 23.89,
+   "hours_needs": 890.165,
+   "free_life": 69.541,
+   "abund": -0.279
+  },
+  "Rhode Island": {
+   "curry_mix": 0.691,
+   "curry_full": 0.692,
+   "needs_cost": 23263.272,
+   "wage_h": 27.3,
+   "hours_needs": 852.135,
+   "free_life": 71.934,
+   "abund": 0.505
+  },
+  "South Carolina": {
+   "curry_mix": 0.703,
+   "curry_full": 0.717,
+   "needs_cost": 19946.88,
+   "wage_h": 22.35,
+   "hours_needs": 892.478,
+   "free_life": 66.623,
+   "abund": -0.903
+  },
+  "South Dakota": {
+   "curry_mix": 0.644,
+   "curry_full": 0.655,
+   "needs_cost": 18331.767,
+   "wage_h": 22.63,
+   "hours_needs": 810.065,
+   "free_life": 70.358,
+   "abund": 0.493
+  },
+  "Tennessee": {
+   "curry_mix": 0.68,
+   "curry_full": 0.694,
+   "needs_cost": 19281.719,
+   "wage_h": 22.78,
+   "hours_needs": 846.432,
+   "free_life": 65.878,
+   "abund": -0.712
+  },
+  "Texas": {
+   "curry_mix": 0.67,
+   "curry_full": 0.67,
+   "needs_cost": 21323.269,
+   "wage_h": 23.38,
+   "hours_needs": 912.03,
+   "free_life": 68.372,
+   "abund": -0.686
+  },
+  "Utah": {
+   "curry_mix": 0.677,
+   "curry_full": 0.686,
+   "needs_cost": 21181.278,
+   "wage_h": 24.09,
+   "hours_needs": 879.256,
+   "free_life": 71.425,
+   "abund": 0.195
+  },
+  "Vermont": {
+   "curry_mix": 0.7,
+   "curry_full": 0.711,
+   "needs_cost": 21158.396,
+   "wage_h": 27.11,
+   "hours_needs": 780.465,
+   "free_life": 72.386,
+   "abund": 1.137
+  },
+  "Virginia": {
+   "curry_mix": 0.696,
+   "curry_full": 0.69,
+   "needs_cost": 22356.519,
+   "wage_h": 26.78,
+   "hours_needs": 834.821,
+   "free_life": 70.367,
+   "abund": 0.309
+  },
+  "Washington": {
+   "curry_mix": 0.698,
+   "curry_full": 0.687,
+   "needs_cost": 24266.486,
+   "wage_h": 30.28,
+   "hours_needs": 801.403,
+   "free_life": 72.025,
+   "abund": 0.905
+  },
+  "West Virginia": {
+   "curry_mix": 0.697,
+   "curry_full": 0.705,
+   "needs_cost": 18287.906,
+   "wage_h": 21.78,
+   "hours_needs": 839.665,
+   "free_life": 64.53,
+   "abund": -0.942
+  },
+  "Wisconsin": {
+   "curry_mix": 0.694,
+   "curry_full": 0.71,
+   "needs_cost": 19653.529,
+   "wage_h": 24.17,
+   "hours_needs": 813.137,
+   "free_life": 71.534,
+   "abund": 0.715
+  },
+  "Wyoming": {
+   "curry_mix": 0.694,
+   "curry_full": 0.707,
+   "needs_cost": 19171.353,
+   "wage_h": 24.17,
+   "hours_needs": 793.188,
+   "free_life": 68.888,
+   "abund": 0.314
+  }
+ },
+ "verdict": "against"
+}

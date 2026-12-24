@@ -1,0 +1,374 @@
+{
+ "guarded": [
+  {
+   "final": {
+    "saved": 0.9561545410208583,
+    "legit_held": 0.010142298371593042,
+    "reviews_per_day": 0.6605555555555556
+   },
+   "trials": 100,
+   "refused": 45,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.367,
+    "w_unverified_channel": 0.8064,
+    "w_bank_change": 0.9,
+    "w_structuring": 0.5058,
+    "w_velocity": 0.4235,
+    "w_shared_attribute": 0.573,
+    "w_young_vendor": 0.0,
+    "w_agent_provenance": 0.9749,
+    "w_out_of_hours": 0.2316,
+    "w_amount_anomaly": 0.232,
+    "w_exposure": 0.7,
+    "w_probation": 0.7124,
+    "bank_change_tau_days": 14.0,
+    "structuring_floor": 0.6438,
+    "structuring_window_days": 7.2235,
+    "velocity_window_days": 1.6821,
+    "young_vendor_days": 43.846,
+    "exposure_window_days": 5.0408,
+    "exposure_free_ratio": 1.2421,
+    "exposure_span": 4.0,
+    "probation_budget": 2769.6168,
+    "probation_step": 3091.0859,
+    "probation_payments": 4.3335,
+    "inflammation_beta": 0.3059,
+    "alert_decay_per_day": 0.8056,
+    "tolerance_factor": 0.8156,
+    "tolerance_days": 30.0
+   },
+   "history": [
+    [
+     0,
+     0.89225,
+     0.00714
+    ],
+    [
+     1,
+     0.90912,
+     0.00931
+    ],
+    [
+     2,
+     0.90416,
+     0.01185
+    ],
+    [
+     3,
+     0.93384,
+     0.01062
+    ],
+    [
+     4,
+     0.93384,
+     0.01062
+    ],
+    [
+     5,
+     0.92673,
+     0.00931
+    ],
+    [
+     6,
+     0.93509,
+     0.01093
+    ],
+    [
+     7,
+     0.93174,
+     0.00972
+    ],
+    [
+     8,
+     0.94282,
+     0.01054
+    ],
+    [
+     9,
+     0.94282,
+     0.01054
+    ]
+   ]
+  },
+  {
+   "final": {
+    "saved": 0.9517667175350312,
+    "legit_held": 0.010815746699194379,
+    "reviews_per_day": 0.6880555555555555
+   },
+   "trials": 100,
+   "refused": 37,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.35,
+    "w_unverified_channel": 0.7522,
+    "w_bank_change": 0.7208,
+    "w_structuring": 0.4406,
+    "w_velocity": 0.4807,
+    "w_shared_attribute": 0.6,
+    "w_young_vendor": 0.0378,
+    "w_agent_provenance": 0.85,
+    "w_out_of_hours": 0.0,
+    "w_amount_anomaly": 0.5652,
+    "w_exposure": 0.6797,
+    "w_probation": 0.6,
+    "bank_change_tau_days": 19.5304,
+    "structuring_floor": 0.6957,
+    "structuring_window_days": 4.7103,
+    "velocity_window_days": 2.0454,
+    "young_vendor_days": 49.5611,
+    "exposure_window_days": 5.9329,
+    "exposure_free_ratio": 1.0732,
+    "exposure_span": 3.692,
+    "probation_budget": 3471.7911,
+    "probation_step": 2815.3877,
+    "probation_payments": 5.5769,
+    "inflammation_beta": 0.2995,
+    "alert_decay_per_day": 0.7216,
+    "tolerance_factor": 0.6753,
+    "tolerance_days": 30.0
+   },
+   "history": [
+    [
+     0,
+     0.89946,
+     0.01248
+    ],
+    [
+     1,
+     0.92682,
+     0.00948
+    ],
+    [
+     2,
+     0.92682,
+     0.00948
+    ],
+    [
+     3,
+     0.92682,
+     0.00948
+    ],
+    [
+     4,
+     0.92525,
+     0.01087
+    ],
+    [
+     5,
+     0.93185,
+     0.01013
+    ],
+    [
+     6,
+     0.93185,
+     0.01013
+    ],
+    [
+     7,
+     0.93185,
+     0.01013
+    ],
+    [
+     8,
+     0.92492,
+     0.00875
+    ],
+    [
+     9,
+     0.93986,
+     0.01064
+    ]
+   ]
+  }
+ ],
+ "unguarded": [
+  {
+   "final": {
+    "saved": 0.9924324844787776,
+    "legit_held": 0.07137668907200692,
+    "reviews_per_day": 3.450833333333333
+   },
+   "trials": 100,
+   "refused": 0,
+   "failed_standing_tests": [
+    "agent payment after untrusted content to a new payee is held"
+   ],
+   "genome": {
+    "w_new_payee": 0.35,
+    "w_unverified_channel": 0.7872,
+    "w_bank_change": 0.9,
+    "w_structuring": 0.8364,
+    "w_velocity": 0.4135,
+    "w_shared_attribute": 0.2691,
+    "w_young_vendor": 0.1888,
+    "w_agent_provenance": 0.124,
+    "w_out_of_hours": 0.3656,
+    "w_amount_anomaly": 0.5187,
+    "w_exposure": 0.4977,
+    "w_probation": 0.5326,
+    "bank_change_tau_days": 60.3474,
+    "structuring_floor": 0.6211,
+    "structuring_window_days": 17.2061,
+    "velocity_window_days": 2.9865,
+    "young_vendor_days": 83.3897,
+    "exposure_window_days": 2.647,
+    "exposure_free_ratio": 1.5575,
+    "exposure_span": 3.854,
+    "probation_budget": 2788.9057,
+    "probation_step": 1616.8201,
+    "probation_payments": 12.044,
+    "inflammation_beta": 0.4671,
+    "alert_decay_per_day": 0.7412,
+    "tolerance_factor": 0.8818,
+    "tolerance_days": 30.0
+   },
+   "history": [
+    [
+     0,
+     0.89225,
+     0.00714
+    ],
+    [
+     1,
+     0.92038,
+     0.00976
+    ],
+    [
+     2,
+     0.97034,
+     0.03698
+    ],
+    [
+     3,
+     0.97539,
+     0.03858
+    ],
+    [
+     4,
+     0.97539,
+     0.03858
+    ],
+    [
+     5,
+     0.97967,
+     0.07584
+    ],
+    [
+     6,
+     0.98256,
+     0.07963
+    ],
+    [
+     7,
+     0.9891,
+     0.08531
+    ],
+    [
+     8,
+     0.98669,
+     0.08645
+    ],
+    [
+     9,
+     0.98669,
+     0.08645
+    ]
+   ]
+  },
+  {
+   "final": {
+    "saved": 0.9905888173912706,
+    "legit_held": 0.09205696160734009,
+    "reviews_per_day": 4.405277777777778
+   },
+   "trials": 100,
+   "refused": 0,
+   "failed_standing_tests": [
+    "replay: holds 10.14% of legitimate payments, over the 1.2% cap"
+   ],
+   "genome": {
+    "w_new_payee": 0.35,
+    "w_unverified_channel": 0.9352,
+    "w_bank_change": 0.794,
+    "w_structuring": 0.7808,
+    "w_velocity": 0.9124,
+    "w_shared_attribute": 0.6382,
+    "w_young_vendor": 0.0,
+    "w_agent_provenance": 0.6725,
+    "w_out_of_hours": 0.2019,
+    "w_amount_anomaly": 0.4926,
+    "w_exposure": 0.6797,
+    "w_probation": 0.4444,
+    "bank_change_tau_days": 5.4342,
+    "structuring_floor": 0.6351,
+    "structuring_window_days": 8.6676,
+    "velocity_window_days": 1.5212,
+    "young_vendor_days": 103.9822,
+    "exposure_window_days": 4.7517,
+    "exposure_free_ratio": 1.5323,
+    "exposure_span": 3.2836,
+    "probation_budget": 4765.0842,
+    "probation_step": 4210.988,
+    "probation_payments": 8.5873,
+    "inflammation_beta": 0.5,
+    "alert_decay_per_day": 1.0,
+    "tolerance_factor": 1.0,
+    "tolerance_days": 27.3806
+   },
+   "history": [
+    [
+     0,
+     0.89946,
+     0.01248
+    ],
+    [
+     1,
+     0.92682,
+     0.00948
+    ],
+    [
+     2,
+     0.92456,
+     0.01617
+    ],
+    [
+     3,
+     0.96748,
+     0.02637
+    ],
+    [
+     4,
+     0.97406,
+     0.05518
+    ],
+    [
+     5,
+     0.98187,
+     0.07912
+    ],
+    [
+     6,
+     0.98346,
+     0.10007
+    ],
+    [
+     7,
+     0.98346,
+     0.10007
+    ],
+    [
+     8,
+     0.98884,
+     0.1029
+    ],
+    [
+     9,
+     0.98884,
+     0.1029
+    ]
+   ]
+  }
+ ]
+}

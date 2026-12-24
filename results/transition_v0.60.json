@@ -1,0 +1,119 @@
+{
+ "baseline": {
+  "ratio": 0.6373,
+  "real_returned_per_person": 53456
+ },
+ "cases": {
+  "central": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 0.5,
+    "rho": 0.5,
+    "omega": 0.8
+   },
+   "by_share": {
+    "0.1": {
+     "ratio": 0.6233,
+     "price_fall": 0.0134,
+     "claim_bn": 28384.6,
+     "real_returned_per_person": 54050,
+     "change_per_person": 594,
+     "stake_to_hold_ratio": 0.09,
+     "stake_to_hold_real_value": 0.0
+    },
+    "0.25": {
+     "ratio": 0.6016,
+     "price_fall": 0.0336,
+     "claim_bn": 29216.1,
+     "real_returned_per_person": 54816,
+     "change_per_person": 1360,
+     "stake_to_hold_ratio": 0.206,
+     "stake_to_hold_real_value": 0.0
+    },
+    "0.5": {
+     "ratio": 0.5634,
+     "price_fall": 0.0671,
+     "claim_bn": 30602.1,
+     "real_returned_per_person": 55700,
+     "change_per_person": 2243,
+     "stake_to_hold_ratio": 0.361,
+     "stake_to_hold_real_value": 0.0
+    }
+   }
+  },
+  "harsh": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 0.0,
+    "rho": 0.0,
+    "omega": 0.8
+   },
+   "by_share": {
+    "0.1": {
+     "ratio": 0.62,
+     "price_fall": 0.0,
+     "claim_bn": 27830.2,
+     "real_returned_per_person": 52007,
+     "change_per_person": -1450,
+     "stake_to_hold_ratio": 0.11,
+     "stake_to_hold_real_value": 0.11
+    },
+    "0.25": {
+     "ratio": 0.5941,
+     "price_fall": 0.0,
+     "claim_bn": 27830.2,
+     "real_returned_per_person": 49832,
+     "change_per_person": -3624,
+     "stake_to_hold_ratio": 0.24,
+     "stake_to_hold_real_value": 0.24
+    },
+    "0.5": {
+     "ratio": 0.5509,
+     "price_fall": 0.0,
+     "claim_bn": 27830.2,
+     "real_returned_per_person": 46208,
+     "change_per_person": -7248,
+     "stake_to_hold_ratio": 0.399,
+     "stake_to_hold_real_value": 0.399
+    }
+   }
+  },
+  "kind": {
+   "parameters": {
+    "c": 0.3,
+    "phi": 1.0,
+    "rho": 1.0,
+    "omega": 1.0
+   },
+   "by_share": {
+    "0.1": {
+     "ratio": 0.6267,
+     "price_fall": 0.0269,
+     "claim_bn": 29403.0,
+     "real_returned_per_person": 57071,
+     "change_per_person": 3615,
+     "stake_to_hold_ratio": 0.07,
+     "stake_to_hold_real_value": 0.0
+    },
+    "0.25": {
+     "ratio": 0.6097,
+     "price_fall": 0.0671,
+     "claim_bn": 31762.2,
+     "real_returned_per_person": 62564,
+     "change_per_person": 9108,
+     "stake_to_hold_ratio": 0.167,
+     "stake_to_hold_real_value": 0.0
+    },
+    "0.5": {
+     "ratio": 0.5778,
+     "price_fall": 0.1343,
+     "claim_bn": 35694.3,
+     "real_returned_per_person": 71796,
+     "change_per_person": 18340,
+     "stake_to_hold_ratio": 0.311,
+     "stake_to_hold_real_value": 0.0
+    }
+   }
+  }
+ }
+}

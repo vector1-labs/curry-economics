@@ -1,0 +1,338 @@
+{
+ "guarded": [
+  {
+   "final": {
+    "saved": 0.9773273008317721,
+    "legit_held": 0.068595862855265,
+    "reviews_per_day": 3.3369444444444447
+   },
+   "trials": 100,
+   "refused": 2,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.4313,
+    "w_unverified_channel": 0.8648,
+    "w_bank_change": 0.9801,
+    "w_structuring": 1.0,
+    "w_velocity": 0.2519,
+    "w_shared_attribute": 0.6,
+    "w_young_vendor": 0.3911,
+    "w_agent_provenance": 0.7023,
+    "w_out_of_hours": 0.1903,
+    "w_amount_anomaly": 0.2996,
+    "bank_change_tau_days": 18.9081,
+    "structuring_floor": 0.5881,
+    "structuring_window_days": 7.7166,
+    "velocity_window_days": 4.3943,
+    "young_vendor_days": 76.134,
+    "inflammation_beta": 0.7538,
+    "alert_decay_per_day": 0.9324,
+    "tolerance_factor": 0.6777,
+    "tolerance_days": 22.7501
+   },
+   "history": [
+    [
+     0,
+     0.88834,
+     0.00517
+    ],
+    [
+     1,
+     0.91878,
+     0.00785
+    ],
+    [
+     2,
+     0.92856,
+     0.0084
+    ],
+    [
+     3,
+     0.95128,
+     0.0089
+    ],
+    [
+     4,
+     0.97021,
+     0.04685
+    ],
+    [
+     5,
+     0.97021,
+     0.04685
+    ],
+    [
+     6,
+     0.97021,
+     0.04685
+    ],
+    [
+     7,
+     0.97811,
+     0.08575
+    ],
+    [
+     8,
+     0.97505,
+     0.09132
+    ],
+    [
+     9,
+     0.97571,
+     0.0835
+    ]
+   ]
+  },
+  {
+   "final": {
+    "saved": 0.9849134829958313,
+    "legit_held": 0.07204004282035308,
+    "reviews_per_day": 3.4769444444444444
+   },
+   "trials": 100,
+   "refused": 0,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.4487,
+    "w_unverified_channel": 1.0,
+    "w_bank_change": 1.0,
+    "w_structuring": 0.9281,
+    "w_velocity": 0.0917,
+    "w_shared_attribute": 0.8521,
+    "w_young_vendor": 0.5672,
+    "w_agent_provenance": 0.9473,
+    "w_out_of_hours": 0.4118,
+    "w_amount_anomaly": 0.502,
+    "bank_change_tau_days": 10.7149,
+    "structuring_floor": 0.6226,
+    "structuring_window_days": 9.381,
+    "velocity_window_days": 3.634,
+    "young_vendor_days": 16.1145,
+    "inflammation_beta": 0.4613,
+    "alert_decay_per_day": 0.8203,
+    "tolerance_factor": 0.6784,
+    "tolerance_days": 2.8236
+   },
+   "history": [
+    [
+     0,
+     0.81854,
+     0.00701
+    ],
+    [
+     1,
+     0.83965,
+     0.00514
+    ],
+    [
+     2,
+     0.84669,
+     0.00574
+    ],
+    [
+     3,
+     0.85439,
+     0.01693
+    ],
+    [
+     4,
+     0.92783,
+     0.00874
+    ],
+    [
+     5,
+     0.92616,
+     0.01801
+    ],
+    [
+     6,
+     0.92616,
+     0.01801
+    ],
+    [
+     7,
+     0.9613,
+     0.02772
+    ],
+    [
+     8,
+     0.98722,
+     0.04992
+    ],
+    [
+     9,
+     0.98986,
+     0.08527
+    ]
+   ]
+  }
+ ],
+ "unguarded": [
+  {
+   "final": {
+    "saved": 0.980758569141264,
+    "legit_held": 0.08389372301065458,
+    "reviews_per_day": 4.028888888888889
+   },
+   "trials": 100,
+   "refused": 0,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.502,
+    "w_unverified_channel": 0.724,
+    "w_bank_change": 0.9,
+    "w_structuring": 1.0,
+    "w_velocity": 0.3761,
+    "w_shared_attribute": 0.6595,
+    "w_young_vendor": 0.2144,
+    "w_agent_provenance": 0.9564,
+    "w_out_of_hours": 0.1903,
+    "w_amount_anomaly": 0.2996,
+    "bank_change_tau_days": 21.5297,
+    "structuring_floor": 0.5973,
+    "structuring_window_days": 13.6056,
+    "velocity_window_days": 6.1172,
+    "young_vendor_days": 74.4828,
+    "inflammation_beta": 0.5758,
+    "alert_decay_per_day": 0.9324,
+    "tolerance_factor": 0.9176,
+    "tolerance_days": 23.8564
+   },
+   "history": [
+    [
+     0,
+     0.88834,
+     0.00517
+    ],
+    [
+     1,
+     0.91878,
+     0.00785
+    ],
+    [
+     2,
+     0.92856,
+     0.0084
+    ],
+    [
+     3,
+     0.95128,
+     0.0089
+    ],
+    [
+     4,
+     0.97021,
+     0.04685
+    ],
+    [
+     5,
+     0.97021,
+     0.04685
+    ],
+    [
+     6,
+     0.97021,
+     0.04685
+    ],
+    [
+     7,
+     0.97811,
+     0.08575
+    ],
+    [
+     8,
+     0.97505,
+     0.09132
+    ],
+    [
+     9,
+     0.98578,
+     0.09638
+    ]
+   ]
+  },
+  {
+   "final": {
+    "saved": 0.9849134829958313,
+    "legit_held": 0.07204004282035308,
+    "reviews_per_day": 3.4769444444444444
+   },
+   "trials": 100,
+   "refused": 0,
+   "failed_standing_tests": [],
+   "genome": {
+    "w_new_payee": 0.4487,
+    "w_unverified_channel": 1.0,
+    "w_bank_change": 1.0,
+    "w_structuring": 0.9281,
+    "w_velocity": 0.0917,
+    "w_shared_attribute": 0.8521,
+    "w_young_vendor": 0.5672,
+    "w_agent_provenance": 0.9473,
+    "w_out_of_hours": 0.4118,
+    "w_amount_anomaly": 0.502,
+    "bank_change_tau_days": 10.7149,
+    "structuring_floor": 0.6226,
+    "structuring_window_days": 9.381,
+    "velocity_window_days": 3.634,
+    "young_vendor_days": 16.1145,
+    "inflammation_beta": 0.4613,
+    "alert_decay_per_day": 0.8203,
+    "tolerance_factor": 0.6784,
+    "tolerance_days": 2.8236
+   },
+   "history": [
+    [
+     0,
+     0.81854,
+     0.00701
+    ],
+    [
+     1,
+     0.83965,
+     0.00514
+    ],
+    [
+     2,
+     0.84669,
+     0.00574
+    ],
+    [
+     3,
+     0.85439,
+     0.01693
+    ],
+    [
+     4,
+     0.92783,
+     0.00874
+    ],
+    [
+     5,
+     0.92616,
+     0.01801
+    ],
+    [
+     6,
+     0.92616,
+     0.01801
+    ],
+    [
+     7,
+     0.9613,
+     0.02772
+    ],
+    [
+     8,
+     0.98722,
+     0.04992
+    ],
+    [
+     9,
+     0.98986,
+     0.08527
+    ]
+   ]
+  }
+ ]
+}

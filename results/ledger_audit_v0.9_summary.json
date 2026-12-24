@@ -1,0 +1,218 @@
+{
+ "seeds": [
+  3000,
+  3029
+ ],
+ "summary": {
+  "amoeba_feedback_on": {
+   "10pct": {
+    "money_in_cases": 0.05,
+    "money_in_cases_sd": 0.095,
+    "money_flagged": 0.023,
+    "cases_found": 0.043,
+    "wasted_reviews": 18.7,
+    "cases_by_scenario": {
+     "agent_hijack": 0.06,
+     "bank_swap": 0.06,
+     "payroll_redirect": 0.0,
+     "split_invoices": 0.08,
+     "synthetic_vendor": 0.07,
+     "voice_clone": 0.0
+    }
+   },
+   "30pct": {
+    "money_in_cases": 0.174,
+    "money_in_cases_sd": 0.15,
+    "money_flagged": 0.131,
+    "cases_found": 0.156,
+    "wasted_reviews": 41.6,
+    "cases_by_scenario": {
+     "agent_hijack": 0.34,
+     "bank_swap": 0.14,
+     "payroll_redirect": 0.0,
+     "split_invoices": 0.16,
+     "synthetic_vendor": 0.08,
+     "voice_clone": 0.21
+    }
+   },
+   "50pct": {
+    "money_in_cases": 0.281,
+    "money_in_cases_sd": 0.176,
+    "money_flagged": 0.223,
+    "cases_found": 0.239,
+    "wasted_reviews": 48.7,
+    "cases_by_scenario": {
+     "agent_hijack": 0.53,
+     "bank_swap": 0.22,
+     "payroll_redirect": 0.06,
+     "split_invoices": 0.16,
+     "synthetic_vendor": 0.08,
+     "voice_clone": 0.39
+    }
+   },
+   "100pct": {
+    "money_in_cases": 0.677,
+    "money_in_cases_sd": 0.162,
+    "money_flagged": 0.484,
+    "cases_found": 0.565,
+    "wasted_reviews": 62.2,
+    "cases_by_scenario": {
+     "agent_hijack": 0.93,
+     "bank_swap": 0.98,
+     "payroll_redirect": 0.33,
+     "split_invoices": 0.16,
+     "synthetic_vendor": 0.08,
+     "voice_clone": 0.91
+    }
+   }
+  },
+  "uniform_feedback_on": {
+   "10pct": {
+    "money_in_cases": 0.088,
+    "money_in_cases_sd": 0.117,
+    "money_flagged": 0.046,
+    "cases_found": 0.115,
+    "wasted_reviews": 35.5,
+    "cases_by_scenario": {
+     "agent_hijack": 0.23,
+     "bank_swap": 0.16,
+     "payroll_redirect": 0.14,
+     "split_invoices": 0.07,
+     "synthetic_vendor": 0.0,
+     "voice_clone": 0.09
+    }
+   },
+   "30pct": {
+    "money_in_cases": 0.23,
+    "money_in_cases_sd": 0.172,
+    "money_flagged": 0.14,
+    "cases_found": 0.27,
+    "wasted_reviews": 53.5,
+    "cases_by_scenario": {
+     "agent_hijack": 0.52,
+     "bank_swap": 0.39,
+     "payroll_redirect": 0.28,
+     "split_invoices": 0.16,
+     "synthetic_vendor": 0.02,
+     "voice_clone": 0.26
+    }
+   },
+   "50pct": {
+    "money_in_cases": 0.376,
+    "money_in_cases_sd": 0.209,
+    "money_flagged": 0.252,
+    "cases_found": 0.389,
+    "wasted_reviews": 63.1,
+    "cases_by_scenario": {
+     "agent_hijack": 0.66,
+     "bank_swap": 0.52,
+     "payroll_redirect": 0.51,
+     "split_invoices": 0.17,
+     "synthetic_vendor": 0.02,
+     "voice_clone": 0.46
+    }
+   },
+   "100pct": {
+    "money_in_cases": 0.679,
+    "money_in_cases_sd": 0.168,
+    "money_flagged": 0.478,
+    "cases_found": 0.681,
+    "wasted_reviews": 84.1,
+    "cases_by_scenario": {
+     "agent_hijack": 1.0,
+     "bank_swap": 1.0,
+     "payroll_redirect": 1.0,
+     "split_invoices": 0.18,
+     "synthetic_vendor": 0.02,
+     "voice_clone": 0.89
+    }
+   }
+  },
+  "uniform_feedback_off": {
+   "10pct": {
+    "money_in_cases": 0.095,
+    "money_in_cases_sd": 0.118,
+    "money_flagged": 0.047,
+    "cases_found": 0.122,
+    "wasted_reviews": 44.7,
+    "cases_by_scenario": {
+     "agent_hijack": 0.23,
+     "bank_swap": 0.17,
+     "payroll_redirect": 0.16,
+     "split_invoices": 0.09,
+     "synthetic_vendor": 0.0,
+     "voice_clone": 0.09
+    }
+   },
+   "30pct": {
+    "money_in_cases": 0.282,
+    "money_in_cases_sd": 0.173,
+    "money_flagged": 0.16,
+    "cases_found": 0.326,
+    "wasted_reviews": 107.3,
+    "cases_by_scenario": {
+     "agent_hijack": 0.53,
+     "bank_swap": 0.42,
+     "payroll_redirect": 0.29,
+     "split_invoices": 0.41,
+     "synthetic_vendor": 0.03,
+     "voice_clone": 0.27
+    }
+   },
+   "50pct": {
+    "money_in_cases": 0.448,
+    "money_in_cases_sd": 0.197,
+    "money_flagged": 0.298,
+    "cases_found": 0.461,
+    "wasted_reviews": 147.0,
+    "cases_by_scenario": {
+     "agent_hijack": 0.68,
+     "bank_swap": 0.56,
+     "payroll_redirect": 0.53,
+     "split_invoices": 0.48,
+     "synthetic_vendor": 0.03,
+     "voice_clone": 0.49
+    }
+   },
+   "100pct": {
+    "money_in_cases": 0.78,
+    "money_in_cases_sd": 0.071,
+    "money_flagged": 0.573,
+    "cases_found": 0.756,
+    "wasted_reviews": 216.9,
+    "cases_by_scenario": {
+     "agent_hijack": 1.0,
+     "bank_swap": 1.0,
+     "payroll_redirect": 1.0,
+     "split_invoices": 0.5,
+     "synthetic_vendor": 0.03,
+     "voice_clone": 1.0
+    }
+   }
+  },
+  "amoeba_minus_uniform_money_in_cases_at_10pct": {
+   "mean": -0.038,
+   "se": 0.019,
+   "ahead": 9,
+   "behind": 18
+  },
+  "amoeba_minus_uniform_money_in_cases_at_30pct": {
+   "mean": -0.055,
+   "se": 0.039,
+   "ahead": 14,
+   "behind": 16
+  },
+  "amoeba_minus_uniform_money_in_cases_at_50pct": {
+   "mean": -0.095,
+   "se": 0.045,
+   "ahead": 11,
+   "behind": 19
+  },
+  "amoeba_minus_uniform_money_in_cases_at_100pct": {
+   "mean": -0.002,
+   "se": 0.035,
+   "ahead": 9,
+   "behind": 19
+  }
+ }
+}

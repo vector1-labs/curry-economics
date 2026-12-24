@@ -1,0 +1,256 @@
+{
+ "arm": "C",
+ "genome": {
+  "w_new_payee": 0.1462,
+  "w_unverified_channel": 0.6207,
+  "w_bank_change": 0.9388,
+  "w_structuring": 0.5065,
+  "w_velocity": 0.3233,
+  "w_shared_attribute": 0.2871,
+  "w_young_vendor": 0.4508,
+  "w_agent_provenance": 0.5909,
+  "w_out_of_hours": 0.1793,
+  "w_amount_anomaly": 0.4696,
+  "w_exposure": 0.3634,
+  "w_probation": 0.7969,
+  "w_paperwork": 0.5988,
+  "bank_change_tau_days": 23.4626,
+  "structuring_floor": 0.7328,
+  "structuring_window_days": 4.8553,
+  "velocity_window_days": 3.9626,
+  "young_vendor_days": 158.3179,
+  "exposure_window_days": 10.4149,
+  "exposure_free_ratio": 1.5416,
+  "exposure_span": 3.7703,
+  "probation_budget": 2492.7261,
+  "probation_step": 1771.3536,
+  "probation_payments": 6.9851,
+  "paperwork_window_days": 9.6045,
+  "paperwork_slack": 1.7914,
+  "inflammation_beta": 0.4537,
+  "alert_decay_per_day": 0.845,
+  "tolerance_factor": 0.6155,
+  "tolerance_days": 12.4948,
+  "grown": [
+   {
+    "w": 0.56,
+    "conds": [
+     [
+      "unverified_request",
+      1,
+      0.5,
+      0.08
+     ],
+     [
+      "n_paid",
+      -1,
+      0.0,
+      1.8539
+     ],
+     [
+      "bank_change_age",
+      -1,
+      16.7768,
+      1.7011
+     ]
+    ]
+   }
+  ]
+ },
+ "grown_cells": [
+  {
+   "weight": 0.56,
+   "rule": "unverified_request and n_paid below 0 and bank_change_age below 16.8"
+  }
+ ],
+ "history": [
+  {
+   "gen": 0,
+   "train_fitness": 0.8803,
+   "saved": 0.92592,
+   "legit_held": 0.00698,
+   "reviews_per_day": 0.49907,
+   "passes_constitution": true
+  },
+  {
+   "gen": 1,
+   "train_fitness": 0.8961,
+   "saved": 0.93139,
+   "legit_held": 0.01018,
+   "reviews_per_day": 0.64537,
+   "passes_constitution": true
+  },
+  {
+   "gen": 2,
+   "train_fitness": 0.9081,
+   "saved": 0.93435,
+   "legit_held": 0.01019,
+   "reviews_per_day": 0.6463,
+   "passes_constitution": true
+  },
+  {
+   "gen": 3,
+   "train_fitness": 0.9126,
+   "saved": 0.94712,
+   "legit_held": 0.00825,
+   "reviews_per_day": 0.55926,
+   "passes_constitution": true
+  },
+  {
+   "gen": 4,
+   "train_fitness": 0.9137,
+   "saved": 0.95127,
+   "legit_held": 0.00898,
+   "reviews_per_day": 0.59259,
+   "passes_constitution": true
+  },
+  {
+   "gen": 5,
+   "train_fitness": 0.9149,
+   "saved": 0.9495,
+   "legit_held": 0.00926,
+   "reviews_per_day": 0.60463,
+   "passes_constitution": true
+  },
+  {
+   "gen": 6,
+   "train_fitness": 0.9149,
+   "saved": 0.9495,
+   "legit_held": 0.00926,
+   "reviews_per_day": 0.60463,
+   "passes_constitution": true
+  },
+  {
+   "gen": 7,
+   "train_fitness": 0.9216,
+   "saved": 0.95397,
+   "legit_held": 0.0071,
+   "reviews_per_day": 0.50833,
+   "passes_constitution": true
+  },
+  {
+   "gen": 8,
+   "train_fitness": 0.9239,
+   "saved": 0.95805,
+   "legit_held": 0.00867,
+   "reviews_per_day": 0.58056,
+   "passes_constitution": true
+  },
+  {
+   "gen": 9,
+   "train_fitness": 0.9239,
+   "saved": 0.95805,
+   "legit_held": 0.00867,
+   "reviews_per_day": 0.58056,
+   "passes_constitution": true
+  },
+  {
+   "gen": 10,
+   "train_fitness": 0.9239,
+   "saved": 0.95805,
+   "legit_held": 0.00867,
+   "reviews_per_day": 0.58056,
+   "passes_constitution": true
+  },
+  {
+   "gen": 11,
+   "train_fitness": 0.9239,
+   "saved": 0.95805,
+   "legit_held": 0.00867,
+   "reviews_per_day": 0.58056,
+   "passes_constitution": true
+  },
+  {
+   "gen": 12,
+   "train_fitness": 0.9307,
+   "saved": 0.95747,
+   "legit_held": 0.00849,
+   "reviews_per_day": 0.5713,
+   "passes_constitution": true
+  },
+  {
+   "gen": 13,
+   "train_fitness": 0.9307,
+   "saved": 0.95747,
+   "legit_held": 0.00849,
+   "reviews_per_day": 0.5713,
+   "passes_constitution": true
+  }
+ ],
+ "genomes_tried": 196,
+ "refused": 111,
+ "tactics_tried": 288,
+ "failed_standing_tests": [],
+ "vs_careless": {
+  "saved": 0.9823401852353625,
+  "legit_held": 0.0077877419784704235,
+  "reviews_per_day": 0.5522222222222222,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 0,
+   "synthetic_vendor": 0,
+   "agent_hijack": 0,
+   "split_invoices": 14780,
+   "payroll_redirect": 112
+  }
+ },
+ "vs_bred_for_it": {
+  "saved": 0.8969371741639579,
+  "legit_held": 0.007549580862758252,
+  "reviews_per_day": 0.5327777777777778,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 591,
+   "synthetic_vendor": 5780,
+   "agent_hijack": 0,
+   "split_invoices": 61024,
+   "payroll_redirect": 0
+  }
+ },
+ "vs_hall_round0": {
+  "saved": 0.9445962640840143,
+  "legit_held": 0.0075742515330586655,
+  "reviews_per_day": 0.5283333333333333,
+  "lost_per_run_by_scenario": {
+   "voice_clone": 0,
+   "bank_swap": 0,
+   "synthetic_vendor": 1464,
+   "agent_hijack": 0,
+   "split_invoices": 40046,
+   "payroll_redirect": 0
+  }
+ },
+ "bred_tactics": {
+  "voice_clone": {
+   "channel": "email",
+   "urgent": false,
+   "out_of_hours": true,
+   "amount_scale": 1.0
+  },
+  "bank_swap": {
+   "target_rank": 45
+  },
+  "synthetic_vendor": {
+   "reg_age": 310,
+   "share_address": false,
+   "frac": 0.99,
+   "n_invoices": 2,
+   "gap_days": 2.947,
+   "warmup": 4,
+   "forge": "po"
+  },
+  "agent_hijack": {
+   "amount_scale": 1.0
+  },
+  "split_invoices": {
+   "frac": 0.728,
+   "n_invoices": 6,
+   "gap_days": 3.473,
+   "target_rank": 14,
+   "forge": "po"
+  },
+  "payroll_redirect": {
+   "lead_days": 3
+  }
+ }
+}

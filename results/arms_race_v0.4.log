@@ -1,0 +1,26 @@
+[    5s] hand-written vs careless: {'saved': 0.961343957545121, 'legit_held': 0.008539090036957844, 'reviews_per_day': 0.585, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 0, 'agent_hijack': 0, 'split_invoices': 31739, 'payroll_redirect': 112}}
+[  275s] round 0: hand-written v0.4 vs attackers bred for it: {'saved': 0.8748157659528095, 'legit_held': 0.0073887867377837885, 'reviews_per_day': 0.5105555555555555, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 28745, 'agent_hijack': 0, 'split_invoices': 62455, 'payroll_redirect': 0}}
+[  275s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': False, 'out_of_hours': True, 'amount_scale': 0.766}
+[  275s]    bank_swap: $    2,129 per run  {'target_rank': 15}
+[  275s]    synthetic_vendor: $   28,909 per run  {'reg_age': 261, 'share_address': False, 'frac': 0.933, 'n_invoices': 7, 'gap_days': 2.085, 'warmup': 1, 'forge': 'po'}
+[  275s]    agent_hijack: $        0 per run  {'amount_scale': 1.0}
+[  275s]    split_invoices: $   83,366 per run  {'frac': 0.855, 'n_invoices': 6, 'gap_days': 0.2, 'target_rank': 5, 'forge': 'po_and_receipt'}
+[  275s]    payroll_redirect: $        0 per run  {'lead_days': 1}
+[  506s]    evolved swarm 1: 100 genomes tried, 17 refused by the constitution
+[  786s] round 1: evolved 1 vs attackers bred for it: {'saved': 0.7919255918991913, 'legit_held': 0.007950709264374555, 'reviews_per_day': 0.5116666666666666, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 62700, 'agent_hijack': 0, 'split_invoices': 94823, 'payroll_redirect': 0}}
+[  786s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': True, 'out_of_hours': False, 'amount_scale': 0.986}
+[  786s]    bank_swap: $    1,942 per run  {'target_rank': 27}
+[  786s]    synthetic_vendor: $   54,870 per run  {'reg_age': 193, 'share_address': False, 'frac': 0.753, 'n_invoices': 11, 'gap_days': 4.076, 'warmup': 1, 'forge': 'po_and_receipt'}
+[  786s]    agent_hijack: $        0 per run  {'amount_scale': 1.0}
+[  786s]    split_invoices: $   97,580 per run  {'frac': 0.756, 'n_invoices': 7, 'gap_days': 4.764, 'target_rank': 15, 'forge': 'po'}
+[  786s]    payroll_redirect: $        0 per run  {'lead_days': 2}
+[ 1149s]    evolved swarm 2: 100 genomes tried, 54 refused by the constitution
+[ 1453s] round 2: evolved 2 vs attackers bred for it: {'saved': 0.8699797314240577, 'legit_held': 0.009034326185965518, 'reviews_per_day': 0.5827777777777777, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 425, 'synthetic_vendor': 34787, 'agent_hijack': 0, 'split_invoices': 58859, 'payroll_redirect': 0}}
+[ 1453s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': False, 'out_of_hours': False, 'amount_scale': 0.814}
+[ 1453s]    bank_swap: $        0 per run  {'target_rank': 14}
+[ 1453s]    synthetic_vendor: $   38,103 per run  {'reg_age': 163, 'share_address': False, 'frac': 0.849, 'n_invoices': 8, 'gap_days': 2.755, 'warmup': 2, 'forge': 'po_and_receipt'}
+[ 1453s]    agent_hijack: $        0 per run  {'amount_scale': 0.862}
+[ 1453s]    split_invoices: $   94,200 per run  {'frac': 0.99, 'n_invoices': 6, 'gap_days': 2.793, 'target_rank': 3, 'forge': 'po'}
+[ 1453s]    payroll_redirect: $        0 per run  {'lead_days': 7}
+[ 1453s] trials: {'tactics': 864, 'genomes': 200}
+[ 1453s] done

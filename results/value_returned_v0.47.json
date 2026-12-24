@@ -1,0 +1,565 @@
+{
+ "windows": [
+  [
+   "1998",
+   "1999",
+   "2000"
+  ],
+  [
+   "2022",
+   "2023",
+   "2024"
+  ]
+ ],
+ "n": 51,
+ "bar": "partial rho >= 0.30 and p < 0.05 supports; <= 0 is against; between is unclear",
+ "main_partial_ratio_given_output": {
+  "rho": 0.029,
+  "p": 0.8393
+ },
+ "verdict": "unclear",
+ "simple": {
+  "value_vs_poverty": {
+   "rho": 0.501,
+   "p": 0.0002
+  },
+  "output_vs_poverty": {
+   "rho": 0.562,
+   "p": 0.0
+  },
+  "ratio_vs_poverty": {
+   "rho": -0.09,
+   "p": 0.5312
+  },
+  "ratio_vs_output": {
+   "rho": -0.202,
+   "p": 0.1546
+  }
+ },
+ "us": {
+  "ratio_start": 0.7074,
+  "ratio_end": 0.6832,
+  "value_pp_start_2017usd": 28037,
+  "value_pp_end_2017usd": 38404,
+  "out_pp_start_2017usd": 48931,
+  "out_pp_end_2017usd": 67897,
+  "poverty_start": 11.97,
+  "poverty_end": 11.09,
+  "value_pp_2023_current_usd": 47092,
+  "claim_pp_2023_current_usd": 68950
+ },
+ "states_2023": {
+  "Alabama": {
+   "value_pp": 35147,
+   "curry": 0.699
+  },
+  "Alaska": {
+   "value_pp": 51853,
+   "curry": 0.697
+  },
+  "Arizona": {
+   "value_pp": 41646,
+   "curry": 0.684
+  },
+  "Arkansas": {
+   "value_pp": 34117,
+   "curry": 0.695
+  },
+  "California": {
+   "value_pp": 56378,
+   "curry": 0.695
+  },
+  "Colorado": {
+   "value_pp": 51678,
+   "curry": 0.687
+  },
+  "Connecticut": {
+   "value_pp": 51812,
+   "curry": 0.658
+  },
+  "Delaware": {
+   "value_pp": 50613,
+   "curry": 0.596
+  },
+  "District of Columbia": {
+   "value_pp": 160829,
+   "curry": 0.723
+  },
+  "Florida": {
+   "value_pp": 41306,
+   "curry": 0.685
+  },
+  "Georgia": {
+   "value_pp": 42433,
+   "curry": 0.669
+  },
+  "Hawaii": {
+   "value_pp": 46881,
+   "curry": 0.71
+  },
+  "Idaho": {
+   "value_pp": 35652,
+   "curry": 0.693
+  },
+  "Illinois": {
+   "value_pp": 51071,
+   "curry": 0.676
+  },
+  "Indiana": {
+   "value_pp": 40807,
+   "curry": 0.688
+  },
+  "Iowa": {
+   "value_pp": 43967,
+   "curry": 0.672
+  },
+  "Kansas": {
+   "value_pp": 42391,
+   "curry": 0.685
+  },
+  "Kentucky": {
+   "value_pp": 37284,
+   "curry": 0.699
+  },
+  "Louisiana": {
+   "value_pp": 39309,
+   "curry": 0.674
+  },
+  "Maine": {
+   "value_pp": 38702,
+   "curry": 0.696
+  },
+  "Maryland": {
+   "value_pp": 48142,
+   "curry": 0.712
+  },
+  "Massachusetts": {
+   "value_pp": 60470,
+   "curry": 0.678
+  },
+  "Michigan": {
+   "value_pp": 39132,
+   "curry": 0.696
+  },
+  "Minnesota": {
+   "value_pp": 47736,
+   "curry": 0.683
+  },
+  "Mississippi": {
+   "value_pp": 30309,
+   "curry": 0.703
+  },
+  "Missouri": {
+   "value_pp": 40910,
+   "curry": 0.685
+  },
+  "Montana": {
+   "value_pp": 37853,
+   "curry": 0.687
+  },
+  "Nebraska": {
+   "value_pp": 49902,
+   "curry": 0.644
+  },
+  "Nevada": {
+   "value_pp": 44771,
+   "curry": 0.683
+  },
+  "New Hampshire": {
+   "value_pp": 49627,
+   "curry": 0.687
+  },
+  "New Jersey": {
+   "value_pp": 51099,
+   "curry": 0.693
+  },
+  "New Mexico": {
+   "value_pp": 36365,
+   "curry": 0.711
+  },
+  "New York": {
+   "value_pp": 60685,
+   "curry": 0.652
+  },
+  "North Carolina": {
+   "value_pp": 41959,
+   "curry": 0.681
+  },
+  "North Dakota": {
+   "value_pp": 54183,
+   "curry": 0.676
+  },
+  "Ohio": {
+   "value_pp": 42603,
+   "curry": 0.671
+  },
+  "Oklahoma": {
+   "value_pp": 35209,
+   "curry": 0.693
+  },
+  "Oregon": {
+   "value_pp": 44287,
+   "curry": 0.71
+  },
+  "Pennsylvania": {
+   "value_pp": 44011,
+   "curry": 0.689
+  },
+  "Rhode Island": {
+   "value_pp": 42903,
+   "curry": 0.691
+  },
+  "South Carolina": {
+   "value_pp": 36061,
+   "curry": 0.703
+  },
+  "South Dakota": {
+   "value_pp": 43505,
+   "curry": 0.644
+  },
+  "Tennessee": {
+   "value_pp": 41370,
+   "curry": 0.68
+  },
+  "Texas": {
+   "value_pp": 47724,
+   "curry": 0.67
+  },
+  "Utah": {
+   "value_pp": 46280,
+   "curry": 0.677
+  },
+  "Vermont": {
+   "value_pp": 42100,
+   "curry": 0.7
+  },
+  "Virginia": {
+   "value_pp": 48975,
+   "curry": 0.696
+  },
+  "Washington": {
+   "value_pp": 56822,
+   "curry": 0.698
+  },
+  "West Virginia": {
+   "value_pp": 32152,
+   "curry": 0.697
+  },
+  "Wisconsin": {
+   "value_pp": 44433,
+   "curry": 0.694
+  },
+  "Wyoming": {
+   "value_pp": 48298,
+   "curry": 0.694
+  }
+ },
+ "changes": {
+  "Alabama": {
+   "d_ratio": -0.024,
+   "d_pov_better": -0.3333,
+   "d_out": 0.2555,
+   "d_value": 0.2771
+  },
+  "Alaska": {
+   "d_ratio": -0.028,
+   "d_pov_better": -1.6,
+   "d_out": 0.1568,
+   "d_value": 0.0878
+  },
+  "Arizona": {
+   "d_ratio": -0.0247,
+   "d_pov_better": 1.9,
+   "d_out": 0.3308,
+   "d_value": 0.3377
+  },
+  "Arkansas": {
+   "d_ratio": -0.018,
+   "d_pov_better": 0.7333,
+   "d_out": 0.2741,
+   "d_value": 0.2536
+  },
+  "California": {
+   "d_ratio": -0.0121,
+   "d_pov_better": 2.9333,
+   "d_out": 0.5213,
+   "d_value": 0.5653
+  },
+  "Colorado": {
+   "d_ratio": -0.017,
+   "d_pov_better": 1.0,
+   "d_out": 0.343,
+   "d_value": 0.3224
+  },
+  "Connecticut": {
+   "d_ratio": -0.0266,
+   "d_pov_better": -1.1333,
+   "d_out": 0.1734,
+   "d_value": 0.1719
+  },
+  "Delaware": {
+   "d_ratio": -0.0006,
+   "d_pov_better": 1.1333,
+   "d_out": 0.0639,
+   "d_value": 0.0398
+  },
+  "District of Columbia": {
+   "d_ratio": -0.0109,
+   "d_pov_better": 5.0333,
+   "d_out": 0.2463,
+   "d_value": 0.2242
+  },
+  "Florida": {
+   "d_ratio": -0.0286,
+   "d_pov_better": -0.0,
+   "d_out": 0.2796,
+   "d_value": 0.238
+  },
+  "Georgia": {
+   "d_ratio": -0.0296,
+   "d_pov_better": 0.4,
+   "d_out": 0.2017,
+   "d_value": 0.1662
+  },
+  "Hawaii": {
+   "d_ratio": -0.0164,
+   "d_pov_better": 1.6,
+   "d_out": 0.2513,
+   "d_value": 0.2257
+  },
+  "Idaho": {
+   "d_ratio": -0.0317,
+   "d_pov_better": 4.7,
+   "d_out": 0.3301,
+   "d_value": 0.3138
+  },
+  "Illinois": {
+   "d_ratio": -0.0215,
+   "d_pov_better": -0.0667,
+   "d_out": 0.2897,
+   "d_value": 0.291
+  },
+  "Indiana": {
+   "d_ratio": -0.0363,
+   "d_pov_better": -0.9667,
+   "d_out": 0.2596,
+   "d_value": 0.188
+  },
+  "Iowa": {
+   "d_ratio": -0.0383,
+   "d_pov_better": -0.2,
+   "d_out": 0.3756,
+   "d_value": 0.3028
+  },
+  "Kansas": {
+   "d_ratio": -0.0428,
+   "d_pov_better": 1.1,
+   "d_out": 0.3262,
+   "d_value": 0.2575
+  },
+  "Kentucky": {
+   "d_ratio": -0.0202,
+   "d_pov_better": -2.7,
+   "d_out": 0.195,
+   "d_value": 0.2427
+  },
+  "Louisiana": {
+   "d_ratio": -0.0262,
+   "d_pov_better": -1.0667,
+   "d_out": 0.1335,
+   "d_value": 0.161
+  },
+  "Maine": {
+   "d_ratio": -0.0305,
+   "d_pov_better": 2.3,
+   "d_out": 0.2869,
+   "d_value": 0.2424
+  },
+  "Maryland": {
+   "d_ratio": -0.0156,
+   "d_pov_better": -0.9333,
+   "d_out": 0.2948,
+   "d_value": 0.2549
+  },
+  "Massachusetts": {
+   "d_ratio": -0.0229,
+   "d_pov_better": 0.8,
+   "d_out": 0.4395,
+   "d_value": 0.3959
+  },
+  "Michigan": {
+   "d_ratio": -0.0276,
+   "d_pov_better": -1.7,
+   "d_out": 0.202,
+   "d_value": 0.2078
+  },
+  "Minnesota": {
+   "d_ratio": -0.0228,
+   "d_pov_better": 0.5,
+   "d_out": 0.2698,
+   "d_value": 0.219
+  },
+  "Mississippi": {
+   "d_ratio": -0.0232,
+   "d_pov_better": -1.2667,
+   "d_out": 0.1972,
+   "d_value": 0.2081
+  },
+  "Missouri": {
+   "d_ratio": -0.0192,
+   "d_pov_better": 0.0667,
+   "d_out": 0.1952,
+   "d_value": 0.166
+  },
+  "Montana": {
+   "d_ratio": -0.032,
+   "d_pov_better": 6.7667,
+   "d_out": 0.3695,
+   "d_value": 0.33
+  },
+  "Nebraska": {
+   "d_ratio": -0.0614,
+   "d_pov_better": 2.6333,
+   "d_out": 0.4953,
+   "d_value": 0.3745
+  },
+  "Nevada": {
+   "d_ratio": -0.0264,
+   "d_pov_better": -2.4,
+   "d_out": 0.1125,
+   "d_value": 0.0705
+  },
+  "New Hampshire": {
+   "d_ratio": -0.0362,
+   "d_pov_better": 0.5,
+   "d_out": 0.3917,
+   "d_value": 0.3918
+  },
+  "New Jersey": {
+   "d_ratio": -0.0202,
+   "d_pov_better": -1.2667,
+   "d_out": 0.1995,
+   "d_value": 0.1639
+  },
+  "New Mexico": {
+   "d_ratio": -0.0273,
+   "d_pov_better": 2.2667,
+   "d_out": 0.3252,
+   "d_value": 0.3748
+  },
+  "New York": {
+   "d_ratio": -0.014,
+   "d_pov_better": 3.3333,
+   "d_out": 0.3875,
+   "d_value": 0.379
+  },
+  "North Carolina": {
+   "d_ratio": -0.0323,
+   "d_pov_better": -0.5667,
+   "d_out": 0.2232,
+   "d_value": 0.1765
+  },
+  "North Dakota": {
+   "d_ratio": -0.0332,
+   "d_pov_better": 3.4333,
+   "d_out": 0.7343,
+   "d_value": 0.6489
+  },
+  "Ohio": {
+   "d_ratio": -0.0348,
+   "d_pov_better": 0.5667,
+   "d_out": 0.2552,
+   "d_value": 0.2447
+  },
+  "Oklahoma": {
+   "d_ratio": -0.0214,
+   "d_pov_better": 0.0667,
+   "d_out": 0.373,
+   "d_value": 0.2927
+  },
+  "Oregon": {
+   "d_ratio": -0.0171,
+   "d_pov_better": 3.2,
+   "d_out": 0.4098,
+   "d_value": 0.4187
+  },
+  "Pennsylvania": {
+   "d_ratio": -0.025,
+   "d_pov_better": -0.5333,
+   "d_out": 0.296,
+   "d_value": 0.3064
+  },
+  "Rhode Island": {
+   "d_ratio": -0.0265,
+   "d_pov_better": 1.3333,
+   "d_out": 0.2325,
+   "d_value": 0.2117
+  },
+  "South Carolina": {
+   "d_ratio": -0.0312,
+   "d_pov_better": 0.2667,
+   "d_out": 0.2007,
+   "d_value": 0.1619
+  },
+  "South Dakota": {
+   "d_ratio": -0.0521,
+   "d_pov_better": 0.9667,
+   "d_out": 0.4235,
+   "d_value": 0.3557
+  },
+  "Tennessee": {
+   "d_ratio": -0.0352,
+   "d_pov_better": 2.7667,
+   "d_out": 0.3089,
+   "d_value": 0.2505
+  },
+  "Texas": {
+   "d_ratio": -0.0339,
+   "d_pov_better": 2.9333,
+   "d_out": 0.4059,
+   "d_value": 0.39
+  },
+  "Utah": {
+   "d_ratio": -0.0407,
+   "d_pov_better": 0.7667,
+   "d_out": 0.4221,
+   "d_value": 0.3628
+  },
+  "Vermont": {
+   "d_ratio": -0.0267,
+   "d_pov_better": 2.1667,
+   "d_out": 0.3681,
+   "d_value": 0.3343
+  },
+  "Virginia": {
+   "d_ratio": -0.0141,
+   "d_pov_better": -0.2333,
+   "d_out": 0.2895,
+   "d_value": 0.3186
+  },
+  "Washington": {
+   "d_ratio": -0.0227,
+   "d_pov_better": 0.5333,
+   "d_out": 0.4383,
+   "d_value": 0.5029
+  },
+  "West Virginia": {
+   "d_ratio": -0.0336,
+   "d_pov_better": 2.1,
+   "d_out": 0.2584,
+   "d_value": 0.1561
+  },
+  "Wisconsin": {
+   "d_ratio": -0.0368,
+   "d_pov_better": 0.6,
+   "d_out": 0.2864,
+   "d_value": 0.221
+  },
+  "Wyoming": {
+   "d_ratio": -0.0341,
+   "d_pov_better": 2.9667,
+   "d_out": 0.2507,
+   "d_value": 0.1872
+  }
+ }
+}

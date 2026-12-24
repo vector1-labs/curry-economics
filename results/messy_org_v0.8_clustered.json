@@ -1,0 +1,216 @@
+{
+ "seeds": [
+  2000,
+  2049
+ ],
+ "fractions": [
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "amoeba_feedback_on": {
+  "found_share": [
+   0.137,
+   0.302,
+   0.486,
+   0.788,
+   0.952,
+   0.959
+  ],
+  "wasted_reviews": [
+   9.4,
+   12.4,
+   13.8,
+   16.5,
+   17.7,
+   17.7
+  ],
+  "share_of_reviews_that_were_problems": [
+   0.253,
+   0.395,
+   0.499,
+   0.582,
+   0.621,
+   0.623
+  ]
+ },
+ "amoeba_feedback_off": {
+  "found_share": [
+   0.133,
+   0.263,
+   0.48,
+   0.826,
+   0.974,
+   0.999
+  ],
+  "wasted_reviews": [
+   12.9,
+   20.3,
+   26.3,
+   36.5,
+   46.8,
+   51.4
+  ],
+  "share_of_reviews_that_were_problems": [
+   0.211,
+   0.253,
+   0.34,
+   0.403,
+   0.387,
+   0.371
+  ]
+ },
+ "walker_feedback_on": {
+  "found_share": [
+   0.1,
+   0.223,
+   0.416,
+   0.695,
+   0.861,
+   0.959
+  ],
+  "wasted_reviews": [
+   9.3,
+   11.9,
+   13.7,
+   15.5,
+   16.6,
+   16.8
+  ],
+  "share_of_reviews_that_were_problems": [
+   0.201,
+   0.327,
+   0.459,
+   0.56,
+   0.61,
+   0.634
+  ]
+ },
+ "uniform_feedback_on": {
+  "found_share": [
+   0.125,
+   0.265,
+   0.429,
+   0.657,
+   0.829,
+   0.948
+  ],
+  "wasted_reviews": [
+   10.3,
+   14.1,
+   15.3,
+   16.2,
+   16.4,
+   16.4
+  ],
+  "share_of_reviews_that_were_problems": [
+   0.258,
+   0.357,
+   0.451,
+   0.548,
+   0.604,
+   0.636
+  ]
+ },
+ "uniform_feedback_off": {
+  "found_share": [
+   0.129,
+   0.281,
+   0.449,
+   0.695,
+   0.876,
+   0.999
+  ],
+  "wasted_reviews": [
+   12.3,
+   20.1,
+   26.1,
+   37.2,
+   46.1,
+   51.3
+  ],
+  "share_of_reviews_that_were_problems": [
+   0.231,
+   0.297,
+   0.341,
+   0.361,
+   0.365,
+   0.37
+  ]
+ },
+ "amoeba_feedback_on_minus_amoeba_feedback_off_found_at_30pct": {
+  "mean": 0.006,
+  "se": 0.04,
+  "ahead": 22,
+  "behind": 25
+ },
+ "amoeba_feedback_on_minus_amoeba_feedback_off_found_at_50pct": {
+  "mean": -0.038,
+  "se": 0.039,
+  "ahead": 16,
+  "behind": 27
+ },
+ "amoeba_feedback_on_minus_amoeba_feedback_off_found_at_100pct": {
+  "mean": -0.041,
+  "se": 0.007,
+  "ahead": 1,
+  "behind": 21
+ },
+ "amoeba_feedback_on_minus_walker_feedback_on_found_at_30pct": {
+  "mean": 0.07,
+  "se": 0.036,
+  "ahead": 27,
+  "behind": 20
+ },
+ "amoeba_feedback_on_minus_walker_feedback_on_found_at_50pct": {
+  "mean": 0.093,
+  "se": 0.041,
+  "ahead": 34,
+  "behind": 14
+ },
+ "amoeba_feedback_on_minus_walker_feedback_on_found_at_100pct": {
+  "mean": -0.0,
+  "se": 0.011,
+  "ahead": 10,
+  "behind": 11
+ },
+ "amoeba_feedback_on_minus_uniform_feedback_on_found_at_30pct": {
+  "mean": 0.057,
+  "se": 0.039,
+  "ahead": 29,
+  "behind": 21
+ },
+ "amoeba_feedback_on_minus_uniform_feedback_on_found_at_50pct": {
+  "mean": 0.131,
+  "se": 0.037,
+  "ahead": 34,
+  "behind": 12
+ },
+ "amoeba_feedback_on_minus_uniform_feedback_on_found_at_100pct": {
+  "mean": 0.011,
+  "se": 0.01,
+  "ahead": 17,
+  "behind": 12
+ },
+ "uniform_feedback_on_minus_uniform_feedback_off_found_at_30pct": {
+  "mean": -0.021,
+  "se": 0.004,
+  "ahead": 0,
+  "behind": 18
+ },
+ "uniform_feedback_on_minus_uniform_feedback_off_found_at_50pct": {
+  "mean": -0.039,
+  "se": 0.007,
+  "ahead": 0,
+  "behind": 25
+ },
+ "uniform_feedback_on_minus_uniform_feedback_off_found_at_100pct": {
+  "mean": -0.051,
+  "se": 0.008,
+  "ahead": 0,
+  "behind": 26
+ }
+}

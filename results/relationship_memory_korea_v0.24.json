@@ -1,0 +1,33 @@
+{
+ "rows": 3725,
+ "notices": 1385,
+ "notices_scored": 1385,
+ "rigged_scored": 483,
+ "rigged_share": 0.349,
+ "firms_listed_per_scored_notice": {
+  "2": 485,
+  "3": 164,
+  "4": 131,
+  "5": 605
+ },
+ "share_of_firm_appearances_by_firms_seen_more_than_once": {
+  "rigged_notices": 0.982,
+  "other_notices": 0.449
+ },
+ "tube_rule": {
+  "auc": 0.787,
+  "rigged_share_in_top_5_percent": 0.739
+ },
+ "plain_count": {
+  "auc": 0.824,
+  "rigged_share_in_top_5_percent": 0.058
+ },
+ "few_bidders": {
+  "auc": 0.774,
+  "rigged_share_in_top_5_percent": 0.609
+ },
+ "price_screen": {
+  "auc": 0.221,
+  "rigged_share_in_top_5_percent": 0.0
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "seeds": [
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319
+ ],
+ "fractions": [
+  0.05,
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "layouts": {
+  "clustered": {
+   "amoeba": {
+    "recall_mean": [
+     0.128,
+     0.315,
+     0.638,
+     0.762,
+     0.918,
+     0.983,
+     1.0
+    ],
+    "recall_sd": [
+     0.148,
+     0.253,
+     0.33,
+     0.256,
+     0.145,
+     0.075,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.678,
+    "false_flags_mean": [
+     0.15,
+     0,
+     0.15,
+     0.1,
+     0,
+     0,
+     0
+    ]
+   },
+   "walker": {
+    "recall_mean": [
+     0.112,
+     0.213,
+     0.468,
+     0.627,
+     0.835,
+     0.98,
+     1.0
+    ],
+    "recall_sd": [
+     0.126,
+     0.18,
+     0.253,
+     0.273,
+     0.211,
+     0.052,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.605,
+    "false_flags_mean": [
+     0.1,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "bfs": {
+    "recall_mean": [
+     0.11,
+     0.163,
+     0.353,
+     0.478,
+     0.685,
+     0.91,
+     1.0
+    ],
+    "recall_sd": [
+     0.169,
+     0.169,
+     0.242,
+     0.253,
+     0.237,
+     0.11,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.529,
+    "false_flags_mean": [
+     0.25,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "uniform": {
+    "recall_mean": [
+     0.105,
+     0.195,
+     0.378,
+     0.538,
+     0.772,
+     0.95,
+     1.0
+    ],
+    "recall_sd": [
+     0.097,
+     0.112,
+     0.14,
+     0.136,
+     0.081,
+     0.044,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.563,
+    "false_flags_mean": [
+     0.1,
+     0.15,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "amoeba_minus_walker_at_30pct": {
+    "mean": 0.135,
+    "sd": 0.278,
+    "se": 0.062,
+    "seeds_amoeba_ahead": 15,
+    "seeds_behind": 5
+   },
+   "amoeba_minus_bfs_at_30pct": {
+    "mean": 0.283,
+    "sd": 0.222,
+    "se": 0.05,
+    "seeds_amoeba_ahead": 17,
+    "seeds_behind": 0
+   },
+   "amoeba_minus_uniform_at_30pct": {
+    "mean": 0.223,
+    "sd": 0.259,
+    "se": 0.058,
+    "seeds_amoeba_ahead": 15,
+    "seeds_behind": 5
+   }
+  },
+  "scattered": {
+   "amoeba": {
+    "recall_mean": [
+     0.078,
+     0.175,
+     0.36,
+     0.513,
+     0.75,
+     0.952,
+     1.0
+    ],
+    "recall_sd": [
+     0.047,
+     0.089,
+     0.127,
+     0.099,
+     0.078,
+     0.04,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.547,
+    "false_flags_mean": [
+     0.2,
+     0,
+     0.1,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "walker": {
+    "recall_mean": [
+     0.073,
+     0.14,
+     0.317,
+     0.455,
+     0.728,
+     0.933,
+     1.0
+    ],
+    "recall_sd": [
+     0.041,
+     0.067,
+     0.115,
+     0.125,
+     0.082,
+     0.043,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.521,
+    "false_flags_mean": [
+     0.1,
+     0.2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "bfs": {
+    "recall_mean": [
+     0.082,
+     0.152,
+     0.285,
+     0.413,
+     0.677,
+     0.9,
+     1.0
+    ],
+    "recall_sd": [
+     0.061,
+     0.077,
+     0.083,
+     0.086,
+     0.099,
+     0.08,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.501,
+    "false_flags_mean": [
+     0.25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "uniform": {
+    "recall_mean": [
+     0.098,
+     0.197,
+     0.343,
+     0.497,
+     0.753,
+     0.947,
+     1.0
+    ],
+    "recall_sd": [
+     0.054,
+     0.088,
+     0.088,
+     0.086,
+     0.088,
+     0.046,
+     0.0
+    ],
+    "mean_recall_over_checkpoints": 0.548,
+    "false_flags_mean": [
+     0.1,
+     0.15,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "amoeba_minus_walker_at_30pct": {
+    "mean": 0.058,
+    "sd": 0.126,
+    "se": 0.028,
+    "seeds_amoeba_ahead": 12,
+    "seeds_behind": 6
+   },
+   "amoeba_minus_bfs_at_30pct": {
+    "mean": 0.1,
+    "sd": 0.12,
+    "se": 0.027,
+    "seeds_amoeba_ahead": 14,
+    "seeds_behind": 4
+   },
+   "amoeba_minus_uniform_at_30pct": {
+    "mean": 0.017,
+    "sd": 0.142,
+    "se": 0.032,
+    "seeds_amoeba_ahead": 11,
+    "seeds_behind": 8
+   }
+  }
+ }
+}

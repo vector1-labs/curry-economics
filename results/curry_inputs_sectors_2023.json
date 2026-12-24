@@ -1,0 +1,7340 @@
+{
+ "nodes": [
+  {
+   "id": "111CA",
+   "name": "Farms",
+   "output": 555.4,
+   "kept": 0.328,
+   "wages": 0.068,
+   "share": 0.0957,
+   "excess": 74.4,
+   "ret": 0.194,
+   "lo": 0.063,
+   "hi": 0.1285,
+   "group": "mid",
+   "short": "Farms",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",
+     "o": 87.9,
+     "k": 0.275
+    },
+    {
+     "n": "Grain farming",
+     "o": 57.5,
+     "k": 0.259
+    },
+    {
+     "n": "Poultry and egg production",
+     "o": 44.4,
+     "k": 0.05
+    },
+    {
+     "n": "Dairy cattle and milk production",
+     "o": 38.4,
+     "k": 0.172
+    },
+    {
+     "n": "Oilseed farming",
+     "o": 38.1,
+     "k": 0.407
+    },
+    {
+     "n": "Animal production, except cattle and poultry and eggs",
+     "o": 33.3,
+     "k": 0.581
+    },
+    {
+     "n": "Fruit and tree nut farming",
+     "o": 30.0,
+     "k": 0.408
+    },
+    {
+     "n": "Other crop farming",
+     "o": 26.6,
+     "k": 0.162
+    },
+    {
+     "n": "Greenhouse, nursery, and floriculture production",
+     "o": 20.1,
+     "k": 0.224
+    },
+    {
+     "n": "Vegetable and melon farming",
+     "o": 18.8,
+     "k": 0.275
+    }
+   ],
+   "take": 6.9,
+   "dep": 1.08,
+   "deprank": 0.11,
+   "rating": 8,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 555.4,
+    "inp": 332.3,
+    "wag": 37.8,
+    "tx": 3.3,
+    "sur": 181.9,
+    "hh": 119.0,
+    "gov": 0.0,
+    "K": 798.5,
+    "dep": 59.6,
+    "norm": 47.9,
+    "exc": 74.4,
+    "inv": 62.1,
+    "reinv": 2.5,
+    "left": 71.9
+   },
+   "share0": 0.0957,
+   "left": 71.9,
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.817,
+    "b": 0.19,
+    "why": "food; farm runoff and emissions",
+    "nd": 0.904,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 37.8,
+    "T": 3.3,
+    "OI": 122.3,
+    "R": 2.5,
+    "ps": 1.0,
+    "G": 1.26
+   }
+  },
+  {
+   "id": "113FF",
+   "name": "Forestry, fishing, and related activities",
+   "output": 67.2,
+   "kept": 0.227,
+   "wages": 0.509,
+   "share": 0.0047,
+   "excess": 1.0,
+   "ret": 0.166,
+   "lo": -0.015,
+   "hi": 0.0345,
+   "group": "mid",
+   "short": "Forestry and fishing",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Support activities for agriculture and forestry",
+     "o": 25.4,
+     "k": 0.148
+    },
+    {
+     "n": "Forestry and logging",
+     "o": 19.7,
+     "k": 0.094
+    },
+    {
+     "n": "Fishing, hunting and trapping",
+     "o": 8.8,
+     "k": 0.607
+    }
+   ],
+   "take": 5.1,
+   "dep": 1.1,
+   "deprank": 0.12,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 67.2,
+    "inp": 15.2,
+    "wag": 34.2,
+    "tx": 2.6,
+    "sur": 15.3,
+    "hh": 9.0,
+    "gov": 0.0,
+    "K": 92.4,
+    "dep": 8.8,
+    "norm": 5.5,
+    "exc": 1.0,
+    "inv": 7.4,
+    "reinv": 0.0,
+    "left": 1.0
+   },
+   "share0": 0.0093,
+   "left": 1.0,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "timber and fish; depletion",
+    "nd": 0.846
+   },
+   "H": {
+    "W": 34.2,
+    "T": 2.6,
+    "OI": 6.5,
+    "R": 0.0,
+    "ps": 0.9882,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "211",
+   "name": "Oil and gas extraction",
+   "output": 447.3,
+   "kept": 0.368,
+   "wages": 0.036,
+   "share": -0.3177,
+   "excess": -38.5,
+   "ret": 0.069,
+   "lo": -0.4198,
+   "hi": -0.2156,
+   "group": "neg",
+   "short": "Oil and gas extraction",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Oil and gas extraction",
+     "o": 237.6,
+     "k": 0.398
+    }
+   ],
+   "take": 1.0,
+   "dep": 1.2,
+   "deprank": 0.19,
+   "rating": 2,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 447.3,
+    "inp": 216.6,
+    "wag": 16.3,
+    "tx": 49.8,
+    "sur": 164.6,
+    "hh": 0.0,
+    "gov": 0.0,
+    "K": 1537.3,
+    "dep": 110.8,
+    "norm": 92.2,
+    "exc": -38.5,
+    "inv": 108.0,
+    "reinv": 0.0,
+    "left": -38.5
+   },
+   "share0": -0.3177,
+   "left": -38.5,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "energy; climate and air pollution",
+    "nd": 0.788
+   },
+   "H": {
+    "W": 16.3,
+    "T": 49.8,
+    "OI": 53.8,
+    "R": 0.0,
+    "ps": 0.7755,
+    "G": 96.55
+   }
+  },
+  {
+   "id": "212",
+   "name": "Mining, except oil and gas",
+   "output": 115.4,
+   "kept": 0.338,
+   "wages": 0.132,
+   "share": -0.0536,
+   "excess": 1.7,
+   "ret": 0.108,
+   "lo": -0.1115,
+   "hi": 0.0044,
+   "group": "neg",
+   "short": "Mining",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Coal mining",
+     "o": 27.8,
+     "k": 0.195
+    },
+    {
+     "n": "Other nonmetallic mineral mining and quarrying",
+     "o": 16.8,
+     "k": 0.212
+    },
+    {
+     "n": "Stone mining and quarrying",
+     "o": 14.5,
+     "k": 0.287
+    },
+    {
+     "n": "Iron, gold, silver, and other metal ore mining",
+     "o": 14.4,
+     "k": 0.175
+    },
+    {
+     "n": "Copper, nickel, lead, and zinc mining",
+     "o": 12.9,
+     "k": 0.349
+    }
+   ],
+   "take": 3.9,
+   "dep": 1.29,
+   "deprank": 0.31,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 115.4,
+    "inp": 53.4,
+    "wag": 15.3,
+    "tx": 7.7,
+    "sur": 39.0,
+    "hh": 0.2,
+    "gov": 0.0,
+    "K": 301.1,
+    "dep": 19.3,
+    "norm": 18.1,
+    "exc": 1.7,
+    "inv": 27.4,
+    "reinv": 1.7,
+    "left": 0.0
+   },
+   "share0": -0.0536,
+   "left": 0.0,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "materials; land and water damage",
+    "nd": 0.773
+   },
+   "H": {
+    "W": 15.3,
+    "T": 7.7,
+    "OI": 19.7,
+    "R": 1.7,
+    "ps": 0.9692,
+    "G": 44.11
+   }
+  },
+  {
+   "id": "213",
+   "name": "Support activities for mining",
+   "output": 130.6,
+   "kept": 0.393,
+   "wages": 0.321,
+   "share": 0.0942,
+   "excess": 23.9,
+   "ret": 0.251,
+   "lo": 0.0727,
+   "hi": 0.1194,
+   "group": "mid",
+   "short": "Mining support",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Other support activities for mining",
+     "o": 90.1,
+     "k": 0.259
+    },
+    {
+     "n": "Drilling oil and gas wells",
+     "o": 27.0,
+     "k": 0.261
+    }
+   ],
+   "take": 6.9,
+   "dep": 1.28,
+   "deprank": 0.3,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 130.6,
+    "inp": 34.9,
+    "wag": 41.9,
+    "tx": 2.6,
+    "sur": 51.3,
+    "hh": 0.0,
+    "gov": 0.0,
+    "K": 183.5,
+    "dep": 16.4,
+    "norm": 11.0,
+    "exc": 23.9,
+    "inv": 22.3,
+    "reinv": 5.9,
+    "left": 18.0
+   },
+   "share0": 0.0942,
+   "left": 18.0,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "serves extraction",
+    "nd": 0.76
+   },
+   "H": {
+    "W": 41.9,
+    "T": 2.6,
+    "OI": 34.9,
+    "R": 5.9,
+    "ps": 0.9411,
+    "G": 28.75
+   }
+  },
+  {
+   "id": "22",
+   "name": "Utilities",
+   "output": 622.7,
+   "kept": 0.424,
+   "wages": 0.15,
+   "share": -0.1663,
+   "excess": -105.4,
+   "ret": 0.068,
+   "lo": -0.2689,
+   "hi": -0.0553,
+   "group": "neg",
+   "short": "Utilities",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Electric power generation, transmission, and distribution",
+     "o": 376.0,
+     "k": 0.387
+    },
+    {
+     "n": "Natural gas distribution",
+     "o": 67.9,
+     "k": 0.249
+    },
+    {
+     "n": "Water, sewage and other systems",
+     "o": 14.7,
+     "k": 0.292
+    }
+   ],
+   "take": 1.7,
+   "dep": 0.85,
+   "deprank": 0.03,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 622.7,
+    "inp": 185.7,
+    "wag": 93.4,
+    "tx": 79.5,
+    "sur": 264.1,
+    "hh": 355.8,
+    "gov": 0.0,
+    "K": 3704.2,
+    "dep": 147.3,
+    "norm": 222.3,
+    "exc": -105.4,
+    "inv": 270.1,
+    "reinv": 0.0,
+    "left": -105.4
+   },
+   "share0": -0.1663,
+   "left": -105.4,
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.373,
+    "b": null,
+    "why": "power, gas, water; emissions",
+    "nd": 0.831,
+    "h0": 0.1,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 93.4,
+    "T": 79.5,
+    "OI": 116.8,
+    "R": 0.0,
+    "ps": 0.9195,
+    "G": 48.31
+   }
+  },
+  {
+   "id": "23",
+   "name": "Construction",
+   "output": 2462.9,
+   "kept": 0.206,
+   "wages": 0.334,
+   "share": 0.1619,
+   "excess": 416.3,
+   "ret": 1.077,
+   "lo": 0.1652,
+   "hi": 0.1728,
+   "group": "high",
+   "short": "Construction",
+   "fam": "Resources, utilities, building",
+   "sub": [
+    {
+     "n": "Single-family residential structures",
+     "o": 268.9,
+     "k": 0.162
+    },
+    {
+     "n": "Other residential structures",
+     "o": 251.9,
+     "k": 0.217
+    },
+    {
+     "n": "Nonresidential maintenance and repair",
+     "o": 204.4,
+     "k": 0.199
+    },
+    {
+     "n": "Office and commercial structures",
+     "o": 169.2,
+     "k": 0.172
+    },
+    {
+     "n": "Transportation structures and highways and streets",
+     "o": 142.8,
+     "k": 0.205
+    },
+    {
+     "n": "Other nonresidential structures",
+     "o": 123.1,
+     "k": 0.205
+    },
+    {
+     "n": "Power and communication structures",
+     "o": 121.9,
+     "k": 0.314
+    },
+    {
+     "n": "Educational and vocational structures",
+     "o": 101.2,
+     "k": 0.206
+    },
+    {
+     "n": "Residential maintenance and repair",
+     "o": 84.5,
+     "k": 0.21
+    },
+    {
+     "n": "Multifamily residential structures",
+     "o": 79.6,
+     "k": 0.202
+    },
+    {
+     "n": "Manufacturing structures",
+     "o": 70.7,
+     "k": 0.213
+    },
+    {
+     "n": "Health care structures",
+     "o": 47.0,
+     "k": 0.2
+    }
+   ],
+   "take": 8.2,
+   "dep": 1.81,
+   "deprank": 0.75,
+   "rating": 7,
+   "unres": "owners' pay counted as surplus",
+   "cand": false,
+   "L": {
+    "rec": 2462.9,
+    "inp": 1116.6,
+    "wag": 823.4,
+    "tx": 14.8,
+    "sur": 508.1,
+    "hh": 0.0,
+    "gov": 447.4,
+    "K": 471.9,
+    "dep": 63.5,
+    "norm": 28.3,
+    "exc": 416.3,
+    "inv": 85.5,
+    "reinv": 22.0,
+    "left": 394.3
+   },
+   "share0": 0.169,
+   "left": 394.3,
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "shelter and infrastructure",
+    "nd": 0.782
+   },
+   "H": {
+    "W": 823.4,
+    "T": 14.8,
+    "OI": 444.6,
+    "R": 22.0,
+    "ps": 0.9589,
+    "G": 43.99
+   }
+  },
+  {
+   "id": "321",
+   "name": "Wood products",
+   "output": 165.0,
+   "kept": 0.17,
+   "wages": 0.181,
+   "share": 0.0839,
+   "excess": 17.8,
+   "ret": 0.359,
+   "lo": 0.0773,
+   "hi": 0.0937,
+   "group": "mid",
+   "short": "Wood products",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Sawmills and wood preservation",
+     "o": 32.6,
+     "k": 0.107
+    },
+    {
+     "n": "Millwork",
+     "o": 25.0,
+     "k": 0.124
+    },
+    {
+     "n": "All other wood product manufacturing",
+     "o": 24.8,
+     "k": 0.078
+    },
+    {
+     "n": "Veneer, plywood, and engineered wood product manufacturing",
+     "o": 24.2,
+     "k": 0.15
+    }
+   ],
+   "take": 6.7,
+   "dep": 1.45,
+   "deprank": 0.44,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 165.0,
+    "inp": 106.2,
+    "wag": 29.8,
+    "tx": 0.9,
+    "sur": 28.1,
+    "hh": 4.3,
+    "gov": 0.0,
+    "K": 68.6,
+    "dep": 6.2,
+    "norm": 4.1,
+    "exc": 17.8,
+    "inv": 8.4,
+    "reinv": 2.3,
+    "left": 15.6
+   },
+   "share0": 0.0855,
+   "left": 15.6,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "building material",
+    "nd": 0.763
+   },
+   "H": {
+    "W": 29.8,
+    "T": 0.9,
+    "OI": 21.9,
+    "R": 2.3,
+    "ps": 0.9787,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "327",
+   "name": "Nonmetallic mineral products",
+   "output": 156.5,
+   "kept": 0.228,
+   "wages": 0.222,
+   "share": 0.0754,
+   "excess": 13.6,
+   "ret": 0.264,
+   "lo": 0.0708,
+   "hi": 0.1039,
+   "group": "mid",
+   "short": "Stone, glass, cement",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Ready-mix concrete manufacturing",
+     "o": 31.1,
+     "k": 0.128
+    },
+    {
+     "n": "Glass and glass product manufacturing",
+     "o": 25.8,
+     "k": 0.208
+    },
+    {
+     "n": "Other concrete product manufacturing",
+     "o": 12.3,
+     "k": 0.19
+    },
+    {
+     "n": "Cement manufacturing",
+     "o": 8.2,
+     "k": 0.367
+    },
+    {
+     "n": "Lime and gypsum product manufacturing",
+     "o": 8.0,
+     "k": 0.329
+    },
+    {
+     "n": "Clay product and refractory manufacturing",
+     "o": 7.9,
+     "k": 0.144
+    },
+    {
+     "n": "Mineral wool manufacturing",
+     "o": 6.2,
+     "k": 0.272
+    },
+    {
+     "n": "Concrete pipe, brick, and block manufacturing",
+     "o": 6.1,
+     "k": 0.202
+    },
+    {
+     "n": "Cut stone and stone product manufacturing",
+     "o": 4.9,
+     "k": 0.095
+    },
+    {
+     "n": "Miscellaneous nonmetallic mineral products",
+     "o": 4.8,
+     "k": 0.288
+    },
+    {
+     "n": "Abrasive product manufacturing",
+     "o": 4.7,
+     "k": 0.49
+    },
+    {
+     "n": "Ground or treated mineral and earth manufacturing",
+     "o": 4.3,
+     "k": 0.32
+    }
+   ],
+   "take": 6.5,
+   "dep": 1.52,
+   "deprank": 0.47,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 156.5,
+    "inp": 84.2,
+    "wag": 34.7,
+    "tx": 1.9,
+    "sur": 35.6,
+    "hh": 15.8,
+    "gov": 0.0,
+    "K": 142.0,
+    "dep": 13.5,
+    "norm": 8.5,
+    "exc": 13.6,
+    "inv": 16.0,
+    "reinv": 2.4,
+    "left": 11.2
+   },
+   "share0": 0.0872,
+   "left": 11.2,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.187,
+    "b": null,
+    "why": "building material; cement emissions",
+    "nd": 0.769,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 34.7,
+    "T": 1.9,
+    "OI": 22.1,
+    "R": 2.4,
+    "ps": 0.9748,
+    "G": 56.75
+   }
+  },
+  {
+   "id": "331",
+   "name": "Primary metals",
+   "output": 292.3,
+   "kept": 0.135,
+   "wages": 0.133,
+   "share": 0.0111,
+   "excess": 7.5,
+   "ret": 0.157,
+   "lo": 0.0084,
+   "hi": 0.043,
+   "group": "mid",
+   "short": "Primary metals",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Iron and steel mills and ferroalloy manufacturing",
+     "o": 67.2,
+     "k": 0.164
+    },
+    {
+     "n": "Aluminum product manufacturing from purchased aluminum",
+     "o": 25.8,
+     "k": 0.095
+    },
+    {
+     "n": "Steel product manufacturing from purchased steel",
+     "o": 21.4,
+     "k": 0.09
+    },
+    {
+     "n": "Copper rolling, drawing, extruding and alloying",
+     "o": 21.0,
+     "k": 0.055
+    },
+    {
+     "n": "Ferrous metal foundries",
+     "o": 14.2,
+     "k": 0.151
+    },
+    {
+     "n": "Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",
+     "o": 13.5,
+     "k": 0.169
+    },
+    {
+     "n": "Nonferrous metal foundries",
+     "o": 12.4,
+     "k": 0.112
+    },
+    {
+     "n": "Nonferrous metal (except aluminum) smelting and refining",
+     "o": 10.1,
+     "k": 0.212
+    },
+    {
+     "n": "Alumina refining and primary aluminum production",
+     "o": 2.8,
+     "k": 0.054
+    }
+   ],
+   "take": 5.2,
+   "dep": 1.25,
+   "deprank": 0.2,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 292.3,
+    "inp": 210.6,
+    "wag": 38.9,
+    "tx": 3.2,
+    "sur": 39.6,
+    "hh": 1.3,
+    "gov": 0.0,
+    "K": 252.6,
+    "dep": 16.9,
+    "norm": 15.2,
+    "exc": 7.5,
+    "inv": 19.8,
+    "reinv": 2.9,
+    "left": 4.6
+   },
+   "share0": 0.0257,
+   "left": 4.6,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.06,
+    "b": null,
+    "why": "industrial input; emissions",
+    "nd": 0.749
+   },
+   "H": {
+    "W": 38.9,
+    "T": 3.2,
+    "OI": 22.7,
+    "R": 2.9,
+    "ps": 0.9633,
+    "G": 10.25
+   }
+  },
+  {
+   "id": "332",
+   "name": "Fabricated metal products",
+   "output": 417.7,
+   "kept": 0.139,
+   "wages": 0.274,
+   "share": 0.0285,
+   "excess": 18.0,
+   "ret": 0.203,
+   "lo": 0.0222,
+   "hi": 0.0471,
+   "group": "mid",
+   "short": "Fabricated metals",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Plate work and fabricated structural product manufacturing",
+     "o": 43.9,
+     "k": 0.079
+    },
+    {
+     "n": "Ornamental and architectural metal products manufacturing",
+     "o": 41.8,
+     "k": 0.095
+    },
+    {
+     "n": "Machine shops",
+     "o": 37.3,
+     "k": 0.064
+    },
+    {
+     "n": "Turned product and screw, nut, and bolt manufacturing",
+     "o": 29.2,
+     "k": 0.201
+    },
+    {
+     "n": "Coating, engraving, heat treating and allied activities",
+     "o": 25.7,
+     "k": 0.155
+    },
+    {
+     "n": "Valve and fittings other than plumbing",
+     "o": 24.2,
+     "k": 0.175
+    },
+    {
+     "n": "Metal can, box, and other metal container (light gauge) manufacturing",
+     "o": 17.6,
+     "k": 0.116
+    },
+    {
+     "n": "Other fabricated metal manufacturing",
+     "o": 13.5,
+     "k": 0.079
+    },
+    {
+     "n": "Ammunition, arms, ordnance, and accessories manufacturing",
+     "o": 13.2,
+     "k": 0.166
+    },
+    {
+     "n": "All other forging, stamping, and sintering",
+     "o": 12.7,
+     "k": 0.095
+    },
+    {
+     "n": "Metal crown, closure, and other metal stamping (except automotive)",
+     "o": 11.1,
+     "k": 0.091
+    },
+    {
+     "n": "Cutlery and handtool manufacturing",
+     "o": 8.9,
+     "k": 0.152
+    },
+    {
+     "n": "Spring and wire product manufacturing",
+     "o": 8.9,
+     "k": 0.09
+    },
+    {
+     "n": "Hardware manufacturing",
+     "o": 8.5,
+     "k": 0.106
+    },
+    {
+     "n": "Metal tank (heavy gauge) manufacturing",
+     "o": 8.1,
+     "k": 0.119
+    },
+    {
+     "n": "Power boiler and heat exchanger manufacturing",
+     "o": 6.9,
+     "k": 0.145
+    },
+    {
+     "n": "Custom roll forming",
+     "o": 6.7,
+     "k": 0.168
+    },
+    {
+     "n": "Ball and roller bearing manufacturing",
+     "o": 6.1,
+     "k": 0.144
+    },
+    {
+     "n": "Fabricated pipe and pipe fitting manufacturing",
+     "o": 6.1,
+     "k": 0.107
+    },
+    {
+     "n": "Plumbing fixture fitting and trim manufacturing",
+     "o": 4.7,
+     "k": 0.175
+    }
+   ],
+   "take": 5.6,
+   "dep": 1.85,
+   "deprank": 0.88,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 417.7,
+    "inp": 240.6,
+    "wag": 114.5,
+    "tx": 4.7,
+    "sur": 57.9,
+    "hh": 31.6,
+    "gov": 0.4,
+    "K": 283.8,
+    "dep": 23.0,
+    "norm": 17.0,
+    "exc": 18.0,
+    "inv": 27.6,
+    "reinv": 4.6,
+    "left": 13.4
+   },
+   "share0": 0.0343,
+   "left": 13.4,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "industrial input",
+    "nd": 0.77
+   },
+   "H": {
+    "W": 114.5,
+    "T": 4.7,
+    "OI": 34.9,
+    "R": 4.6,
+    "ps": 0.9646,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "333",
+   "name": "Machinery",
+   "output": 431.1,
+   "kept": 0.177,
+   "wages": 0.24,
+   "share": 0.018,
+   "excess": 24.2,
+   "ret": 0.2,
+   "lo": 0.013,
+   "hi": 0.0393,
+   "group": "mid",
+   "short": "Machinery",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Air conditioning, refrigeration, and warm air heating equipment manufacturing",
+     "o": 32.4,
+     "k": 0.191
+    },
+    {
+     "n": "Construction machinery manufacturing",
+     "o": 31.6,
+     "k": 0.177
+    },
+    {
+     "n": "Other industrial machinery manufacturing",
+     "o": 30.4,
+     "k": 0.12
+    },
+    {
+     "n": "Material handling equipment manufacturing",
+     "o": 29.1,
+     "k": 0.158
+    },
+    {
+     "n": "Other engine equipment manufacturing",
+     "o": 24.9,
+     "k": 0.04
+    },
+    {
+     "n": "Farm machinery and equipment manufacturing",
+     "o": 24.4,
+     "k": 0.153
+    },
+    {
+     "n": "Other general purpose machinery manufacturing",
+     "o": 22.4,
+     "k": 0.189
+    },
+    {
+     "n": "Other commercial and service industry machinery manufacturing",
+     "o": 18.6,
+     "k": 0.126
+    },
+    {
+     "n": "Measuring, dispensing, and other pumping equipment manufacturing",
+     "o": 16.9,
+     "k": 0.243
+    },
+    {
+     "n": "Mining and oil and gas field machinery manufacturing",
+     "o": 16.8,
+     "k": 0.036
+    },
+    {
+     "n": "Turbine and turbine generator set units manufacturing",
+     "o": 12.4,
+     "k": 0.198
+    },
+    {
+     "n": "Fluid power process machinery",
+     "o": 10.6,
+     "k": 0.089
+    },
+    {
+     "n": "Special tool, die, jig, and fixture manufacturing",
+     "o": 9.1,
+     "k": 0.015
+    },
+    {
+     "n": "Air and gas compressor manufacturing",
+     "o": 8.9,
+     "k": 0.122
+    },
+    {
+     "n": "Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",
+     "o": 8.5,
+     "k": 0.068
+    },
+    {
+     "n": "Semiconductor machinery manufacturing",
+     "o": 8.3,
+     "k": 0.106
+    },
+    {
+     "n": "Lawn and garden equipment manufacturing",
+     "o": 7.8,
+     "k": 0.088
+    },
+    {
+     "n": "Machine tool manufacturing",
+     "o": 7.6,
+     "k": 0.02
+    },
+    {
+     "n": "Packaging machinery manufacturing",
+     "o": 6.8,
+     "k": 0.138
+    },
+    {
+     "n": "Industrial mold manufacturing",
+     "o": 6.4,
+     "k": 0.037
+    },
+    {
+     "n": "Industrial and commercial fan and blower and air purification equipment manufacturing",
+     "o": 5.8,
+     "k": 0.068
+    },
+    {
+     "n": "Mechanical power transmission equipment manufacturing",
+     "o": 4.8,
+     "k": 0.235
+    },
+    {
+     "n": "Optical instrument and lens manufacturing",
+     "o": 4.5,
+     "k": 0.004
+    },
+    {
+     "n": "Heating equipment (except warm air furnaces) manufacturing",
+     "o": 4.3,
+     "k": 0.189
+    },
+    {
+     "n": "Power-driven handtool manufacturing",
+     "o": 3.2,
+     "k": 0.192
+    },
+    {
+     "n": "Speed changer, industrial high-speed drive, and gear manufacturing",
+     "o": 3.0,
+     "k": 0.111
+    },
+    {
+     "n": "Industrial process furnace and oven manufacturing",
+     "o": 2.6,
+     "k": 0.09
+    },
+    {
+     "n": "Photographic and photocopying equipment manufacturing",
+     "o": 1.5,
+     "k": 0.032
+    }
+   ],
+   "take": 5.4,
+   "dep": 1.83,
+   "deprank": 0.83,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 431.1,
+    "inp": 246.9,
+    "wag": 103.3,
+    "tx": 4.7,
+    "sur": 76.1,
+    "hh": 17.8,
+    "gov": 12.4,
+    "K": 333.5,
+    "dep": 31.9,
+    "norm": 20.0,
+    "exc": 24.2,
+    "inv": 39.4,
+    "reinv": 7.5,
+    "left": 16.7
+   },
+   "share0": 0.0261,
+   "left": 16.7,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "tools and machines",
+    "nd": 0.76
+   },
+   "H": {
+    "W": 103.3,
+    "T": 4.7,
+    "OI": 44.2,
+    "R": 7.5,
+    "ps": 0.9372,
+    "G": 92.82
+   }
+  },
+  {
+   "id": "334",
+   "name": "Computer and electronic products",
+   "output": 339.8,
+   "kept": 0.287,
+   "wages": 0.42,
+   "share": -0.182,
+   "excess": -79.4,
+   "ret": 0.161,
+   "lo": -0.2211,
+   "hi": -0.143,
+   "group": "neg",
+   "short": "Computers and electronics",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Semiconductor and related device manufacturing",
+     "o": 50.8,
+     "k": 0.393
+    },
+    {
+     "n": "Search, detection, and navigation instruments manufacturing",
+     "o": 50.7,
+     "k": 0.297
+    },
+    {
+     "n": "Electromedical and electrotherapeutic apparatus manufacturing",
+     "o": 31.3,
+     "k": 0.292
+    },
+    {
+     "n": "Broadcast and wireless communications equipment",
+     "o": 25.2,
+     "k": 0.295
+    },
+    {
+     "n": "Other electronic component manufacturing",
+     "o": 25.2,
+     "k": 0.137
+    },
+    {
+     "n": "Printed circuit assembly (electronic assembly) manufacturing",
+     "o": 17.9,
+     "k": 0.275
+    },
+    {
+     "n": "Analytical laboratory instrument manufacturing",
+     "o": 15.1,
+     "k": 0.263
+    },
+    {
+     "n": "Watch, clock, and other measuring and controlling device manufacturing",
+     "o": 11.9,
+     "k": 0.277
+    },
+    {
+     "n": "Electricity and signal testing instruments manufacturing",
+     "o": 10.6,
+     "k": 0.284
+    },
+    {
+     "n": "Industrial process variable instruments manufacturing",
+     "o": 10.3,
+     "k": 0.036
+    },
+    {
+     "n": "Irradiation apparatus manufacturing",
+     "o": 9.2,
+     "k": 0.26
+    },
+    {
+     "n": "Electronic computer manufacturing",
+     "o": 8.9,
+     "k": 0.428
+    },
+    {
+     "n": "Computer terminals and other computer peripheral equipment manufacturing",
+     "o": 6.6,
+     "k": 0.328
+    },
+    {
+     "n": "Telephone apparatus manufacturing",
+     "o": 5.2,
+     "k": 0.377
+    },
+    {
+     "n": "Totalizing fluid meter and counting device manufacturing",
+     "o": 5.1,
+     "k": 0.286
+    },
+    {
+     "n": "Other communications equipment manufacturing",
+     "o": 4.6,
+     "k": 0.325
+    },
+    {
+     "n": "Computer storage device manufacturing",
+     "o": 4.1,
+     "k": 0.327
+    },
+    {
+     "n": "Automatic environmental control manufacturing",
+     "o": 2.9,
+     "k": 0.282
+    },
+    {
+     "n": "Audio and video equipment manufacturing",
+     "o": 2.9,
+     "k": 0.262
+    },
+    {
+     "n": "Manufacturing and reproducing magnetic and optical media",
+     "o": 1.8,
+     "k": 0.261
+    }
+   ],
+   "take": 1.4,
+   "dep": 1.11,
+   "deprank": 0.14,
+   "rating": 2,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 339.8,
+    "inp": 88.8,
+    "wag": 142.6,
+    "tx": 10.8,
+    "sur": 97.5,
+    "hh": 115.6,
+    "gov": 20.7,
+    "K": 709.4,
+    "dep": 134.4,
+    "norm": 42.6,
+    "exc": -79.4,
+    "inv": 149.1,
+    "reinv": 0.0,
+    "left": -79.4
+   },
+   "share0": -0.182,
+   "left": -79.4,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "computers, devices, medical equipment",
+    "nd": 0.783
+   },
+   "H": {
+    "W": 142.6,
+    "T": 10.8,
+    "OI": -36.9,
+    "R": 0.0,
+    "ps": 0.8312,
+    "G": 1514.03
+   }
+  },
+  {
+   "id": "335",
+   "name": "Electrical equipment, appliances, and components",
+   "output": 160.4,
+   "kept": 0.177,
+   "wages": 0.253,
+   "share": 0.0419,
+   "excess": 10.5,
+   "ret": 0.249,
+   "lo": 0.0391,
+   "hi": 0.0648,
+   "group": "mid",
+   "short": "Electrical equipment",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Major household appliance manufacturing",
+     "o": 18.5,
+     "k": 0.224
+    },
+    {
+     "n": "Wiring device manufacturing",
+     "o": 13.7,
+     "k": 0.262
+    },
+    {
+     "n": "Switchgear and switchboard apparatus manufacturing",
+     "o": 11.5,
+     "k": 0.164
+    },
+    {
+     "n": "Lighting fixture manufacturing",
+     "o": 11.3,
+     "k": 0.166
+    },
+    {
+     "n": "Communication and energy wire and cable manufacturing",
+     "o": 11.1,
+     "k": 0.127
+    },
+    {
+     "n": "All other miscellaneous electrical equipment and component manufacturing",
+     "o": 10.6,
+     "k": 0.162
+    },
+    {
+     "n": "Relay and industrial control manufacturing",
+     "o": 10.1,
+     "k": 0.008
+    },
+    {
+     "n": "Motor and generator manufacturing",
+     "o": 9.7,
+     "k": 0.065
+    },
+    {
+     "n": "Storage battery manufacturing",
+     "o": 7.3,
+     "k": 0.094
+    },
+    {
+     "n": "Power, distribution, and specialty transformer manufacturing",
+     "o": 5.0,
+     "k": 0.076
+    },
+    {
+     "n": "Small electrical appliance manufacturing",
+     "o": 3.3,
+     "k": 0.237
+    },
+    {
+     "n": "Carbon and graphite product manufacturing",
+     "o": 3.3,
+     "k": 0.329
+    },
+    {
+     "n": "Primary battery manufacturing",
+     "o": 2.1,
+     "k": 0.331
+    },
+    {
+     "n": "Electric lamp bulb and part manufacturing",
+     "o": 1.4,
+     "k": 0.016
+    }
+   ],
+   "take": 5.8,
+   "dep": 1.82,
+   "deprank": 0.8,
+   "rating": 5,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 160.4,
+    "inp": 90.3,
+    "wag": 40.6,
+    "tx": 1.1,
+    "sur": 28.4,
+    "hh": 72.8,
+    "gov": 1.5,
+    "K": 108.5,
+    "dep": 11.5,
+    "norm": 6.5,
+    "exc": 10.5,
+    "inv": 13.8,
+    "reinv": 2.4,
+    "left": 8.1
+   },
+   "share0": 0.0519,
+   "left": 8.1,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "appliances and power equipment",
+    "nd": 0.729
+   },
+   "H": {
+    "W": 40.6,
+    "T": 1.1,
+    "OI": 16.9,
+    "R": 2.4,
+    "ps": 0.9326,
+    "G": 54.24
+   }
+  },
+  {
+   "id": "3361MV",
+   "name": "Motor vehicles, bodies and trailers, and parts",
+   "output": 749.5,
+   "kept": 0.101,
+   "wages": 0.107,
+   "share": -0.0024,
+   "excess": -6.5,
+   "ret": 0.227,
+   "lo": -0.0129,
+   "hi": 0.0081,
+   "group": "neg",
+   "short": "Motor vehicles",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Light truck and utility vehicle manufacturing",
+     "o": 211.1,
+     "k": 0.19
+    },
+    {
+     "n": "Other motor vehicle parts manufacturing",
+     "o": 61.4,
+     "k": 0.108
+    },
+    {
+     "n": "Motor vehicle transmission and power train parts manufacturing",
+     "o": 40.2,
+     "k": 0.125
+    },
+    {
+     "n": "Motor vehicle gasoline engine and engine parts manufacturing",
+     "o": 38.4,
+     "k": 0.087
+    },
+    {
+     "n": "Automobile manufacturing",
+     "o": 37.2,
+     "k": 0.138
+    },
+    {
+     "n": "Motor vehicle metal stamping",
+     "o": 36.2,
+     "k": 0.121
+    },
+    {
+     "n": "Motor vehicle seating and interior trim manufacturing",
+     "o": 30.6,
+     "k": 0.105
+    },
+    {
+     "n": "Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",
+     "o": 25.7,
+     "k": 0.062
+    },
+    {
+     "n": "Heavy duty truck manufacturing",
+     "o": 25.6,
+     "k": 0.11
+    },
+    {
+     "n": "Motor vehicle electrical and electronic equipment manufacturing",
+     "o": 22.7,
+     "k": 0.071
+    },
+    {
+     "n": "Travel trailer and camper manufacturing",
+     "o": 17.2,
+     "k": 0.177
+    },
+    {
+     "n": "Motor vehicle body manufacturing",
+     "o": 14.3,
+     "k": 0.022
+    },
+    {
+     "n": "Truck trailer manufacturing",
+     "o": 10.7,
+     "k": 0.064
+    },
+    {
+     "n": "Motor home manufacturing",
+     "o": 5.4,
+     "k": 0.003
+    }
+   ],
+   "take": 5.0,
+   "dep": 1.57,
+   "deprank": 0.53,
+   "rating": 5,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 749.5,
+    "inp": 589.1,
+    "wag": 80.3,
+    "tx": 4.8,
+    "sur": 75.4,
+    "hh": 274.7,
+    "gov": 76.7,
+    "K": 366.2,
+    "dep": 59.9,
+    "norm": 22.0,
+    "exc": -6.5,
+    "inv": 67.1,
+    "reinv": 0.0,
+    "left": -6.5
+   },
+   "share0": -0.0024,
+   "left": -6.5,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "mobility; crashes and emissions",
+    "nd": 0.676
+   },
+   "H": {
+    "W": 80.3,
+    "T": 4.8,
+    "OI": 15.5,
+    "R": 0.0,
+    "ps": 0.931,
+    "G": 124.28
+   }
+  },
+  {
+   "id": "3364OT",
+   "name": "Other transportation equipment",
+   "output": 389.1,
+   "kept": 0.22,
+   "wages": 0.206,
+   "share": 0.0999,
+   "excess": 42.7,
+   "ret": 0.368,
+   "lo": 0.0941,
+   "hi": 0.1165,
+   "group": "high",
+   "short": "Aircraft, ships, other vehicles",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Aircraft manufacturing",
+     "o": 141.3,
+     "k": 0.311
+    },
+    {
+     "n": "Aircraft engine and engine parts manufacturing",
+     "o": 42.6,
+     "k": 0.209
+    },
+    {
+     "n": "Other aircraft parts and auxiliary equipment manufacturing",
+     "o": 34.3,
+     "k": 0.222
+    },
+    {
+     "n": "Ship building and repairing",
+     "o": 25.0,
+     "k": 0.058
+    },
+    {
+     "n": "Guided missile and space vehicle manufacturing",
+     "o": 16.9,
+     "k": 0.003
+    },
+    {
+     "n": "Railroad rolling stock manufacturing",
+     "o": 12.7,
+     "k": 0.122
+    },
+    {
+     "n": "Boat building",
+     "o": 10.2,
+     "k": 0.048
+    },
+    {
+     "n": "All other transportation equipment manufacturing",
+     "o": 8.3,
+     "k": 0.147
+    },
+    {
+     "n": "Propulsion units and parts for space vehicles and guided missiles",
+     "o": 7.8,
+     "k": 0.053
+    },
+    {
+     "n": "Motorcycle, bicycle, and parts manufacturing",
+     "o": 7.2,
+     "k": 0.203
+    },
+    {
+     "n": "Military armored vehicle, tank, and tank component manufacturing",
+     "o": 6.4,
+     "k": 0.225
+    }
+   ],
+   "take": 7.0,
+   "dep": 1.26,
+   "deprank": 0.25,
+   "rating": 8,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 389.1,
+    "inp": 219.8,
+    "wag": 80.1,
+    "tx": 3.8,
+    "sur": 85.5,
+    "hh": 37.1,
+    "gov": 54.8,
+    "K": 232.3,
+    "dep": 28.9,
+    "norm": 13.9,
+    "exc": 42.7,
+    "inv": 32.1,
+    "reinv": 3.2,
+    "left": 39.5
+   },
+   "share0": 0.1053,
+   "left": 39.5,
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "aircraft, ships; a large share is weapons",
+    "nd": 0.812
+   },
+   "H": {
+    "W": 80.1,
+    "T": 3.8,
+    "OI": 56.6,
+    "R": 3.2,
+    "ps": 0.931,
+    "G": 142.37
+   }
+  },
+  {
+   "id": "337",
+   "name": "Furniture and related products",
+   "output": 78.5,
+   "kept": 0.081,
+   "wages": 0.298,
+   "share": 0.0208,
+   "excess": 0.7,
+   "ret": 0.252,
+   "lo": 0.0216,
+   "hi": 0.0342,
+   "group": "mid",
+   "short": "Furniture",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Office furniture and custom architectural woodwork and millwork manufacturing",
+     "o": 18.5,
+     "k": 0.125
+    },
+    {
+     "n": "Wood kitchen cabinet and countertop manufacturing",
+     "o": 14.9,
+     "k": 0.038
+    },
+    {
+     "n": "Upholstered household furniture manufacturing",
+     "o": 12.0,
+     "k": 0.089
+    },
+    {
+     "n": "Other furniture related product manufacturing",
+     "o": 10.1,
+     "k": 0.114
+    },
+    {
+     "n": "Showcase, partition, shelving, and locker manufacturing",
+     "o": 7.0,
+     "k": 0.029
+    },
+    {
+     "n": "Institutional furniture manufacturing",
+     "o": 4.8,
+     "k": 0.071
+    },
+    {
+     "n": "Nonupholstered wood household furniture manufacturing",
+     "o": 4.0,
+     "k": 0.019
+    },
+    {
+     "n": "Other household nonupholstered furniture",
+     "o": 3.1,
+     "k": 0.067
+    }
+   ],
+   "take": 5.4,
+   "dep": 2.18,
+   "deprank": 0.98,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 78.5,
+    "inp": 48.3,
+    "wag": 23.4,
+    "tx": 0.5,
+    "sur": 6.4,
+    "hh": 59.7,
+    "gov": 0.6,
+    "K": 36.1,
+    "dep": 3.4,
+    "norm": 2.2,
+    "exc": 0.7,
+    "inv": 3.8,
+    "reinv": 0.3,
+    "left": 0.4
+   },
+   "share0": 0.0279,
+   "left": 0.4,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "household goods",
+    "nd": 0.676
+   },
+   "H": {
+    "W": 23.4,
+    "T": 0.5,
+    "OI": 3.0,
+    "R": 0.3,
+    "ps": 0.971,
+    "G": -0.97
+   }
+  },
+  {
+   "id": "339",
+   "name": "Miscellaneous manufacturing",
+   "output": 174.2,
+   "kept": 0.264,
+   "wages": 0.295,
+   "share": 0.0476,
+   "excess": 15.8,
+   "ret": 0.269,
+   "lo": 0.048,
+   "hi": 0.0805,
+   "group": "mid",
+   "short": "Other manufacturing",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Surgical and medical instrument manufacturing",
+     "o": 38.3,
+     "k": 0.305
+    },
+    {
+     "n": "Surgical appliance and supplies manufacturing",
+     "o": 30.1,
+     "k": 0.281
+    },
+    {
+     "n": "All other miscellaneous manufacturing",
+     "o": 25.6,
+     "k": 0.141
+    },
+    {
+     "n": "Sign manufacturing",
+     "o": 12.8,
+     "k": 0.032
+    },
+    {
+     "n": "Sporting and athletic goods manufacturing",
+     "o": 10.1,
+     "k": 0.118
+    },
+    {
+     "n": "Jewelry and silverware manufacturing",
+     "o": 9.3,
+     "k": 0.158
+    },
+    {
+     "n": "Ophthalmic goods manufacturing",
+     "o": 5.4,
+     "k": 0.281
+    },
+    {
+     "n": "Dental laboratories",
+     "o": 4.9,
+     "k": 0.073
+    },
+    {
+     "n": "Dental equipment and supplies manufacturing",
+     "o": 4.0,
+     "k": 0.216
+    },
+    {
+     "n": "Office supplies (except paper) manufacturing",
+     "o": 3.2,
+     "k": 0.033
+    },
+    {
+     "n": "Doll, toy, and game manufacturing",
+     "o": 2.0,
+     "k": 0.067
+    }
+   ],
+   "take": 6.0,
+   "dep": 1.61,
+   "deprank": 0.59,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 174.2,
+    "inp": 74.4,
+    "wag": 51.4,
+    "tx": 2.3,
+    "sur": 46.1,
+    "hh": 129.3,
+    "gov": 0.8,
+    "K": 162.3,
+    "dep": 20.5,
+    "norm": 9.7,
+    "exc": 15.8,
+    "inv": 24.0,
+    "reinv": 3.5,
+    "left": 12.3
+   },
+   "share0": 0.0653,
+   "left": 12.3,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "includes medical supplies",
+    "nd": 0.85
+   },
+   "H": {
+    "W": 51.4,
+    "T": 2.3,
+    "OI": 25.6,
+    "R": 3.5,
+    "ps": 0.9257,
+    "G": 5.08
+   }
+  },
+  {
+   "id": "311FT",
+   "name": "Food and beverage and tobacco products",
+   "output": 1178.3,
+   "kept": 0.131,
+   "wages": 0.128,
+   "share": 0.0592,
+   "excess": 79.4,
+   "ret": 0.33,
+   "lo": 0.065,
+   "hi": 0.0807,
+   "group": "mid",
+   "short": "Food, drink, tobacco",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Animal (except poultry) slaughtering, rendering, and processing",
+     "o": 149.1,
+     "k": 0.056
+    },
+    {
+     "n": "Poultry processing",
+     "o": 67.4,
+     "k": 0.111
+    },
+    {
+     "n": "Tobacco manufacturing",
+     "o": 61.0,
+     "k": 0.491
+    },
+    {
+     "n": "Bread and bakery product manufacturing",
+     "o": 52.8,
+     "k": 0.095
+    },
+    {
+     "n": "Cheese manufacturing",
+     "o": 47.0,
+     "k": 0.086
+    },
+    {
+     "n": "Soft drink and ice manufacturing",
+     "o": 43.6,
+     "k": 0.117
+    },
+    {
+     "n": "Fluid milk and butter manufacturing",
+     "o": 42.7,
+     "k": 0.08
+    },
+    {
+     "n": "Snack food manufacturing",
+     "o": 38.4,
+     "k": 0.239
+    },
+    {
+     "n": "Sugar and confectionery product manufacturing",
+     "o": 36.5,
+     "k": 0.124
+    },
+    {
+     "n": "Fruit and vegetable canning, pickling, and drying",
+     "o": 33.2,
+     "k": 0.083
+    },
+    {
+     "n": "Frozen food manufacturing",
+     "o": 32.2,
+     "k": 0.118
+    },
+    {
+     "n": "Soybean and other oilseed processing",
+     "o": 31.8,
+     "k": 0.063
+    },
+    {
+     "n": "Breweries",
+     "o": 31.8,
+     "k": 0.233
+    },
+    {
+     "n": "Other animal food manufacturing",
+     "o": 31.0,
+     "k": 0.056
+    },
+    {
+     "n": "All other food manufacturing",
+     "o": 29.4,
+     "k": 0.075
+    },
+    {
+     "n": "Cookie, cracker, pasta, and tortilla manufacturing",
+     "o": 25.3,
+     "k": 0.128
+    },
+    {
+     "n": "Dry, condensed, and evaporated dairy product manufacturing",
+     "o": 23.7,
+     "k": 0.196
+    },
+    {
+     "n": "Dog and cat food manufacturing",
+     "o": 23.0,
+     "k": 0.166
+    },
+    {
+     "n": "Wineries",
+     "o": 21.4,
+     "k": 0.204
+    },
+    {
+     "n": "Seasoning and dressing manufacturing",
+     "o": 21.3,
+     "k": 0.156
+    },
+    {
+     "n": "Flour milling and malt manufacturing",
+     "o": 16.2,
+     "k": 0.108
+    },
+    {
+     "n": "Distilleries",
+     "o": 16.2,
+     "k": 0.209
+    },
+    {
+     "n": "Seafood product preparation and packaging",
+     "o": 13.7,
+     "k": 0.064
+    },
+    {
+     "n": "Coffee and tea manufacturing",
+     "o": 13.5,
+     "k": 0.129
+    },
+    {
+     "n": "Flavoring syrup and concentrate manufacturing",
+     "o": 11.6,
+     "k": 0.291
+    },
+    {
+     "n": "Breakfast cereal manufacturing",
+     "o": 10.0,
+     "k": 0.165
+    },
+    {
+     "n": "Wet corn milling",
+     "o": 9.6,
+     "k": 0.062
+    },
+    {
+     "n": "Fats and oils refining and blending",
+     "o": 9.4,
+     "k": 0.084
+    },
+    {
+     "n": "Ice cream and frozen dessert manufacturing",
+     "o": 7.6,
+     "k": 0.076
+    }
+   ],
+   "take": 6.2,
+   "dep": 1.63,
+   "deprank": 0.62,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 1178.3,
+    "inp": 848.5,
+    "wag": 150.5,
+    "tx": 25.2,
+    "sur": 154.2,
+    "hh": 783.7,
+    "gov": 0.0,
+    "K": 537.0,
+    "dep": 42.6,
+    "norm": 32.2,
+    "exc": 79.4,
+    "inv": 55.0,
+    "reinv": 12.4,
+    "left": 67.0
+   },
+   "share0": 0.0728,
+   "left": 67.0,
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "food; tobacco, alcohol and sugar harm",
+    "nd": 0.901
+   },
+   "H": {
+    "W": 150.5,
+    "T": 25.2,
+    "OI": 111.6,
+    "R": 12.4,
+    "ps": 0.971,
+    "G": -25.08
+   }
+  },
+  {
+   "id": "313TT",
+   "name": "Textile mills and textile product mills",
+   "output": 48.9,
+   "kept": 0.069,
+   "wages": 0.249,
+   "share": -0.0434,
+   "excess": -3.7,
+   "ret": 0.082,
+   "lo": -0.0605,
+   "hi": -0.0263,
+   "group": "neg",
+   "short": "Textiles",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Fabric mills",
+     "o": 13.0,
+     "k": 0.081
+    },
+    {
+     "n": "Carpet and rug mills",
+     "o": 9.6,
+     "k": 0.16
+    },
+    {
+     "n": "Other textile product mills",
+     "o": 8.8,
+     "k": 0.104
+    },
+    {
+     "n": "Fiber, yarn, and thread mills",
+     "o": 7.0,
+     "k": 0.02
+    },
+    {
+     "n": "Textile and fabric finishing and fabric coating mills",
+     "o": 6.9,
+     "k": 0.04
+    },
+    {
+     "n": "Curtain and linen mills",
+     "o": 3.4,
+     "k": 0.078
+    }
+   ],
+   "take": 4.1,
+   "dep": 1.69,
+   "deprank": 0.67,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 48.9,
+    "inp": 32.6,
+    "wag": 12.2,
+    "tx": 0.8,
+    "sur": 3.4,
+    "hh": 33.3,
+    "gov": 0.0,
+    "K": 53.2,
+    "dep": 3.8,
+    "norm": 3.2,
+    "exc": -3.7,
+    "inv": 4.4,
+    "reinv": 0.0,
+    "left": -3.7
+   },
+   "share0": -0.0434,
+   "left": -3.7,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "textiles",
+    "nd": 0.711
+   },
+   "H": {
+    "W": 12.2,
+    "T": 0.8,
+    "OI": -0.4,
+    "R": 0.0,
+    "ps": 0.9684,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "315AL",
+   "name": "Apparel and leather and allied products",
+   "output": 24.7,
+   "kept": 0.186,
+   "wages": 0.308,
+   "share": 0.061,
+   "excess": 1.5,
+   "ret": 0.203,
+   "lo": 0.0427,
+   "hi": 0.0793,
+   "group": "mid",
+   "short": "Apparel",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Apparel manufacturing",
+     "o": 11.6,
+     "k": 0.096
+    },
+    {
+     "n": "Leather and allied product manufacturing",
+     "o": 4.6,
+     "k": 0.117
+    }
+   ],
+   "take": 6.2,
+   "dep": 1.72,
+   "deprank": 0.72,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 24.7,
+    "inp": 12.1,
+    "wag": 7.6,
+    "tx": 0.4,
+    "sur": 4.6,
+    "hh": 165.7,
+    "gov": 0.0,
+    "K": 22.6,
+    "dep": 1.7,
+    "norm": 1.4,
+    "exc": 1.5,
+    "inv": 1.3,
+    "reinv": 0.0,
+    "left": 1.5
+   },
+   "share0": 0.061,
+   "left": 1.5,
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "clothing, part fashion",
+    "nd": 0.699
+   },
+   "H": {
+    "W": 7.6,
+    "T": 0.4,
+    "OI": 2.9,
+    "R": 0.0,
+    "ps": 0.9378,
+    "G": -37.9
+   }
+  },
+  {
+   "id": "322",
+   "name": "Paper products",
+   "output": 201.4,
+   "kept": 0.18,
+   "wages": 0.171,
+   "share": 0.0443,
+   "excess": 11.9,
+   "ret": 0.215,
+   "lo": 0.0309,
+   "hi": 0.0588,
+   "group": "mid",
+   "short": "Paper products",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Paperboard container manufacturing",
+     "o": 62.7,
+     "k": 0.07
+    },
+    {
+     "n": "Paper mills",
+     "o": 37.0,
+     "k": 0.156
+    },
+    {
+     "n": "Paperboard mills",
+     "o": 31.5,
+     "k": 0.227
+    },
+    {
+     "n": "Paper bag and coated and treated paper manufacturing",
+     "o": 21.1,
+     "k": 0.11
+    },
+    {
+     "n": "Sanitary paper product manufacturing",
+     "o": 11.1,
+     "k": 0.105
+    },
+    {
+     "n": "Pulp mills",
+     "o": 6.7,
+     "k": 0.207
+    },
+    {
+     "n": "Stationery product manufacturing",
+     "o": 6.0,
+     "k": 0.04
+    },
+    {
+     "n": "All other converted paper product manufacturing",
+     "o": 4.2,
+     "k": 0.13
+    }
+   ],
+   "take": 5.9,
+   "dep": 1.4,
+   "deprank": 0.39,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 201.4,
+    "inp": 128.4,
+    "wag": 34.4,
+    "tx": 2.3,
+    "sur": 36.3,
+    "hh": 24.2,
+    "gov": 0.0,
+    "K": 163.8,
+    "dep": 14.6,
+    "norm": 9.8,
+    "exc": 11.9,
+    "inv": 16.6,
+    "reinv": 2.0,
+    "left": 9.9
+   },
+   "share0": 0.0445,
+   "left": 9.9,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.03,
+    "b": null,
+    "why": "paper and packaging",
+    "nd": 0.779
+   },
+   "H": {
+    "W": 34.4,
+    "T": 2.3,
+    "OI": 21.7,
+    "R": 2.0,
+    "ps": 0.9583,
+    "G": -6.88
+   }
+  },
+  {
+   "id": "323",
+   "name": "Printing and related support activities",
+   "output": 91.6,
+   "kept": 0.192,
+   "wages": 0.287,
+   "share": 0.0962,
+   "excess": 8.8,
+   "ret": 0.334,
+   "lo": 0.0839,
+   "hi": 0.1076,
+   "group": "mid",
+   "short": "Printing",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Printing",
+     "o": 84.0,
+     "k": 0.181
+    },
+    {
+     "n": "Support activities for printing",
+     "o": 3.2,
+     "k": 0.093
+    }
+   ],
+   "take": 6.9,
+   "dep": 1.86,
+   "deprank": 0.91,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 91.6,
+    "inp": 46.7,
+    "wag": 26.3,
+    "tx": 1.0,
+    "sur": 17.6,
+    "hh": 3.8,
+    "gov": 0.0,
+    "K": 56.5,
+    "dep": 5.4,
+    "norm": 3.4,
+    "exc": 8.8,
+    "inv": 4.8,
+    "reinv": 0.0,
+    "left": 8.8
+   },
+   "share0": 0.0962,
+   "left": 8.8,
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "printing",
+    "nd": 0.75
+   },
+   "H": {
+    "W": 26.3,
+    "T": 1.0,
+    "OI": 12.2,
+    "R": 0.0,
+    "ps": 0.9684,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "324",
+   "name": "Petroleum and coal products",
+   "output": 739.8,
+   "kept": 0.248,
+   "wages": 0.022,
+   "share": 0.1153,
+   "excess": 133.3,
+   "ret": 0.397,
+   "lo": 0.1107,
+   "hi": 0.1302,
+   "group": "high",
+   "short": "Refining",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Petroleum refineries",
+     "o": 478.7,
+     "k": 0.155
+    },
+    {
+     "n": "Other petroleum and coal products manufacturing",
+     "o": 19.8,
+     "k": 0.226
+    },
+    {
+     "n": "Asphalt paving mixture and block manufacturing",
+     "o": 13.0,
+     "k": 0.088
+    },
+    {
+     "n": "Asphalt shingle and coating materials manufacturing",
+     "o": 10.6,
+     "k": 0.234
+    }
+   ],
+   "take": 7.3,
+   "dep": 1.65,
+   "deprank": 0.64,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 739.8,
+    "inp": 535.0,
+    "wag": 16.4,
+    "tx": 5.1,
+    "sur": 183.4,
+    "hh": 265.8,
+    "gov": 0.0,
+    "K": 342.4,
+    "dep": 29.6,
+    "norm": 20.5,
+    "exc": 133.3,
+    "inv": 28.3,
+    "reinv": 0.0,
+    "left": 133.3
+   },
+   "share0": 0.1204,
+   "left": 133.3,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "fuel; climate and air pollution",
+    "nd": 0.788
+   },
+   "H": {
+    "W": 16.4,
+    "T": 5.1,
+    "OI": 153.8,
+    "R": 0.0,
+    "ps": 0.9137,
+    "G": 40.15
+   }
+  },
+  {
+   "id": "325",
+   "name": "Chemical products",
+   "output": 930.7,
+   "kept": 0.399,
+   "wages": 0.079,
+   "share": 0.063,
+   "excess": 127.5,
+   "ret": 0.243,
+   "lo": 0.0989,
+   "hi": 0.1539,
+   "group": "strong",
+   "short": "Chemicals and pharma",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Pharmaceutical preparation manufacturing",
+     "o": 153.2,
+     "k": 0.482
+    },
+    {
+     "n": "Other basic organic chemical manufacturing",
+     "o": 114.0,
+     "k": 0.193
+    },
+    {
+     "n": "Plastics material and resin manufacturing",
+     "o": 87.1,
+     "k": 0.153
+    },
+    {
+     "n": "Petrochemical manufacturing",
+     "o": 52.6,
+     "k": 0.323
+    },
+    {
+     "n": "All other chemical product and preparation manufacturing",
+     "o": 41.2,
+     "k": 0.176
+    },
+    {
+     "n": "Toilet preparation manufacturing",
+     "o": 38.8,
+     "k": 0.42
+    },
+    {
+     "n": "Soap and cleaning compound manufacturing",
+     "o": 37.3,
+     "k": 0.353
+    },
+    {
+     "n": "Other basic inorganic chemical manufacturing",
+     "o": 30.7,
+     "k": 0.284
+    },
+    {
+     "n": "Biological product (except diagnostic) manufacturing",
+     "o": 30.4,
+     "k": 0.529
+    },
+    {
+     "n": "Paint and coating manufacturing",
+     "o": 26.8,
+     "k": 0.226
+    },
+    {
+     "n": "Fertilizer manufacturing",
+     "o": 16.4,
+     "k": 0.291
+    },
+    {
+     "n": "Adhesive manufacturing",
+     "o": 14.8,
+     "k": 0.244
+    },
+    {
+     "n": "Synthetic rubber and artificial and synthetic fibers and filaments manufacturing",
+     "o": 14.7,
+     "k": 0.068
+    },
+    {
+     "n": "Pesticide and other agricultural chemical manufacturing",
+     "o": 14.5,
+     "k": 0.273
+    },
+    {
+     "n": "In-vitro diagnostic substance manufacturing",
+     "o": 14.3,
+     "k": 0.398
+    },
+    {
+     "n": "Medicinal and botanical manufacturing",
+     "o": 11.1,
+     "k": 0.289
+    },
+    {
+     "n": "Industrial gas manufacturing",
+     "o": 9.3,
+     "k": 0.091
+    },
+    {
+     "n": "Synthetic dye and pigment manufacturing",
+     "o": 6.7,
+     "k": 0.148
+    },
+    {
+     "n": "Printing ink manufacturing",
+     "o": 4.1,
+     "k": 0.119
+    }
+   ],
+   "take": 6.3,
+   "dep": 0.76,
+   "deprank": 0.02,
+   "rating": 8,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 930.7,
+    "inp": 463.5,
+    "wag": 74.0,
+    "tx": 21.9,
+    "sur": 371.4,
+    "hh": 337.7,
+    "gov": 0.0,
+    "K": 1531.3,
+    "dep": 152.0,
+    "norm": 91.9,
+    "exc": 127.5,
+    "inv": 220.9,
+    "reinv": 68.9,
+    "left": 58.6
+   },
+   "share0": 0.1264,
+   "left": 58.6,
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "medicines and materials; pollution, opioid harm",
+    "nd": 0.816
+   },
+   "H": {
+    "W": 74.0,
+    "T": 21.9,
+    "OI": 219.4,
+    "R": 68.9,
+    "ps": 0.8993,
+    "G": 94.57
+   }
+  },
+  {
+   "id": "326",
+   "name": "Plastics and rubber products",
+   "output": 292.9,
+   "kept": 0.113,
+   "wages": 0.198,
+   "share": 0.023,
+   "excess": 7.4,
+   "ret": 0.23,
+   "lo": 0.0236,
+   "hi": 0.0444,
+   "group": "mid",
+   "short": "Plastics and rubber",
+   "fam": "Manufacturing",
+   "sub": [
+    {
+     "n": "Other plastics product manufacturing",
+     "o": 97.8,
+     "k": 0.129
+    },
+    {
+     "n": "Plastics packaging materials and unlaminated film and sheet manufacturing",
+     "o": 38.0,
+     "k": 0.109
+    },
+    {
+     "n": "Tire manufacturing",
+     "o": 19.1,
+     "k": 0.089
+    },
+    {
+     "n": "Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",
+     "o": 18.3,
+     "k": 0.156
+    },
+    {
+     "n": "Other rubber product manufacturing",
+     "o": 17.6,
+     "k": 0.127
+    },
+    {
+     "n": "Plastics bottle manufacturing",
+     "o": 11.0,
+     "k": 0.089
+    },
+    {
+     "n": "Urethane and other foam product (except polystyrene) manufacturing",
+     "o": 10.7,
+     "k": 0.092
+    },
+    {
+     "n": "Polystyrene foam product manufacturing",
+     "o": 9.8,
+     "k": 0.07
+    },
+    {
+     "n": "Rubber and plastics hoses and belting manufacturing",
+     "o": 5.2,
+     "k": 0.079
+    },
+    {
+     "n": "Laminated plastics plate, sheet (except packaging), and shape manufacturing",
+     "o": 4.4,
+     "k": 0.101
+    }
+   ],
+   "take": 5.5,
+   "dep": 1.86,
+   "deprank": 0.89,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 292.9,
+    "inp": 199.0,
+    "wag": 58.1,
+    "tx": 2.6,
+    "sur": 33.2,
+    "hh": 51.8,
+    "gov": 0.0,
+    "K": 160.4,
+    "dep": 16.2,
+    "norm": 9.6,
+    "exc": 7.4,
+    "inv": 17.4,
+    "reinv": 1.2,
+    "left": 6.1
+   },
+   "share0": 0.0347,
+   "left": 6.1,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.04,
+    "b": null,
+    "why": "plastics; waste",
+    "nd": 0.768
+   },
+   "H": {
+    "W": 58.1,
+    "T": 2.6,
+    "OI": 17.0,
+    "R": 1.2,
+    "ps": 0.9644,
+    "G": -0.09
+   }
+  },
+  {
+   "id": "42",
+   "name": "Wholesale trade",
+   "output": 2780.0,
+   "kept": 0.226,
+   "wages": 0.239,
+   "share": 0.1445,
+   "excess": 467.1,
+   "ret": 0.653,
+   "lo": 0.145,
+   "hi": 0.1573,
+   "group": "high",
+   "short": "Wholesale trade",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Other nondurable goods merchant wholesalers",
+     "o": 384.0,
+     "k": 0.215
+    },
+    {
+     "n": "Other durable goods merchant wholesalers",
+     "o": 287.8,
+     "k": 0.205
+    },
+    {
+     "n": "Household appliances and electrical and electronic goods",
+     "o": 220.7,
+     "k": 0.273
+    },
+    {
+     "n": "Professional and commercial equipment and supplies",
+     "o": 205.5,
+     "k": 0.16
+    },
+    {
+     "n": "Drugs and druggists' sundries",
+     "o": 199.4,
+     "k": 0.267
+    },
+    {
+     "n": "Grocery and related product wholesalers",
+     "o": 180.3,
+     "k": 0.215
+    },
+    {
+     "n": "Machinery, equipment, and supplies",
+     "o": 167.7,
+     "k": 0.166
+    },
+    {
+     "n": "Petroleum and petroleum products",
+     "o": 161.1,
+     "k": 0.143
+    },
+    {
+     "n": "Motor vehicle and motor vehicle parts and supplies",
+     "o": 135.5,
+     "k": 0.245
+    },
+    {
+     "n": "Wholesale electronic markets and agents and brokers",
+     "o": 47.2,
+     "k": 0.126
+    },
+    {
+     "n": "Customs duties",
+     "o": 38.5,
+     "k": 0.0
+    }
+   ],
+   "take": 7.9,
+   "dep": 1.36,
+   "deprank": 0.34,
+   "rating": 8,
+   "unres": "inventories not counted",
+   "cand": false,
+   "L": {
+    "rec": 2780.0,
+    "inp": 1174.8,
+    "wag": 664.8,
+    "tx": 313.0,
+    "sur": 627.3,
+    "hh": 787.2,
+    "gov": 44.7,
+    "K": 977.8,
+    "dep": 101.5,
+    "norm": 58.7,
+    "exc": 467.1,
+    "inv": 136.5,
+    "reinv": 35.0,
+    "left": 432.1
+   },
+   "share0": 0.1512,
+   "left": 432.1,
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "distribution",
+    "nd": 0.767
+   },
+   "H": {
+    "W": 664.8,
+    "T": 313.0,
+    "OI": 525.8,
+    "R": 35.0,
+    "ps": 0.8975,
+    "G": 33.46
+   }
+  },
+  {
+   "id": "441",
+   "name": "Motor vehicle and parts dealers",
+   "output": 469.4,
+   "kept": 0.217,
+   "wages": 0.278,
+   "share": 0.1224,
+   "excess": 66.3,
+   "ret": 0.312,
+   "lo": 0.1126,
+   "hi": 0.1379,
+   "group": "high",
+   "short": "Car dealers",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Motor vehicle and parts dealers",
+     "o": 301.6,
+     "k": 0.175
+    }
+   ],
+   "take": 7.4,
+   "dep": 1.42,
+   "deprank": 0.41,
+   "rating": 8,
+   "unres": "inventories not counted",
+   "cand": false,
+   "L": {
+    "rec": 469.4,
+    "inp": 169.1,
+    "wag": 130.3,
+    "tx": 68.0,
+    "sur": 102.0,
+    "hh": 391.8,
+    "gov": 0.0,
+    "K": 310.4,
+    "dep": 17.1,
+    "norm": 18.6,
+    "exc": 66.3,
+    "inv": 20.2,
+    "reinv": 3.1,
+    "left": 63.2
+   },
+   "share0": 0.1253,
+   "left": 63.2,
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.02,
+    "b": null,
+    "why": "vehicle sales",
+    "nd": 0.591
+   },
+   "H": {
+    "W": 130.3,
+    "T": 68.0,
+    "OI": 84.9,
+    "R": 3.1,
+    "ps": 0.9353,
+    "G": 15.21
+   }
+  },
+  {
+   "id": "445",
+   "name": "Food and beverage stores",
+   "output": 317.7,
+   "kept": 0.153,
+   "wages": 0.404,
+   "share": 0.0035,
+   "excess": 4.2,
+   "ret": 0.133,
+   "lo": -0.0098,
+   "hi": 0.0321,
+   "group": "mid",
+   "short": "Grocery stores",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Food and beverage stores",
+     "o": 231.1,
+     "k": 0.137
+    }
+   ],
+   "take": 5.1,
+   "dep": 1.55,
+   "deprank": 0.5,
+   "rating": 5,
+   "unres": "inventories not counted",
+   "cand": false,
+   "L": {
+    "rec": 317.7,
+    "inp": 104.8,
+    "wag": 128.4,
+    "tx": 35.9,
+    "sur": 48.6,
+    "hh": 322.7,
+    "gov": 0.0,
+    "K": 364.8,
+    "dep": 22.5,
+    "norm": 21.9,
+    "exc": 4.2,
+    "inv": 25.3,
+    "reinv": 2.8,
+    "left": 1.4
+   },
+   "share0": 0.0116,
+   "left": 1.4,
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "food retail",
+    "nd": 0.948
+   },
+   "H": {
+    "W": 128.4,
+    "T": 35.9,
+    "OI": 26.1,
+    "R": 2.8,
+    "ps": 0.9941,
+    "G": 6.91
+   }
+  },
+  {
+   "id": "452",
+   "name": "General merchandise stores",
+   "output": 299.4,
+   "kept": 0.068,
+   "wages": 0.399,
+   "share": -0.0888,
+   "excess": -33.9,
+   "ret": 0.05,
+   "lo": -0.1116,
+   "hi": -0.066,
+   "group": "neg",
+   "short": "General merchandise stores",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "General merchandise stores",
+     "o": 226.3,
+     "k": 0.067
+    }
+   ],
+   "take": 3.2,
+   "dep": 1.58,
+   "deprank": 0.55,
+   "rating": 3,
+   "unres": "inventories not counted",
+   "cand": false,
+   "L": {
+    "rec": 299.4,
+    "inp": 102.9,
+    "wag": 119.4,
+    "tx": 56.9,
+    "sur": 20.3,
+    "hh": 289.8,
+    "gov": 0.0,
+    "K": 410.0,
+    "dep": 29.6,
+    "norm": 24.6,
+    "exc": -33.9,
+    "inv": 42.6,
+    "reinv": 0.0,
+    "left": -33.9
+   },
+   "share0": -0.0888,
+   "left": -33.9,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "general retail",
+    "nd": 0.633
+   },
+   "H": {
+    "W": 119.4,
+    "T": 56.9,
+    "OI": -9.3,
+    "R": 0.0,
+    "ps": 0.9922,
+    "G": 90.79
+   }
+  },
+  {
+   "id": "4A0",
+   "name": "Other retail",
+   "output": 1549.3,
+   "kept": 0.25,
+   "wages": 0.25,
+   "share": 0.0964,
+   "excess": 225.9,
+   "ret": 0.304,
+   "lo": 0.1013,
+   "hi": 0.1295,
+   "group": "high",
+   "short": "Other retail",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Nonstore retailers",
+     "o": 278.4,
+     "k": 0.4
+    },
+    {
+     "n": "All other retail",
+     "o": 230.3,
+     "k": 0.082
+    },
+    {
+     "n": "Building material and garden equipment and supplies dealers",
+     "o": 142.9,
+     "k": 0.193
+    },
+    {
+     "n": "Clothing and clothing accessories stores",
+     "o": 138.5,
+     "k": 0.092
+    },
+    {
+     "n": "Health and personal care stores",
+     "o": 119.3,
+     "k": 0.124
+    },
+    {
+     "n": "Gasoline stations",
+     "o": 89.9,
+     "k": 0.107
+    }
+   ],
+   "take": 6.9,
+   "dep": 1.39,
+   "deprank": 0.38,
+   "rating": 7,
+   "unres": "inventories not counted",
+   "cand": false,
+   "L": {
+    "rec": 1549.3,
+    "inp": 594.5,
+    "wag": 387.5,
+    "tx": 180.3,
+    "sur": 387.0,
+    "hh": 1311.5,
+    "gov": 0.0,
+    "K": 1153.9,
+    "dep": 91.9,
+    "norm": 69.2,
+    "exc": 225.9,
+    "inv": 124.1,
+    "reinv": 32.2,
+    "left": 193.7
+   },
+   "share0": 0.1154,
+   "left": 193.7,
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "other retail",
+    "nd": 0.649
+   },
+   "H": {
+    "W": 387.5,
+    "T": 180.3,
+    "OI": 295.1,
+    "R": 32.2,
+    "ps": 0.9798,
+    "G": 93.64
+   }
+  },
+  {
+   "id": "481",
+   "name": "Air transportation",
+   "output": 287.9,
+   "kept": 0.18,
+   "wages": 0.268,
+   "share": 0.0021,
+   "excess": 9.7,
+   "ret": 0.151,
+   "lo": 0.0046,
+   "hi": 0.0529,
+   "group": "mid",
+   "short": "Air transportation",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Air transportation",
+     "o": 218.9,
+     "k": 0.209
+    }
+   ],
+   "take": 5.0,
+   "dep": 1.6,
+   "deprank": 0.58,
+   "rating": 5,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 287.9,
+    "inp": 123.9,
+    "wag": 77.3,
+    "tx": 34.9,
+    "sur": 52.0,
+    "hh": 238.7,
+    "gov": 0.2,
+    "K": 344.0,
+    "dep": 21.6,
+    "norm": 20.6,
+    "exc": 9.7,
+    "inv": 21.2,
+    "reinv": 0.0,
+    "left": 9.7
+   },
+   "share0": 0.0287,
+   "left": 9.7,
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "travel; emissions",
+    "nd": 0.578
+   },
+   "H": {
+    "W": 77.3,
+    "T": 34.9,
+    "OI": 30.4,
+    "R": 0.0,
+    "ps": 0.7092,
+    "G": 5.18
+   }
+  },
+  {
+   "id": "482",
+   "name": "Rail transportation",
+   "output": 90.2,
+   "kept": 0.339,
+   "wages": 0.251,
+   "share": -0.1987,
+   "excess": -16.5,
+   "ret": 0.053,
+   "lo": -0.305,
+   "hi": -0.0951,
+   "group": "neg",
+   "short": "Rail transportation",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Rail transportation",
+     "o": 78.4,
+     "k": 0.281
+    }
+   ],
+   "take": 1.0,
+   "dep": 1.55,
+   "deprank": 0.48,
+   "rating": 1,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 90.2,
+    "inp": 38.5,
+    "wag": 22.7,
+    "tx": -1.5,
+    "sur": 30.6,
+    "hh": 10.2,
+    "gov": 1.9,
+    "K": 522.9,
+    "dep": 15.7,
+    "norm": 31.4,
+    "exc": -16.5,
+    "inv": 18.5,
+    "reinv": 0.0,
+    "left": -16.5
+   },
+   "share0": -0.1987,
+   "left": -16.5,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.249,
+    "b": null,
+    "why": "freight and passenger rail",
+    "nd": 0.786,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 22.7,
+    "T": -1.5,
+    "OI": 14.9,
+    "R": 0.0,
+    "ps": 0.9722,
+    "G": -10.37
+   }
+  },
+  {
+   "id": "483",
+   "name": "Water transportation",
+   "output": 65.7,
+   "kept": 0.203,
+   "wages": 0.111,
+   "share": -0.0491,
+   "excess": 1.9,
+   "ret": 0.108,
+   "lo": -0.0714,
+   "hi": -0.0269,
+   "group": "neg",
+   "short": "Water transportation",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Water transportation",
+     "o": 51.1,
+     "k": 0.104
+    }
+   ],
+   "take": 4.0,
+   "dep": 2.0,
+   "deprank": 0.95,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 65.7,
+    "inp": 43.7,
+    "wag": 7.3,
+    "tx": 1.4,
+    "sur": 13.3,
+    "hh": 30.4,
+    "gov": 0.0,
+    "K": 76.4,
+    "dep": 6.8,
+    "norm": 4.6,
+    "exc": 1.9,
+    "inv": 7.8,
+    "reinv": 1.0,
+    "left": 0.9
+   },
+   "share0": -0.0491,
+   "left": 0.9,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.555,
+    "b": null,
+    "why": "shipping; emissions",
+    "nd": 0.658,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 7.3,
+    "T": 1.4,
+    "OI": 6.5,
+    "R": 1.0,
+    "ps": 0.8889,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "484",
+   "name": "Truck transportation",
+   "output": 516.0,
+   "kept": 0.222,
+   "wages": 0.239,
+   "share": 0.114,
+   "excess": 67.9,
+   "ret": 0.525,
+   "lo": 0.1189,
+   "hi": 0.1358,
+   "group": "high",
+   "short": "Truck transportation",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Truck transportation",
+     "o": 357.9,
+     "k": 0.208
+    }
+   ],
+   "take": 7.3,
+   "dep": 1.71,
+   "deprank": 0.69,
+   "rating": 7,
+   "unres": "owners' pay counted as surplus",
+   "cand": false,
+   "L": {
+    "rec": 516.0,
+    "inp": 272.0,
+    "wag": 123.4,
+    "tx": 6.2,
+    "sur": 114.4,
+    "hh": 132.4,
+    "gov": 2.6,
+    "K": 212.6,
+    "dep": 33.7,
+    "norm": 12.8,
+    "exc": 67.9,
+    "inv": 46.3,
+    "reinv": 12.6,
+    "left": 55.3
+   },
+   "share0": 0.1273,
+   "left": 55.3,
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.399,
+    "b": 0.19,
+    "why": "freight; emissions and crashes",
+    "nd": 0.772,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 123.4,
+    "T": 6.2,
+    "OI": 80.7,
+    "R": 12.6,
+    "ps": 0.9885,
+    "G": 1.97
+   }
+  },
+  {
+   "id": "485",
+   "name": "Transit and ground passenger transportation",
+   "output": 145.4,
+   "kept": 0.223,
+   "wages": 0.23,
+   "share": 0.1132,
+   "excess": 21.4,
+   "ret": 0.367,
+   "lo": 0.1094,
+   "hi": 0.132,
+   "group": "high",
+   "short": "Transit and ground passenger",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Transit and ground passenger transportation",
+     "o": 78.3,
+     "k": 0.25
+    }
+   ],
+   "take": 7.3,
+   "dep": 1.82,
+   "deprank": 0.81,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 145.4,
+    "inp": 76.7,
+    "wag": 33.5,
+    "tx": 2.8,
+    "sur": 32.5,
+    "hh": 69.5,
+    "gov": 0.0,
+    "K": 69.2,
+    "dep": 6.9,
+    "norm": 4.2,
+    "exc": 21.4,
+    "inv": 6.6,
+    "reinv": 0.0,
+    "left": 21.4
+   },
+   "share0": 0.1207,
+   "left": 21.4,
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.199,
+    "b": null,
+    "why": "public transit",
+    "nd": 0.652,
+    "h0": 0.01,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 33.5,
+    "T": 2.8,
+    "OI": 25.6,
+    "R": 0.0,
+    "ps": 0.949,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "486",
+   "name": "Pipeline transportation",
+   "output": 74.9,
+   "kept": 0.499,
+   "wages": 0.14,
+   "share": -0.045,
+   "excess": -2.2,
+   "ret": 0.094,
+   "lo": -0.1402,
+   "hi": 0.0584,
+   "group": "neg",
+   "short": "Pipelines",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Pipeline transportation",
+     "o": 50.0,
+     "k": 0.642
+    }
+   ],
+   "take": 4.1,
+   "dep": 1.02,
+   "deprank": 0.06,
+   "rating": 5,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 74.9,
+    "inp": 22.3,
+    "wag": 10.5,
+    "tx": 4.7,
+    "sur": 37.3,
+    "hh": 5.2,
+    "gov": 0.0,
+    "K": 397.0,
+    "dep": 15.8,
+    "norm": 23.8,
+    "exc": -2.2,
+    "inv": 17.0,
+    "reinv": 0.0,
+    "left": -2.2
+   },
+   "share0": -0.045,
+   "left": -2.2,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "fuel transport; leaks",
+    "nd": 0.785
+   },
+   "H": {
+    "W": 10.5,
+    "T": 4.7,
+    "OI": 21.5,
+    "R": 0.0,
+    "ps": 0.9176,
+    "G": 31.31
+   }
+  },
+  {
+   "id": "487OS",
+   "name": "Other transportation and support activities",
+   "output": 346.5,
+   "kept": 0.187,
+   "wages": 0.401,
+   "share": 0.0622,
+   "excess": 30.7,
+   "ret": 0.279,
+   "lo": 0.0753,
+   "hi": 0.1021,
+   "group": "mid",
+   "short": "Other transport services",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Scenic and sightseeing transportation and support activities",
+     "o": 138.0,
+     "k": 0.157
+    },
+    {
+     "n": "Couriers and messengers",
+     "o": 95.7,
+     "k": 0.173
+    }
+   ],
+   "take": 6.2,
+   "dep": 1.42,
+   "deprank": 0.42,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 346.5,
+    "inp": 139.3,
+    "wag": 138.8,
+    "tx": 3.6,
+    "sur": 64.8,
+    "hh": 25.2,
+    "gov": 0.0,
+    "K": 232.0,
+    "dep": 20.1,
+    "norm": 13.9,
+    "exc": 30.7,
+    "inv": 29.6,
+    "reinv": 9.4,
+    "left": 21.3
+   },
+   "share0": 0.0887,
+   "left": 21.3,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "transport support, couriers",
+    "nd": 0.731
+   },
+   "H": {
+    "W": 138.8,
+    "T": 3.6,
+    "OI": 44.7,
+    "R": 9.4,
+    "ps": 0.9608,
+    "G": -9.39
+   }
+  },
+  {
+   "id": "493",
+   "name": "Warehousing and storage",
+   "output": 187.9,
+   "kept": 0.024,
+   "wages": 0.635,
+   "share": -0.0237,
+   "excess": -8.7,
+   "ret": 0.078,
+   "lo": -0.0332,
+   "hi": -0.0143,
+   "group": "neg",
+   "short": "Warehousing",
+   "fam": "Trade and transport",
+   "sub": [
+    {
+     "n": "Warehousing and storage",
+     "o": 128.5,
+     "k": 0.059
+    }
+   ],
+   "take": 4.5,
+   "dep": 1.87,
+   "deprank": 0.92,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 187.9,
+    "inp": 62.6,
+    "wag": 119.4,
+    "tx": 1.4,
+    "sur": 4.5,
+    "hh": 0.2,
+    "gov": 0.0,
+    "K": 105.3,
+    "dep": 6.9,
+    "norm": 6.3,
+    "exc": -8.7,
+    "inv": 12.4,
+    "reinv": 0.0,
+    "left": -8.7
+   },
+   "share0": -0.0237,
+   "left": -8.7,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "storage",
+    "nd": 0.735
+   },
+   "H": {
+    "W": 119.4,
+    "T": 1.4,
+    "OI": -2.4,
+    "R": 0.0,
+    "ps": 0.9864,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "511",
+   "name": "Publishing industries, except internet (includes software)",
+   "output": 550.2,
+   "kept": 0.399,
+   "wages": 0.254,
+   "share": 0.1243,
+   "excess": 96.1,
+   "ret": 0.451,
+   "lo": 0.1421,
+   "hi": 0.175,
+   "group": "strong",
+   "short": "Publishing and software",
+   "fam": "Information",
+   "sub": [
+    {
+     "n": "Software publishers",
+     "o": 251.8,
+     "k": 0.4
+    },
+    {
+     "n": "Book publishers",
+     "o": 37.9,
+     "k": 0.306
+    },
+    {
+     "n": "Periodical Publishers",
+     "o": 27.0,
+     "k": 0.241
+    },
+    {
+     "n": "Newspaper publishers",
+     "o": 25.4,
+     "k": 0.308
+    },
+    {
+     "n": "Directory, mailing list, and other publishers",
+     "o": 10.9,
+     "k": 0.328
+    }
+   ],
+   "take": 7.5,
+   "dep": 1.05,
+   "deprank": 0.08,
+   "rating": 9,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 550.2,
+    "inp": 183.3,
+    "wag": 139.7,
+    "tx": 7.7,
+    "sur": 219.5,
+    "hh": 154.1,
+    "gov": 30.9,
+    "K": 466.8,
+    "dep": 95.4,
+    "norm": 28.0,
+    "exc": 96.1,
+    "inv": 123.1,
+    "reinv": 27.7,
+    "left": 68.4
+   },
+   "share0": 0.1585,
+   "left": 68.4,
+   "A": {
+    "n": 0.65,
+    "z": 0.1,
+    "h": 0.01,
+    "b": null,
+    "why": "software and publishing; lock-in",
+    "nd": 0.801
+   },
+   "H": {
+    "W": 139.7,
+    "T": 7.7,
+    "OI": 124.1,
+    "R": 27.7,
+    "ps": 0.7801,
+    "G": 513.7
+   }
+  },
+  {
+   "id": "512",
+   "name": "Motion picture and sound recording industries",
+   "output": 198.7,
+   "kept": 0.341,
+   "wages": 0.187,
+   "share": -0.0217,
+   "excess": -2.1,
+   "ret": 0.168,
+   "lo": -0.0595,
+   "hi": 0.0161,
+   "group": "neg",
+   "short": "Film and music",
+   "fam": "Information",
+   "sub": [
+    {
+     "n": "Motion picture and video industries",
+     "o": 130.4,
+     "k": 0.345
+    },
+    {
+     "n": "Sound recording industries",
+     "o": 18.2,
+     "k": 0.599
+    }
+   ],
+   "take": 4.6,
+   "dep": 0.97,
+   "deprank": 0.05,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 198.7,
+    "inp": 87.4,
+    "wag": 37.1,
+    "tx": 6.5,
+    "sur": 67.7,
+    "hh": 21.6,
+    "gov": 0.0,
+    "K": 389.4,
+    "dep": 46.5,
+    "norm": 23.4,
+    "exc": -2.1,
+    "inv": 53.9,
+    "reinv": 0.0,
+    "left": -2.1
+   },
+   "share0": -0.0217,
+   "left": -2.1,
+   "A": {
+    "n": 0.55,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "entertainment",
+    "nd": 0.781
+   },
+   "H": {
+    "W": 37.1,
+    "T": 6.5,
+    "OI": 21.2,
+    "R": 0.0,
+    "ps": 0.8469,
+    "G": 15.46
+   }
+  },
+  {
+   "id": "513",
+   "name": "Broadcasting and telecommunications",
+   "output": 899.0,
+   "kept": 0.362,
+   "wages": 0.118,
+   "share": 0.0539,
+   "excess": 49.3,
+   "ret": 0.209,
+   "lo": 0.0786,
+   "hi": 0.1515,
+   "group": "high",
+   "short": "Broadcasting and telecom",
+   "fam": "Information",
+   "sub": [
+    {
+     "n": "Wired telecommunications carriers",
+     "o": 333.4,
+     "k": 0.318
+    },
+    {
+     "n": "Wireless telecommunications carriers (except satellite)",
+     "o": 247.7,
+     "k": 0.468
+    },
+    {
+     "n": "Cable and other subscription programming",
+     "o": 107.5,
+     "k": 0.461
+    },
+    {
+     "n": "Radio and television broadcasting",
+     "o": 92.3,
+     "k": 0.243
+    },
+    {
+     "n": "Satellite, telecommunications resellers, and all other telecommunications",
+     "o": 46.3,
+     "k": 0.217
+    }
+   ],
+   "take": 6.1,
+   "dep": 1.17,
+   "deprank": 0.17,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 899.0,
+    "inp": 431.2,
+    "wag": 106.3,
+    "tx": 35.6,
+    "sur": 325.7,
+    "hh": 390.1,
+    "gov": 0.0,
+    "K": 1905.0,
+    "dep": 162.2,
+    "norm": 114.3,
+    "exc": 49.3,
+    "inv": 189.0,
+    "reinv": 26.8,
+    "left": 22.5
+   },
+   "share0": 0.1151,
+   "left": 22.5,
+   "A": {
+    "n": 0.75,
+    "z": 0.1,
+    "h": 0.02,
+    "b": null,
+    "why": "communications; advertising-funded part",
+    "nd": 0.843
+   },
+   "H": {
+    "W": 106.3,
+    "T": 35.6,
+    "OI": 163.5,
+    "R": 26.8,
+    "ps": 0.8428,
+    "G": -100.28
+   }
+  },
+  {
+   "id": "514",
+   "name": "Data processing, internet publishing, and other information services",
+   "output": 801.1,
+   "kept": 0.396,
+   "wages": 0.195,
+   "share": 0.0091,
+   "excess": 100.8,
+   "ret": 0.424,
+   "lo": 0.1064,
+   "hi": 0.1452,
+   "group": "strong",
+   "short": "Internet and data services",
+   "fam": "Information",
+   "sub": [
+    {
+     "n": "Data processing, hosting, and related services",
+     "o": 223.8,
+     "k": 0.385
+    },
+    {
+     "n": "Internet publishing and broadcasting and Web search portals",
+     "o": 167.1,
+     "k": 0.329
+    },
+    {
+     "n": "News syndicates, libraries, archives and all other information services",
+     "o": 8.4,
+     "k": 0.265
+    }
+   ],
+   "take": 5.2,
+   "dep": 1.27,
+   "deprank": 0.28,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 801.1,
+    "inp": 318.2,
+    "wag": 156.6,
+    "tx": 8.9,
+    "sur": 317.3,
+    "hh": 141.4,
+    "gov": 16.3,
+    "K": 777.2,
+    "dep": 169.9,
+    "norm": 46.6,
+    "exc": 100.8,
+    "inv": 263.4,
+    "reinv": 93.5,
+    "left": 7.3
+   },
+   "share0": 0.1258,
+   "left": 7.3,
+   "A": {
+    "n": 0.65,
+    "z": 0.2,
+    "h": 0.05,
+    "b": null,
+    "why": "search, social, cloud; advertising and attention capture",
+    "nd": 0.759
+   },
+   "H": {
+    "W": 156.6,
+    "T": 8.9,
+    "OI": 147.4,
+    "R": 93.5,
+    "ps": 0.7472,
+    "G": 552.83
+   }
+  },
+  {
+   "id": "521CI",
+   "name": "Federal Reserve banks, credit intermediation, and related activities",
+   "output": 1367.2,
+   "kept": 0.397,
+   "wages": 0.252,
+   "share": 0.1967,
+   "excess": 297.9,
+   "ret": 0.419,
+   "lo": 0.1916,
+   "hi": 0.2278,
+   "group": "high",
+   "short": "Banking and credit",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Monetary authorities and depository credit intermediation",
+     "o": 650.8,
+     "k": 0.4
+    },
+    {
+     "n": "Nondepository credit intermediation and related activities",
+     "o": 403.2,
+     "k": 0.266
+    }
+   ],
+   "take": 8.9,
+   "dep": 1.07,
+   "deprank": 0.09,
+   "rating": 10,
+   "unres": "financial capital not counted",
+   "cand": false,
+   "L": {
+    "rec": 1367.2,
+    "inp": 455.9,
+    "wag": 344.8,
+    "tx": 24.1,
+    "sur": 542.5,
+    "hh": 400.5,
+    "gov": 0.0,
+    "K": 1290.8,
+    "dep": 167.1,
+    "norm": 77.4,
+    "exc": 297.9,
+    "inv": 171.8,
+    "reinv": 4.7,
+    "left": 293.2
+   },
+   "share0": 0.2097,
+   "left": 293.2,
+   "A": {
+    "n": 0.6,
+    "z": 0.632,
+    "h": 0.02,
+    "b": null,
+    "why": "payments and credit are needed; part is fee and spread extraction",
+    "nd": 0.728,
+    "z0": 0.25,
+    "zsrc": "evidence"
+   },
+   "H": {
+    "W": 344.8,
+    "T": 24.1,
+    "OI": 375.4,
+    "R": 4.7,
+    "ps": 0.8607,
+    "G": 238.56
+   }
+  },
+  {
+   "id": "523",
+   "name": "Securities, commodity contracts, and investments",
+   "output": 775.2,
+   "kept": 0.021,
+   "wages": 0.434,
+   "share": -0.0188,
+   "excess": -53.9,
+   "ret": 0.152,
+   "lo": -0.0261,
+   "hi": -0.0116,
+   "group": "neg",
+   "short": "Securities and investments",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Other financial investment activities",
+     "o": 349.8,
+     "k": 0.059
+    },
+    {
+     "n": "Securities and commodity contracts intermediation and brokerage",
+     "o": 166.1,
+     "k": 0.036
+    }
+   ],
+   "take": 4.6,
+   "dep": 1.84,
+   "deprank": 0.84,
+   "rating": 4,
+   "unres": "financial capital not counted",
+   "cand": false,
+   "L": {
+    "rec": 775.2,
+    "inp": 413.8,
+    "wag": 336.6,
+    "tx": 8.2,
+    "sur": 16.5,
+    "hh": 298.0,
+    "gov": 0.0,
+    "K": 312.0,
+    "dep": 51.7,
+    "norm": 18.7,
+    "exc": -53.9,
+    "inv": 67.8,
+    "reinv": 0.0,
+    "left": -53.9
+   },
+   "share0": -0.0188,
+   "left": -53.9,
+   "A": {
+    "n": 0.3,
+    "z": 0.608,
+    "h": 0.03,
+    "b": null,
+    "why": "much trading is zero-sum between parties",
+    "nd": 0.607,
+    "z0": 0.5,
+    "zsrc": "part evidence, part judged"
+   },
+   "H": {
+    "W": 336.6,
+    "T": 8.2,
+    "OI": -35.2,
+    "R": 0.0,
+    "ps": 0.6722,
+    "G": 189.4
+   }
+  },
+  {
+   "id": "524",
+   "name": "Insurance carriers and related activities",
+   "output": 1367.9,
+   "kept": 0.225,
+   "wages": 0.263,
+   "share": 0.1578,
+   "excess": 214.7,
+   "ret": 0.828,
+   "lo": 0.1654,
+   "hi": 0.1766,
+   "group": "high",
+   "short": "Insurance",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Insurance carriers, except direct life",
+     "o": 585.9,
+     "k": 0.298
+    },
+    {
+     "n": "Insurance agencies, brokerages, and related activities",
+     "o": 359.6,
+     "k": 0.212
+    },
+    {
+     "n": "Direct life insurance carriers",
+     "o": 90.9,
+     "k": 0.181
+    }
+   ],
+   "take": 8.2,
+   "dep": 0.73,
+   "deprank": 0.0,
+   "rating": 10,
+   "unres": "financial capital not counted",
+   "cand": false,
+   "L": {
+    "rec": 1367.9,
+    "inp": 655.5,
+    "wag": 359.8,
+    "tx": 45.4,
+    "sur": 307.2,
+    "hh": 496.8,
+    "gov": 0.0,
+    "K": 441.1,
+    "dep": 66.0,
+    "norm": 26.5,
+    "exc": 214.7,
+    "inv": 72.7,
+    "reinv": 6.7,
+    "left": 208.1
+   },
+   "share0": 0.171,
+   "left": 208.1,
+   "A": {
+    "n": 0.7,
+    "z": 0.189,
+    "h": 0.01,
+    "b": null,
+    "why": "risk pooling; part is overhead and claims denial",
+    "nd": 0.777,
+    "z0": 0.2,
+    "zsrc": "evidence"
+   },
+   "H": {
+    "W": 359.8,
+    "T": 45.4,
+    "OI": 241.2,
+    "R": 6.7,
+    "ps": 0.8775,
+    "G": 41.94
+   }
+  },
+  {
+   "id": "525",
+   "name": "Funds, trusts, and other financial vehicles",
+   "output": 246.4,
+   "kept": 0.099,
+   "wages": 0.074,
+   "share": 0.0157,
+   "excess": 15.7,
+   "ret": 0.176,
+   "lo": 0.0114,
+   "hi": 0.02,
+   "group": "mid",
+   "short": "Funds and trusts",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Funds, trusts, and other financial vehicles",
+     "o": 186.2,
+     "k": 0.038
+    }
+   ],
+   "take": 5.3,
+   "dep": 2.53,
+   "deprank": 1.0,
+   "rating": 4,
+   "unres": "financial capital not counted",
+   "cand": false,
+   "L": {
+    "rec": 246.4,
+    "inp": 203.1,
+    "wag": 18.2,
+    "tx": 0.8,
+    "sur": 24.3,
+    "hh": 240.8,
+    "gov": 0.0,
+    "K": 68.7,
+    "dep": 4.5,
+    "norm": 4.1,
+    "exc": 15.7,
+    "inv": 10.6,
+    "reinv": 6.1,
+    "left": 9.6
+   },
+   "share0": 0.0157,
+   "left": 9.6,
+   "A": {
+    "n": 0.4,
+    "z": 0.676,
+    "h": 0.01,
+    "b": null,
+    "why": "asset management fees",
+    "nd": 0.404,
+    "z0": 0.4,
+    "zsrc": "evidence"
+   },
+   "H": {
+    "W": 18.2,
+    "T": 0.8,
+    "OI": 19.8,
+    "R": 6.1,
+    "ps": 0.7736,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "HS",
+   "name": "Housing",
+   "output": 2896.9,
+   "kept": 0.789,
+   "wages": 0.002,
+   "share": null,
+   "group": "na",
+   "short": "Housing (rents)",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Owner-occupied housing",
+     "o": 1553.2,
+     "k": 0.75
+    },
+    {
+     "n": "Tenant-occupied housing",
+     "o": 459.9,
+     "k": 0.808
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 2896.9,
+    "inp": 286.4,
+    "wag": 5.4,
+    "tx": 319.3,
+    "sur": 2285.7,
+    "hh": 2908.0,
+    "gov": 0.0
+   },
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": 0.6,
+    "why": "shelter",
+    "nd": 0.755,
+    "e": 0.956
+   },
+   "H": {
+    "W": 5.4,
+    "T": 319.3,
+    "OI": 1600.0,
+    "R": 0,
+    "ps": 1.0,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "ORE",
+   "name": "Other real estate",
+   "output": 1972.0,
+   "kept": 0.319,
+   "wages": 0.069,
+   "share": 0.2054,
+   "excess": 412.5,
+   "ret": 0.307,
+   "lo": 0.193,
+   "hi": 0.2345,
+   "group": "high",
+   "short": "Real estate",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Other real estate",
+     "o": 1265.1,
+     "k": 0.315
+    }
+   ],
+   "take": 9.1,
+   "dep": 1.26,
+   "deprank": 0.27,
+   "rating": 10,
+   "unres": "land not counted",
+   "cand": false,
+   "L": {
+    "rec": 1972.0,
+    "inp": 1164.4,
+    "wag": 136.6,
+    "tx": 41.3,
+    "sur": 629.7,
+    "hh": 7.4,
+    "gov": 0.0,
+    "K": 2165.4,
+    "dep": 87.3,
+    "norm": 129.9,
+    "exc": 412.5,
+    "inv": 119.7,
+    "reinv": 32.4,
+    "left": 380.1
+   },
+   "share0": 0.2137,
+   "left": 380.1,
+   "A": {
+    "n": 0.7,
+    "z": 0.3,
+    "h": 0.01,
+    "b": null,
+    "why": "property services; land rent",
+    "nd": 0.717,
+    "e": 0.806
+   },
+   "H": {
+    "W": 136.6,
+    "T": 41.3,
+    "OI": 542.4,
+    "R": 32.4,
+    "ps": 0.9257,
+    "G": 17.76
+   }
+  },
+  {
+   "id": "532RL",
+   "name": "Rental and leasing services and lessors of intangible assets",
+   "output": 678.2,
+   "kept": 0.412,
+   "wages": 0.085,
+   "share": 0.2021,
+   "excess": 161.3,
+   "ret": 0.354,
+   "lo": 0.1755,
+   "hi": 0.2287,
+   "group": "strong",
+   "short": "Leasing and licensing",
+   "fam": "Finance and property",
+   "sub": [
+    {
+     "n": "Lessors of nonfinancial intangible assets",
+     "o": 157.4,
+     "k": 0.611
+    },
+    {
+     "n": "Commercial and industrial machinery and equipment rental and leasing",
+     "o": 108.2,
+     "k": 0.377
+    },
+    {
+     "n": "Automotive equipment rental and leasing",
+     "o": 70.1,
+     "k": 0.312
+    },
+    {
+     "n": "General and consumer goods rental",
+     "o": 33.5,
+     "k": 0.21
+    }
+   ],
+   "take": 9.0,
+   "dep": 1.25,
+   "deprank": 0.22,
+   "rating": 10,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 678.2,
+    "inp": 309.7,
+    "wag": 57.5,
+    "tx": 31.4,
+    "sur": 279.5,
+    "hh": 105.5,
+    "gov": 0.0,
+    "K": 599.5,
+    "dep": 82.2,
+    "norm": 36.0,
+    "exc": 161.3,
+    "inv": 77.4,
+    "reinv": 0.0,
+    "left": 161.3
+   },
+   "share0": 0.2021,
+   "left": 161.3,
+   "A": {
+    "n": 0.5,
+    "z": 0.4,
+    "h": 0.01,
+    "b": null,
+    "why": "rental, and licensing of brands and patents",
+    "nd": 0.705
+   },
+   "H": {
+    "W": 57.5,
+    "T": 31.4,
+    "OI": 197.3,
+    "R": 0.0,
+    "ps": 0.9536,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "5411",
+   "name": "Legal services",
+   "output": 447.1,
+   "kept": 0.364,
+   "wages": 0.393,
+   "share": 0.3307,
+   "excess": 153.3,
+   "ret": 2.611,
+   "lo": 0.328,
+   "hi": 0.3334,
+   "group": "high",
+   "short": "Legal services",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Legal services",
+     "o": 354.1,
+     "k": 0.334
+    }
+   ],
+   "take": 10.0,
+   "dep": 1.14,
+   "deprank": 0.16,
+   "rating": 10,
+   "unres": "owners' pay counted as surplus",
+   "cand": false,
+   "L": {
+    "rec": 447.1,
+    "inp": 84.8,
+    "wag": 175.6,
+    "tx": 23.8,
+    "sur": 162.9,
+    "hh": 131.1,
+    "gov": 0.0,
+    "K": 61.5,
+    "dep": 5.9,
+    "norm": 3.7,
+    "exc": 153.3,
+    "inv": 4.7,
+    "reinv": 0.0,
+    "left": 153.3
+   },
+   "share0": 0.3307,
+   "left": 153.3,
+   "A": {
+    "n": 0.55,
+    "z": 0.35,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "justice is needed; much is adversarial cost",
+    "nd": 0.699
+   },
+   "H": {
+    "W": 175.6,
+    "T": 23.8,
+    "OI": 157.0,
+    "R": 0.0,
+    "ps": 0.8167,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "5415",
+   "name": "Computer systems design and related services",
+   "output": 775.9,
+   "kept": 0.052,
+   "wages": 0.663,
+   "share": 0.0,
+   "excess": -24.9,
+   "ret": 0.418,
+   "lo": 0.008,
+   "hi": 0.0163,
+   "group": "mid",
+   "short": "Computer systems design",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Computer systems design services",
+     "o": 258.0,
+     "k": 0.114
+    },
+    {
+     "n": "Custom computer programming services",
+     "o": 220.9,
+     "k": 0.07
+    },
+    {
+     "n": "Other computer related services, including facilities management",
+     "o": 44.8,
+     "k": 0.062
+    }
+   ],
+   "take": 5.0,
+   "dep": 1.8,
+   "deprank": 0.73,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 775.9,
+    "inp": 210.4,
+    "wag": 514.1,
+    "tx": 10.9,
+    "sur": 40.5,
+    "hh": 0.0,
+    "gov": 59.8,
+    "K": 181.0,
+    "dep": 54.5,
+    "norm": 10.9,
+    "exc": -24.9,
+    "inv": 62.6,
+    "reinv": 0.0,
+    "left": -24.9
+   },
+   "share0": 0.0122,
+   "left": -24.9,
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "computer services",
+    "nd": 0.769
+   },
+   "H": {
+    "W": 514.1,
+    "T": 10.9,
+    "OI": -14.0,
+    "R": 0.0,
+    "ps": 0.8167,
+    "G": -25.1
+   }
+  },
+  {
+   "id": "5412OP",
+   "name": "Miscellaneous professional, scientific, and technical services",
+   "output": 2655.4,
+   "kept": 0.161,
+   "wages": 0.492,
+   "share": 0.0663,
+   "excess": 233.8,
+   "ret": 0.466,
+   "lo": 0.0782,
+   "hi": 0.0917,
+   "group": "mid",
+   "short": "Other professional services",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Scientific research and development services",
+     "o": 620.2,
+     "k": 0.085
+    },
+    {
+     "n": "Architectural, engineering, and related services",
+     "o": 330.8,
+     "k": 0.174
+    },
+    {
+     "n": "Management consulting services",
+     "o": 204.8,
+     "k": 0.091
+    },
+    {
+     "n": "Accounting, tax preparation, bookkeeping, and payroll services",
+     "o": 164.6,
+     "k": 0.211
+    },
+    {
+     "n": "Advertising, public relations, and related services",
+     "o": 137.5,
+     "k": 0.333
+    },
+    {
+     "n": "All other miscellaneous professional, scientific, and technical services",
+     "o": 88.0,
+     "k": 0.313
+    },
+    {
+     "n": "Environmental and other technical consulting services",
+     "o": 53.2,
+     "k": 0.064
+    },
+    {
+     "n": "Veterinary services",
+     "o": 39.3,
+     "k": 0.247
+    },
+    {
+     "n": "Specialized design services",
+     "o": 35.8,
+     "k": 0.343
+    },
+    {
+     "n": "Photographic services",
+     "o": 12.8,
+     "k": 0.395
+    }
+   ],
+   "take": 6.3,
+   "dep": 1.37,
+   "deprank": 0.36,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 2655.4,
+    "inp": 898.9,
+    "wag": 1306.5,
+    "tx": 22.3,
+    "sur": 427.7,
+    "hh": 114.3,
+    "gov": 237.4,
+    "K": 932.5,
+    "dep": 138.0,
+    "norm": 55.9,
+    "exc": 233.8,
+    "inv": 187.1,
+    "reinv": 49.1,
+    "left": 184.6
+   },
+   "share0": 0.085,
+   "left": 184.6,
+   "A": {
+    "n": 0.65,
+    "z": 0.15,
+    "h": 0.01,
+    "b": null,
+    "why": "engineering and research, also advertising and consulting",
+    "nd": 0.762
+   },
+   "H": {
+    "W": 1306.5,
+    "T": 22.3,
+    "OI": 289.7,
+    "R": 49.1,
+    "ps": 0.8167,
+    "G": -5.12
+   }
+  },
+  {
+   "id": "55",
+   "name": "Management of companies and enterprises",
+   "output": 757.3,
+   "kept": 0.057,
+   "wages": 0.56,
+   "share": -0.0446,
+   "excess": -35.2,
+   "ret": 0.087,
+   "lo": -0.0584,
+   "hi": -0.0308,
+   "group": "neg",
+   "short": "Head offices",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Management of companies and enterprises",
+     "o": 549.4,
+     "k": 0.063
+    }
+   ],
+   "take": 4.1,
+   "dep": 1.82,
+   "deprank": 0.78,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 757.3,
+    "inp": 277.6,
+    "wag": 423.9,
+    "tx": 12.7,
+    "sur": 43.0,
+    "hh": 0.0,
+    "gov": 0.0,
+    "K": 538.2,
+    "dep": 46.0,
+    "norm": 32.3,
+    "exc": -35.2,
+    "inv": 45.3,
+    "reinv": 0.0,
+    "left": -35.2
+   },
+   "share0": -0.0446,
+   "left": -35.2,
+   "A": {
+    "n": 0.5,
+    "z": 0.2,
+    "h": 0.01,
+    "b": null,
+    "why": "head offices",
+    "nd": 0.735
+   },
+   "H": {
+    "W": 423.9,
+    "T": 12.7,
+    "OI": -3.0,
+    "R": 0.0,
+    "ps": 0.7953,
+    "G": 62.1
+   }
+  },
+  {
+   "id": "561",
+   "name": "Administrative and support services",
+   "output": 1323.6,
+   "kept": 0.155,
+   "wages": 0.44,
+   "share": 0.0797,
+   "excess": 128.8,
+   "ret": 0.637,
+   "lo": 0.0805,
+   "hi": 0.0891,
+   "group": "mid",
+   "short": "Administrative services",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Employment services",
+     "o": 384.7,
+     "k": 0.185
+    },
+    {
+     "n": "Services to buildings and dwellings",
+     "o": 196.2,
+     "k": 0.123
+    },
+    {
+     "n": "Business support services",
+     "o": 80.4,
+     "k": 0.104
+    },
+    {
+     "n": "Investigation and security services",
+     "o": 67.2,
+     "k": 0.079
+    },
+    {
+     "n": "Office administrative services",
+     "o": 62.3,
+     "k": 0.036
+    },
+    {
+     "n": "Other support services",
+     "o": 59.0,
+     "k": 0.121
+    },
+    {
+     "n": "Travel arrangement and reservation services",
+     "o": 57.7,
+     "k": 0.132
+    },
+    {
+     "n": "Facilities support services",
+     "o": 29.9,
+     "k": 0.172
+    }
+   ],
+   "take": 6.6,
+   "dep": 1.51,
+   "deprank": 0.45,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 1323.6,
+    "inp": 520.3,
+    "wag": 582.4,
+    "tx": 16.0,
+    "sur": 205.0,
+    "hh": 95.3,
+    "gov": 0.0,
+    "K": 309.3,
+    "dep": 57.7,
+    "norm": 18.6,
+    "exc": 128.8,
+    "inv": 70.4,
+    "reinv": 12.7,
+    "left": 116.1
+   },
+   "share0": 0.0848,
+   "left": 116.1,
+   "A": {
+    "n": 0.65,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "staffing, security, cleaning",
+    "nd": 0.732
+   },
+   "H": {
+    "W": 582.4,
+    "T": 16.0,
+    "OI": 147.3,
+    "R": 12.7,
+    "ps": 0.9432,
+    "G": 6.34
+   }
+  },
+  {
+   "id": "562",
+   "name": "Waste management and remediation services",
+   "output": 165.5,
+   "kept": 0.187,
+   "wages": 0.272,
+   "share": 0.0424,
+   "excess": 10.3,
+   "ret": 0.19,
+   "lo": 0.0385,
+   "hi": 0.0764,
+   "group": "mid",
+   "short": "Waste management",
+   "fam": "Professional services",
+   "sub": [
+    {
+     "n": "Waste management and remediation services",
+     "o": 114.6,
+     "k": 0.167
+    }
+   ],
+   "take": 5.8,
+   "dep": 1.63,
+   "deprank": 0.61,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 165.5,
+    "inp": 84.4,
+    "wag": 45.0,
+    "tx": 5.1,
+    "sur": 31.0,
+    "hh": 40.5,
+    "gov": 0.0,
+    "K": 159.8,
+    "dep": 11.1,
+    "norm": 9.6,
+    "exc": 10.3,
+    "inv": 15.9,
+    "reinv": 4.8,
+    "left": 5.6
+   },
+   "share0": 0.0575,
+   "left": 5.6,
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.87,
+    "b": null,
+    "why": "waste handling",
+    "nd": 0.755,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   },
+   "H": {
+    "W": 45.0,
+    "T": 5.1,
+    "OI": 19.9,
+    "R": 4.8,
+    "ps": 0.97,
+    "G": 18.48
+   }
+  },
+  {
+   "id": "61",
+   "name": "Educational services",
+   "output": 385.7,
+   "kept": 0.06,
+   "wages": 0.565,
+   "share": -0.1652,
+   "excess": -68.9,
+   "ret": 0.032,
+   "lo": -0.2116,
+   "hi": -0.1189,
+   "group": "neg",
+   "short": "Education",
+   "fam": "Health and education",
+   "sub": [
+    {
+     "n": "Junior colleges, colleges, universities, and professional schools",
+     "o": 157.6,
+     "k": 0.137
+    },
+    {
+     "n": "Other educational services",
+     "o": 76.8,
+     "k": 0.014
+    },
+    {
+     "n": "Elementary and secondary schools",
+     "o": 46.3,
+     "k": 0.018
+    }
+   ],
+   "take": 1.7,
+   "dep": 1.81,
+   "deprank": 0.77,
+   "rating": 1,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 385.7,
+    "inp": 132.0,
+    "wag": 218.0,
+    "tx": 12.5,
+    "sur": 23.3,
+    "hh": 459.4,
+    "gov": 0.0,
+    "K": 912.4,
+    "dep": 37.5,
+    "norm": 54.7,
+    "exc": -68.9,
+    "inv": 48.9,
+    "reinv": 0.0,
+    "left": -68.9
+   },
+   "share0": -0.1652,
+   "left": -68.9,
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "learning",
+    "nd": 0.487,
+    "e": 0.87
+   },
+   "H": {
+    "W": 218.0,
+    "T": 12.5,
+    "OI": -14.2,
+    "R": 0.0,
+    "ps": 0.9527,
+    "G": 0.1
+   }
+  },
+  {
+   "id": "621",
+   "name": "Ambulatory health care services",
+   "output": 1460.8,
+   "kept": 0.151,
+   "wages": 0.52,
+   "share": 0.0768,
+   "excess": 132.5,
+   "ret": 0.391,
+   "lo": 0.0819,
+   "hi": 0.0963,
+   "group": "mid",
+   "short": "Outpatient health care",
+   "fam": "Health and education",
+   "sub": [
+    {
+     "n": "Offices of physicians",
+     "o": 492.1,
+     "k": 0.049
+    },
+    {
+     "n": "Outpatient care centers",
+     "o": 162.5,
+     "k": 0.159
+    },
+    {
+     "n": "Offices of dentists",
+     "o": 129.7,
+     "k": 0.311
+    },
+    {
+     "n": "Offices of other health practitioners",
+     "o": 98.0,
+     "k": 0.336
+    },
+    {
+     "n": "Home health care services",
+     "o": 91.4,
+     "k": 0.128
+    },
+    {
+     "n": "Medical and diagnostic laboratories",
+     "o": 54.8,
+     "k": 0.333
+    },
+    {
+     "n": "Other ambulatory health care services",
+     "o": 34.7,
+     "k": 0.023
+    }
+   ],
+   "take": 6.5,
+   "dep": 1.58,
+   "deprank": 0.56,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 1460.8,
+    "inp": 469.8,
+    "wag": 759.8,
+    "tx": 10.6,
+    "sur": 220.6,
+    "hh": 1456.3,
+    "gov": 0.0,
+    "K": 595.5,
+    "dep": 52.3,
+    "norm": 35.7,
+    "exc": 132.5,
+    "inv": 73.0,
+    "reinv": 20.7,
+    "left": 111.8
+   },
+   "share0": 0.0891,
+   "left": 111.8,
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "health care",
+    "nd": 0.757,
+    "e": 0.5
+   },
+   "H": {
+    "W": 759.8,
+    "T": 10.6,
+    "OI": 168.3,
+    "R": 20.7,
+    "ps": 0.8257,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "622",
+   "name": "Hospitals",
+   "output": 1143.9,
+   "kept": 0.083,
+   "wages": 0.452,
+   "share": -0.0655,
+   "excess": -86.9,
+   "ret": 0.072,
+   "lo": -0.0895,
+   "hi": -0.0409,
+   "group": "neg",
+   "short": "Hospitals",
+   "fam": "Health and education",
+   "sub": [
+    {
+     "n": "Hospitals",
+     "o": 834.1,
+     "k": 0.086
+    }
+   ],
+   "take": 3.7,
+   "dep": 1.84,
+   "deprank": 0.86,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 1143.9,
+    "inp": 513.3,
+    "wag": 516.6,
+    "tx": 18.9,
+    "sur": 95.0,
+    "hh": 1431.2,
+    "gov": 0.0,
+    "K": 1502.1,
+    "dep": 91.8,
+    "norm": 90.1,
+    "exc": -86.9,
+    "inv": 117.7,
+    "reinv": 0.0,
+    "left": -86.9
+   },
+   "share0": -0.0655,
+   "left": -86.9,
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "health care",
+    "nd": 0.755,
+    "e": 0.5
+   },
+   "H": {
+    "W": 516.6,
+    "T": 18.9,
+    "OI": 3.2,
+    "R": 0.0,
+    "ps": 0.8959,
+    "G": 12.19
+   }
+  },
+  {
+   "id": "623",
+   "name": "Nursing and residential care facilities",
+   "output": 314.6,
+   "kept": 0.037,
+   "wages": 0.555,
+   "share": -0.0166,
+   "excess": -7.4,
+   "ret": 0.078,
+   "lo": -0.0256,
+   "hi": -0.0077,
+   "group": "neg",
+   "short": "Nursing and residential care",
+   "fam": "Health and education",
+   "sub": [
+    {
+     "n": "Nursing and community care facilities",
+     "o": 187.9,
+     "k": 0.037
+    },
+    {
+     "n": "Residential mental health, substance abuse, and other residential care facilities",
+     "o": 54.1,
+     "k": 0.034
+    }
+   ],
+   "take": 4.7,
+   "dep": 1.95,
+   "deprank": 0.94,
+   "rating": 3,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 314.6,
+    "inp": 120.1,
+    "wag": 174.5,
+    "tx": 8.3,
+    "sur": 11.7,
+    "hh": 311.4,
+    "gov": 0.0,
+    "K": 171.0,
+    "dep": 8.9,
+    "norm": 10.3,
+    "exc": -7.4,
+    "inv": 11.4,
+    "reinv": 0.0,
+    "left": -7.4
+   },
+   "share0": -0.0166,
+   "left": -7.4,
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "care",
+    "nd": 0.758,
+    "e": 0.5
+   },
+   "H": {
+    "W": 174.5,
+    "T": 8.3,
+    "OI": 2.8,
+    "R": 0.0,
+    "ps": 0.9889,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "624",
+   "name": "Social assistance",
+   "output": 337.3,
+   "kept": 0.053,
+   "wages": 0.555,
+   "share": 0.0104,
+   "excess": 5.0,
+   "ret": 0.165,
+   "lo": 0.0084,
+   "hi": 0.0215,
+   "group": "mid",
+   "short": "Social assistance",
+   "fam": "Health and education",
+   "sub": [
+    {
+     "n": "Individual and family services",
+     "o": 115.5,
+     "k": 0.053
+    },
+    {
+     "n": "Child day care services",
+     "o": 57.3,
+     "k": 0.05
+    },
+    {
+     "n": "Community food, housing, and other relief services, including vocational rehabilitation services",
+     "o": 55.3,
+     "k": 0.054
+    }
+   ],
+   "take": 5.2,
+   "dep": 2.06,
+   "deprank": 0.97,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 337.3,
+    "inp": 137.1,
+    "wag": 187.3,
+    "tx": -5.0,
+    "sur": 17.9,
+    "hh": 337.0,
+    "gov": 0.0,
+    "K": 113.3,
+    "dep": 6.1,
+    "norm": 6.8,
+    "exc": 5.0,
+    "inv": 7.6,
+    "reinv": 1.5,
+    "left": 3.5
+   },
+   "share0": 0.0148,
+   "left": 3.5,
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "social support",
+    "nd": 0.492
+   },
+   "H": {
+    "W": 187.3,
+    "T": -5.0,
+    "OI": 11.8,
+    "R": 1.5,
+    "ps": 0.9889,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "711AS",
+   "name": "Performing arts, spectator sports, museums, and related activities",
+   "output": 259.9,
+   "kept": 0.253,
+   "wages": 0.289,
+   "share": 0.0935,
+   "excess": 26.0,
+   "ret": 0.234,
+   "lo": 0.083,
+   "hi": 0.131,
+   "group": "high",
+   "short": "Arts and sports",
+   "fam": "Leisure and other services",
+   "sub": [
+    {
+     "n": "Promoters of performing arts and sports and agents for public figures",
+     "o": 48.1,
+     "k": 0.262
+    },
+    {
+     "n": "Independent artists, writers, and performers",
+     "o": 45.8,
+     "k": 0.468
+    },
+    {
+     "n": "Spectator sports",
+     "o": 42.0,
+     "k": 0.088
+    },
+    {
+     "n": "Performing arts companies",
+     "o": 28.1,
+     "k": 0.291
+    },
+    {
+     "n": "Museums, historical sites, zoos, and parks",
+     "o": 19.8,
+     "k": 0.207
+    }
+   ],
+   "take": 6.9,
+   "dep": 1.26,
+   "deprank": 0.23,
+   "rating": 8,
+   "unres": null,
+   "cand": true,
+   "L": {
+    "rec": 259.9,
+    "inp": 109.7,
+    "wag": 75.1,
+    "tx": 9.2,
+    "sur": 65.9,
+    "hh": 113.6,
+    "gov": 0.0,
+    "K": 281.9,
+    "dep": 22.9,
+    "norm": 16.9,
+    "exc": 26.0,
+    "inv": 31.4,
+    "reinv": 8.5,
+    "left": 17.5
+   },
+   "share0": 0.107,
+   "left": 17.5,
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "culture and sport",
+    "nd": 0.591
+   },
+   "H": {
+    "W": 75.1,
+    "T": 9.2,
+    "OI": 43.0,
+    "R": 8.5,
+    "ps": 0.8691,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "713",
+   "name": "Amusements, gambling, and recreation industries",
+   "output": 248.5,
+   "kept": 0.113,
+   "wages": 0.362,
+   "share": -0.0446,
+   "excess": -12.6,
+   "ret": 0.086,
+   "lo": -0.0751,
+   "hi": -0.0141,
+   "group": "neg",
+   "short": "Amusement and gambling",
+   "fam": "Leisure and other services",
+   "sub": [
+    {
+     "n": "Other amusement and recreation industries",
+     "o": 81.5,
+     "k": 0.0
+    },
+    {
+     "n": "Gambling industries (except casino hotels)",
+     "o": 69.5,
+     "k": 0.374
+    },
+    {
+     "n": "Amusement parks and arcades",
+     "o": 18.0,
+     "k": 0.077
+    }
+   ],
+   "take": 4.1,
+   "dep": 1.72,
+   "deprank": 0.7,
+   "rating": 4,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 248.5,
+    "inp": 104.7,
+    "wag": 90.0,
+    "tx": 25.8,
+    "sur": 28.0,
+    "hh": 280.3,
+    "gov": 0.0,
+    "K": 353.8,
+    "dep": 19.4,
+    "norm": 21.2,
+    "exc": -12.6,
+    "inv": 29.1,
+    "reinv": 0.0,
+    "left": -12.6
+   },
+   "share0": -0.0446,
+   "left": -12.6,
+   "A": {
+    "n": 0.45,
+    "z": 0.1,
+    "h": 0.1,
+    "b": null,
+    "why": "recreation; gambling harm",
+    "nd": 0.455
+   },
+   "H": {
+    "W": 90.0,
+    "T": 25.8,
+    "OI": 8.6,
+    "R": 0.0,
+    "ps": 0.9813,
+    "G": -12.82
+   }
+  },
+  {
+   "id": "721",
+   "name": "Accommodation",
+   "output": 308.6,
+   "kept": 0.278,
+   "wages": 0.286,
+   "share": 0.0157,
+   "excess": 26.7,
+   "ret": 0.121,
+   "lo": -0.0023,
+   "hi": 0.072,
+   "group": "mid",
+   "short": "Accommodation",
+   "fam": "Leisure and other services",
+   "sub": [
+    {
+     "n": "Accommodation",
+     "o": 235.4,
+     "k": 0.201
+    }
+   ],
+   "take": 5.3,
+   "dep": 1.35,
+   "deprank": 0.33,
+   "rating": 6,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 308.6,
+    "inp": 100.3,
+    "wag": 88.4,
+    "tx": 34.1,
+    "sur": 85.8,
+    "hh": 205.8,
+    "gov": 0.0,
+    "K": 582.1,
+    "dep": 24.1,
+    "norm": 34.9,
+    "exc": 26.7,
+    "inv": 17.0,
+    "reinv": 0.0,
+    "left": 26.7
+   },
+   "share0": 0.0357,
+   "left": 26.7,
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "lodging",
+    "nd": 0.546
+   },
+   "H": {
+    "W": 88.4,
+    "T": 34.1,
+    "OI": 61.7,
+    "R": 0.0,
+    "ps": 0.9871,
+    "G": 23.7
+   }
+  },
+  {
+   "id": "722",
+   "name": "Food services and drinking places",
+   "output": 1465.6,
+   "kept": 0.161,
+   "wages": 0.301,
+   "share": 0.113,
+   "excess": 179.5,
+   "ret": 0.56,
+   "lo": 0.1139,
+   "hi": 0.1251,
+   "group": "high",
+   "short": "Restaurants and bars",
+   "fam": "Leisure and other services",
+   "sub": [
+    {
+     "n": "Limited-service restaurants",
+     "o": 385.1,
+     "k": 0.192
+    },
+    {
+     "n": "Full-service restaurants",
+     "o": 371.1,
+     "k": 0.106
+    },
+    {
+     "n": "All other food and drinking places",
+     "o": 186.8,
+     "k": 0.19
+    }
+   ],
+   "take": 7.3,
+   "dep": 1.67,
+   "deprank": 0.66,
+   "rating": 7,
+   "unres": "owners' pay counted as surplus",
+   "cand": false,
+   "L": {
+    "rec": 1465.6,
+    "inp": 691.7,
+    "wag": 441.1,
+    "tx": 97.3,
+    "sur": 235.5,
+    "hh": 1132.6,
+    "gov": 0.0,
+    "K": 420.6,
+    "dep": 30.8,
+    "norm": 25.2,
+    "exc": 179.5,
+    "inv": 37.8,
+    "reinv": 7.0,
+    "left": 172.4
+   },
+   "share0": 0.1195,
+   "left": 172.4,
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "meals",
+    "nd": 0.686
+   },
+   "H": {
+    "W": 441.1,
+    "T": 97.3,
+    "OI": 204.7,
+    "R": 7.0,
+    "ps": 0.9972,
+    "G": 4.84
+   }
+  },
+  {
+   "id": "81",
+   "name": "Other services, except government",
+   "output": 1147.0,
+   "kept": 0.179,
+   "wages": 0.45,
+   "share": 0.0791,
+   "excess": 91.6,
+   "ret": 0.214,
+   "lo": 0.0657,
+   "hi": 0.0987,
+   "group": "mid",
+   "short": "Other services",
+   "fam": "Leisure and other services",
+   "sub": [
+    {
+     "n": "Automotive repair and maintenance (including car washes)",
+     "o": 184.0,
+     "k": 0.205
+    },
+    {
+     "n": "Religious organizations",
+     "o": 100.1,
+     "k": 0.118
+    },
+    {
+     "n": "Civic, social, professional, and similar organizations",
+     "o": 95.0,
+     "k": 0.037
+    },
+    {
+     "n": "Personal care services",
+     "o": 79.6,
+     "k": 0.145
+    },
+    {
+     "n": "Other personal services",
+     "o": 78.1,
+     "k": 0.211
+    },
+    {
+     "n": "Commercial and industrial machinery and equipment repair and maintenance",
+     "o": 63.0,
+     "k": 0.233
+    },
+    {
+     "n": "Grantmaking, giving, and social advocacy organizations",
+     "o": 58.5,
+     "k": 0.145
+    },
+    {
+     "n": "Personal and household goods repair and maintenance",
+     "o": 54.9,
+     "k": 0.36
+    },
+    {
+     "n": "Electronic and precision equipment repair and maintenance",
+     "o": 50.4,
+     "k": 0.247
+    },
+    {
+     "n": "Dry-cleaning and laundry services",
+     "o": 29.2,
+     "k": 0.146
+    },
+    {
+     "n": "Private households",
+     "o": 18.7,
+     "k": 0.0
+    },
+    {
+     "n": "Death care services",
+     "o": 17.1,
+     "k": 0.305
+    }
+   ],
+   "take": 6.6,
+   "dep": 1.56,
+   "deprank": 0.52,
+   "rating": 7,
+   "unres": null,
+   "cand": false,
+   "L": {
+    "rec": 1147.0,
+    "inp": 385.2,
+    "wag": 515.6,
+    "tx": 41.0,
+    "sur": 205.2,
+    "hh": 865.9,
+    "gov": 0.0,
+    "K": 960.6,
+    "dep": 55.9,
+    "norm": 57.6,
+    "exc": 91.6,
+    "inv": 56.8,
+    "reinv": 0.9,
+    "left": 90.7
+   },
+   "share0": 0.0824,
+   "left": 90.7,
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "repair, personal and civic services",
+    "nd": 0.684
+   },
+   "H": {
+    "W": 515.6,
+    "T": 41.0,
+    "OI": 149.3,
+    "R": 0.9,
+    "ps": 0.9572,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "GFGD",
+   "name": "Federal general government (defense)",
+   "output": 774.0,
+   "kept": 0.249,
+   "wages": 0.374,
+   "share": null,
+   "group": "na",
+   "short": "Federal defense",
+   "fam": "Government",
+   "sub": [
+    {
+     "n": "Federal general government (defense)",
+     "o": 587.6,
+     "k": 0.258
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 774.0,
+    "inp": 291.9,
+    "wag": 289.7,
+    "tx": 0.0,
+    "sur": 192.4,
+    "hh": 0.0,
+    "gov": 783.2
+   },
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.05,
+    "b": null,
+    "why": "defense",
+    "nd": 0.9
+   },
+   "H": {
+    "W": 289.7,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0,
+    "ps": 0.9438,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "GFGN",
+   "name": "Federal general government (nondefense)",
+   "output": 540.9,
+   "kept": 0.284,
+   "wages": 0.396,
+   "share": null,
+   "group": "na",
+   "short": "Federal nondefense",
+   "fam": "Government",
+   "sub": [
+    {
+     "n": "Federal general government (nondefense)",
+     "o": 379.9,
+     "k": 0.285
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 540.9,
+    "inp": 173.1,
+    "wag": 214.0,
+    "tx": 0.0,
+    "sur": 153.9,
+    "hh": 0.0,
+    "gov": 537.0
+   },
+   "A": {
+    "n": 0.85,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "federal services",
+    "nd": 0.899
+   },
+   "H": {
+    "W": 214.0,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0,
+    "ps": 0.9438,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "GFE",
+   "name": "Federal government enterprises",
+   "output": 106.4,
+   "kept": 0.098,
+   "wages": 0.631,
+   "share": null,
+   "group": "na",
+   "short": "Federal enterprises",
+   "fam": "Government",
+   "sub": [
+    {
+     "n": "Postal service",
+     "o": 69.7,
+     "k": 0.04
+    },
+    {
+     "n": "Other federal government enterprises",
+     "o": 6.2,
+     "k": 0.434
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 106.4,
+    "inp": 40.3,
+    "wag": 67.1,
+    "tx": -11.5,
+    "sur": 10.4,
+    "hh": 6.6,
+    "gov": 0.0
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "postal service and federal utilities",
+    "nd": 0.733
+   },
+   "H": {
+    "W": 67.1,
+    "T": -11.5,
+    "OI": 0.0,
+    "R": 0,
+    "ps": 0.9978,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "GSLG",
+   "name": "State and local general government",
+   "output": 2895.1,
+   "kept": 0.084,
+   "wages": 0.535,
+   "share": null,
+   "group": "na",
+   "short": "State and local government",
+   "fam": "Government",
+   "sub": [
+    {
+     "n": "State and local government (educational services)",
+     "o": 932.8,
+     "k": 0.055
+    },
+    {
+     "n": "State and local government (other services)",
+     "o": 866.8,
+     "k": 0.112
+    },
+    {
+     "n": "State and local government (hospitals and health services)",
+     "o": 309.8,
+     "k": 0.057
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 2895.1,
+    "inp": 1100.9,
+    "wag": 1549.7,
+    "tx": 0.0,
+    "sur": 244.5,
+    "hh": 0.0,
+    "gov": 2403.8
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0.03,
+    "h": 0.01,
+    "b": null,
+    "why": "schools, police, roads, public health",
+    "nd": 0.875
+   },
+   "H": {
+    "W": 1549.7,
+    "T": 0.0,
+    "OI": 0.0,
+    "R": 0,
+    "ps": 0.9438,
+    "G": 0.0
+   }
+  },
+  {
+   "id": "GSLE",
+   "name": "State and local government enterprises",
+   "output": 459.8,
+   "kept": 0.142,
+   "wages": 0.287,
+   "share": null,
+   "group": "na",
+   "short": "State and local enterprises",
+   "fam": "Government",
+   "sub": [
+    {
+     "n": "Other state and local government enterprises",
+     "o": 273.9,
+     "k": 0.27
+    }
+   ],
+   "rating": null,
+   "cand": false,
+   "unres": null,
+   "L": {
+    "rec": 459.8,
+    "inp": 298.8,
+    "wag": 132.0,
+    "tx": -36.4,
+    "sur": 65.5,
+    "hh": 92.2,
+    "gov": 0.0
+   },
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "public utilities and transit",
+    "nd": 0.755
+   },
+   "H": {
+    "W": 132.0,
+    "T": -36.4,
+    "OI": 0.0,
+    "R": 0,
+    "ps": 0.9438,
+    "G": 0.0
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "324",
+   "t": "211",
+   "v": 384.7
+  },
+  {
+   "s": "311FT",
+   "t": "111CA",
+   "v": 284.3
+  },
+  {
+   "s": "ORE",
+   "t": "561",
+   "v": 219.7
+  },
+  {
+   "s": "42",
+   "t": "5412OP",
+   "v": 167.6
+  },
+  {
+   "s": "4A0",
+   "t": "ORE",
+   "v": 164.9
+  },
+  {
+   "s": "HS",
+   "t": "521CI",
+   "v": 150.2
+  },
+  {
+   "s": "525",
+   "t": "523",
+   "v": 146.2
+  },
+  {
+   "s": "42",
+   "t": "55",
+   "v": 142.9
+  },
+  {
+   "s": "5412OP",
+   "t": "ORE",
+   "v": 141.1
+  },
+  {
+   "s": "23",
+   "t": "42",
+   "v": 136.3
+  },
+  {
+   "s": "23",
+   "t": "332",
+   "v": 125.7
+  },
+  {
+   "s": "42",
+   "t": "ORE",
+   "v": 121.8
+  },
+  {
+   "s": "81",
+   "t": "ORE",
+   "v": 114.2
+  },
+  {
+   "s": "GSLG",
+   "t": "324",
+   "v": 107.6
+  },
+  {
+   "s": "311FT",
+   "t": "42",
+   "v": 107.1
+  },
+  {
+   "s": "722",
+   "t": "ORE",
+   "v": 104.6
+  },
+  {
+   "s": "23",
+   "t": "4A0",
+   "v": 104.4
+  },
+  {
+   "s": "4A0",
+   "t": "5412OP",
+   "v": 100.4
+  },
+  {
+   "s": "GSLG",
+   "t": "5412OP",
+   "v": 100.1
+  },
+  {
+   "s": "ORE",
+   "t": "521CI",
+   "v": 99.7
+  },
+  {
+   "s": "622",
+   "t": "ORE",
+   "v": 98.4
+  },
+  {
+   "s": "GSLG",
+   "t": "311FT",
+   "v": 97.4
+  },
+  {
+   "s": "23",
+   "t": "327",
+   "v": 94.0
+  },
+  {
+   "s": "3361MV",
+   "t": "42",
+   "v": 92.9
+  },
+  {
+   "s": "722",
+   "t": "55",
+   "v": 91.6
+  },
+  {
+   "s": "332",
+   "t": "331",
+   "v": 90.9
+  },
+  {
+   "s": "722",
+   "t": "311FT",
+   "v": 88.1
+  },
+  {
+   "s": "ORE",
+   "t": "5412OP",
+   "v": 85.3
+  },
+  {
+   "s": "523",
+   "t": "521CI",
+   "v": 84.4
+  },
+  {
+   "s": "42",
+   "t": "487OS",
+   "v": 81.3
+  },
+  {
+   "s": "326",
+   "t": "325",
+   "v": 80.2
+  },
+  {
+   "s": "ORE",
+   "t": "524",
+   "v": 79.0
+  },
+  {
+   "s": "42",
+   "t": "561",
+   "v": 79.0
+  },
+  {
+   "s": "23",
+   "t": "5412OP",
+   "v": 78.7
+  },
+  {
+   "s": "GSLE",
+   "t": "23",
+   "v": 76.4
+  },
+  {
+   "s": "514",
+   "t": "5412OP",
+   "v": 71.9
+  },
+  {
+   "s": "5412OP",
+   "t": "561",
+   "v": 71.0
+  },
+  {
+   "s": "484",
+   "t": "487OS",
+   "v": 70.3
+  },
+  {
+   "s": "23",
+   "t": "321",
+   "v": 69.8
+  },
+  {
+   "s": "GSLG",
+   "t": "513",
+   "v": 69.7
+  },
+  {
+   "s": "621",
+   "t": "ORE",
+   "v": 69.3
+  },
+  {
+   "s": "ORE",
+   "t": "562",
+   "v": 68.8
+  },
+  {
+   "s": "325",
+   "t": "42",
+   "v": 68.7
+  },
+  {
+   "s": "GFGD",
+   "t": "5412OP",
+   "v": 68.6
+  },
+  {
+   "s": "GFGD",
+   "t": "3364OT",
+   "v": 68.3
+  },
+  {
+   "s": "521CI",
+   "t": "523",
+   "v": 68.2
+  },
+  {
+   "s": "561",
+   "t": "5412OP",
+   "v": 66.6
+  },
+  {
+   "s": "HS",
+   "t": "23",
+   "v": 66.4
+  },
+  {
+   "s": "521CI",
+   "t": "5412OP",
+   "v": 66.0
+  },
+  {
+   "s": "523",
+   "t": "5412OP",
+   "v": 63.3
+  },
+  {
+   "s": "622",
+   "t": "561",
+   "v": 62.1
+  },
+  {
+   "s": "GSLG",
+   "t": "42",
+   "v": 61.5
+  },
+  {
+   "s": "3361MV",
+   "t": "331",
+   "v": 58.8
+  },
+  {
+   "s": "621",
+   "t": "325",
+   "v": 58.6
+  },
+  {
+   "s": "ORE",
+   "t": "23",
+   "v": 58.5
+  },
+  {
+   "s": "ORE",
+   "t": "722",
+   "v": 58.4
+  },
+  {
+   "s": "GSLG",
+   "t": "514",
+   "v": 55.9
+  },
+  {
+   "s": "5412OP",
+   "t": "325",
+   "v": 55.5
+  },
+  {
+   "s": "513",
+   "t": "512",
+   "v": 55.0
+  },
+  {
+   "s": "55",
+   "t": "5412OP",
+   "v": 53.9
+  },
+  {
+   "s": "523",
+   "t": "ORE",
+   "v": 53.5
+  },
+  {
+   "s": "622",
+   "t": "5412OP",
+   "v": 53.1
+  },
+  {
+   "s": "23",
+   "t": "324",
+   "v": 52.6
+  },
+  {
+   "s": "GSLG",
+   "t": "561",
+   "v": 52.4
+  },
+  {
+   "s": "GSLG",
+   "t": "81",
+   "v": 52.2
+  },
+  {
+   "s": "111CA",
+   "t": "42",
+   "v": 50.9
+  },
+  {
+   "s": "23",
+   "t": "335",
+   "v": 50.7
+  },
+  {
+   "s": "GSLG",
+   "t": "23",
+   "v": 50.6
+  },
+  {
+   "s": "42",
+   "t": "532RL",
+   "v": 50.6
+  },
+  {
+   "s": "42",
+   "t": "334",
+   "v": 50.3
+  },
+  {
+   "s": "532RL",
+   "t": "561",
+   "v": 49.9
+  },
+  {
+   "s": "GSLG",
+   "t": "325",
+   "v": 49.2
+  },
+  {
+   "s": "ORE",
+   "t": "55",
+   "v": 48.9
+  },
+  {
+   "s": "333",
+   "t": "331",
+   "v": 47.4
+  },
+  {
+   "s": "524",
+   "t": "5412OP",
+   "v": 47.3
+  },
+  {
+   "s": "23",
+   "t": "333",
+   "v": 47.2
+  },
+  {
+   "s": "55",
+   "t": "ORE",
+   "v": 46.9
+  },
+  {
+   "s": "561",
+   "t": "514",
+   "v": 46.4
+  },
+  {
+   "s": "42",
+   "t": "524",
+   "v": 46.4
+  },
+  {
+   "s": "81",
+   "t": "5412OP",
+   "v": 45.9
+  },
+  {
+   "s": "621",
+   "t": "55",
+   "v": 43.9
+  },
+  {
+   "s": "5415",
+   "t": "5412OP",
+   "v": 43.6
+  },
+  {
+   "s": "42",
+   "t": "521CI",
+   "v": 43.0
+  },
+  {
+   "s": "513",
+   "t": "5412OP",
+   "v": 42.9
+  },
+  {
+   "s": "722",
+   "t": "5412OP",
+   "v": 41.8
+  },
+  {
+   "s": "ORE",
+   "t": "22",
+   "v": 41.5
+  },
+  {
+   "s": "722",
+   "t": "532RL",
+   "v": 41.3
+  },
+  {
+   "s": "61",
+   "t": "ORE",
+   "v": 40.8
+  },
+  {
+   "s": "521CI",
+   "t": "ORE",
+   "v": 40.6
+  },
+  {
+   "s": "GSLG",
+   "t": "5415",
+   "v": 40.2
+  },
+  {
+   "s": "481",
+   "t": "324",
+   "v": 40.2
+  },
+  {
+   "s": "513",
+   "t": "ORE",
+   "v": 40.2
+  },
+  {
+   "s": "5415",
+   "t": "561",
+   "v": 40.1
+  },
+  {
+   "s": "42",
+   "t": "493",
+   "v": 40.0
+  },
+  {
+   "s": "324",
+   "t": "325",
+   "v": 39.9
+  },
+  {
+   "s": "23",
+   "t": "532RL",
+   "v": 39.9
+  },
+  {
+   "s": "4A0",
+   "t": "493",
+   "v": 39.8
+  },
+  {
+   "s": "211",
+   "t": "55",
+   "v": 39.7
+  },
+  {
+   "s": "561",
+   "t": "ORE",
+   "v": 39.5
+  },
+  {
+   "s": "311FT",
+   "t": "484",
+   "v": 39.0
+  },
+  {
+   "s": "5412OP",
+   "t": "5411",
+   "v": 39.0
+  },
+  {
+   "s": "55",
+   "t": "532RL",
+   "v": 38.5
+  },
+  {
+   "s": "514",
+   "t": "561",
+   "v": 38.4
+  },
+  {
+   "s": "23",
+   "t": "326",
+   "v": 38.3
+  },
+  {
+   "s": "621",
+   "t": "42",
+   "v": 38.2
+  },
+  {
+   "s": "GSLG",
+   "t": "22",
+   "v": 37.7
+  },
+  {
+   "s": "441",
+   "t": "5412OP",
+   "v": 37.2
+  },
+  {
+   "s": "23",
+   "t": "484",
+   "v": 37.1
+  },
+  {
+   "s": "4A0",
+   "t": "55",
+   "v": 36.6
+  },
+  {
+   "s": "513",
+   "t": "561",
+   "v": 36.4
+  },
+  {
+   "s": "623",
+   "t": "ORE",
+   "v": 36.2
+  },
+  {
+   "s": "111CA",
+   "t": "311FT",
+   "v": 36.1
+  },
+  {
+   "s": "621",
+   "t": "722",
+   "v": 35.9
+  },
+  {
+   "s": "5412OP",
+   "t": "42",
+   "v": 35.5
+  },
+  {
+   "s": "722",
+   "t": "42",
+   "v": 35.2
+  },
+  {
+   "s": "3361MV",
+   "t": "333",
+   "v": 35.1
+  },
+  {
+   "s": "333",
+   "t": "42",
+   "v": 34.7
+  },
+  {
+   "s": "445",
+   "t": "ORE",
+   "v": 33.6
+  },
+  {
+   "s": "621",
+   "t": "5412OP",
+   "v": 33.2
+  },
+  {
+   "s": "331",
+   "t": "42",
+   "v": 32.2
+  },
+  {
+   "s": "621",
+   "t": "561",
+   "v": 32.1
+  },
+  {
+   "s": "513",
+   "t": "711AS",
+   "v": 31.4
+  },
+  {
+   "s": "484",
+   "t": "532RL",
+   "v": 31.1
+  },
+  {
+   "s": "GSLE",
+   "t": "5412OP",
+   "v": 31.0
+  },
+  {
+   "s": "441",
+   "t": "ORE",
+   "v": 30.4
+  },
+  {
+   "s": "311FT",
+   "t": "55",
+   "v": 30.0
+  },
+  {
+   "s": "713",
+   "t": "ORE",
+   "v": 29.9
+  },
+  {
+   "s": "5412OP",
+   "t": "532RL",
+   "v": 29.5
+  },
+  {
+   "s": "722",
+   "t": "22",
+   "v": 29.2
+  },
+  {
+   "s": "481",
+   "t": "487OS",
+   "v": 28.9
+  },
+  {
+   "s": "324",
+   "t": "42",
+   "v": 28.9
+  },
+  {
+   "s": "3364OT",
+   "t": "334",
+   "v": 28.7
+  },
+  {
+   "s": "23",
+   "t": "ORE",
+   "v": 28.7
+  },
+  {
+   "s": "55",
+   "t": "521CI",
+   "v": 28.6
+  },
+  {
+   "s": "111CA",
+   "t": "113FF",
+   "v": 27.9
+  },
+  {
+   "s": "622",
+   "t": "722",
+   "v": 27.9
+  },
+  {
+   "s": "511",
+   "t": "5412OP",
+   "v": 27.7
+  },
+  {
+   "s": "532RL",
+   "t": "ORE",
+   "v": 27.6
+  },
+  {
+   "s": "3361MV",
+   "t": "332",
+   "v": 27.3
+  },
+  {
+   "s": "722",
+   "t": "523",
+   "v": 27.3
+  },
+  {
+   "s": "GSLE",
+   "t": "324",
+   "v": 27.2
+  },
+  {
+   "s": "311FT",
+   "t": "322",
+   "v": 27.2
+  },
+  {
+   "s": "GSLG",
+   "t": "562",
+   "v": 26.9
+  },
+  {
+   "s": "111CA",
+   "t": "325",
+   "v": 26.7
+  },
+  {
+   "s": "4A0",
+   "t": "561",
+   "v": 26.1
+  },
+  {
+   "s": "524",
+   "t": "ORE",
+   "v": 26.0
+  },
+  {
+   "s": "42",
+   "t": "326",
+   "v": 25.8
+  },
+  {
+   "s": "5412OP",
+   "t": "55",
+   "v": 25.7
+  },
+  {
+   "s": "622",
+   "t": "339",
+   "v": 25.7
+  },
+  {
+   "s": "532RL",
+   "t": "5412OP",
+   "v": 25.6
+  },
+  {
+   "s": "532RL",
+   "t": "55",
+   "v": 25.4
+  },
+  {
+   "s": "452",
+   "t": "ORE",
+   "v": 25.4
+  },
+  {
+   "s": "42",
+   "t": "81",
+   "v": 25.0
+  },
+  {
+   "s": "521CI",
+   "t": "561",
+   "v": 24.9
+  },
+  {
+   "s": "326",
+   "t": "42",
+   "v": 24.9
+  },
+  {
+   "s": "3361MV",
+   "t": "326",
+   "v": 24.7
+  },
+  {
+   "s": "333",
+   "t": "332",
+   "v": 24.6
+  },
+  {
+   "s": "5412OP",
+   "t": "514",
+   "v": 24.5
+  },
+  {
+   "s": "GSLG",
+   "t": "521CI",
+   "v": 24.5
+  },
+  {
+   "s": "HS",
+   "t": "81",
+   "v": 24.5
+  },
+  {
+   "s": "4A0",
+   "t": "42",
+   "v": 24.4
+  },
+  {
+   "s": "514",
+   "t": "532RL",
+   "v": 24.2
+  },
+  {
+   "s": "332",
+   "t": "42",
+   "v": 24.2
+  },
+  {
+   "s": "532RL",
+   "t": "42",
+   "v": 24.1
+  },
+  {
+   "s": "561",
+   "t": "55",
+   "v": 24.0
+  },
+  {
+   "s": "622",
+   "t": "325",
+   "v": 23.7
+  },
+  {
+   "s": "5412OP",
+   "t": "521CI",
+   "v": 23.5
+  },
+  {
+   "s": "622",
+   "t": "42",
+   "v": 23.4
+  },
+  {
+   "s": "624",
+   "t": "ORE",
+   "v": 23.2
+  },
+  {
+   "s": "511",
+   "t": "561",
+   "v": 22.8
+  },
+  {
+   "s": "4A0",
+   "t": "22",
+   "v": 22.6
+  },
+  {
+   "s": "3361MV",
+   "t": "334",
+   "v": 22.6
+  },
+  {
+   "s": "42",
+   "t": "5415",
+   "v": 22.5
+  },
+  {
+   "s": "622",
+   "t": "5411",
+   "v": 22.3
+  },
+  {
+   "s": "5412OP",
+   "t": "722",
+   "v": 22.2
+  },
+  {
+   "s": "722",
+   "t": "514",
+   "v": 22.1
+  },
+  {
+   "s": "521CI",
+   "t": "514",
+   "v": 22.1
+  },
+  {
+   "s": "42",
+   "t": "5411",
+   "v": 22.1
+  },
+  {
+   "s": "513",
+   "t": "334",
+   "v": 21.9
+  },
+  {
+   "s": "23",
+   "t": "212",
+   "v": 21.9
+  },
+  {
+   "s": "5411",
+   "t": "ORE",
+   "v": 21.8
+  },
+  {
+   "s": "561",
+   "t": "81",
+   "v": 21.8
+  },
+  {
+   "s": "GSLG",
+   "t": "722",
+   "v": 21.8
+  },
+  {
+   "s": "311FT",
+   "t": "326",
+   "v": 21.7
+  },
+  {
+   "s": "81",
+   "t": "561",
+   "v": 21.5
+  },
+  {
+   "s": "4A0",
+   "t": "487OS",
+   "v": 21.5
+  },
+  {
+   "s": "23",
+   "t": "337",
+   "v": 21.2
+  },
+  {
+   "s": "42",
+   "t": "GFE",
+   "v": 21.2
+  },
+  {
+   "s": "3364OT",
+   "t": "42",
+   "v": 21.1
+  },
+  {
+   "s": "GSLG",
+   "t": "485",
+   "v": 21.1
+  },
+  {
+   "s": "211",
+   "t": "213",
+   "v": 20.9
+  },
+  {
+   "s": "532RL",
+   "t": "521CI",
+   "v": 20.8
+  },
+  {
+   "s": "23",
+   "t": "325",
+   "v": 20.7
+  },
+  {
+   "s": "335",
+   "t": "331",
+   "v": 20.7
+  },
+  {
+   "s": "ORE",
+   "t": "513",
+   "v": 20.1
+  },
+  {
+   "s": "GFGD",
+   "t": "42",
+   "v": 19.9
+  },
+  {
+   "s": "621",
+   "t": "339",
+   "v": 19.6
+  },
+  {
+   "s": "484",
+   "t": "324",
+   "v": 19.6
+  },
+  {
+   "s": "GSLG",
+   "t": "5411",
+   "v": 19.4
+  },
+  {
+   "s": "23",
+   "t": "55",
+   "v": 19.4
+  },
+  {
+   "s": "523",
+   "t": "55",
+   "v": 19.4
+  },
+  {
+   "s": "55",
+   "t": "561",
+   "v": 19.3
+  },
+  {
+   "s": "622",
+   "t": "524",
+   "v": 19.3
+  },
+  {
+   "s": "624",
+   "t": "311FT",
+   "v": 19.1
+  },
+  {
+   "s": "711AS",
+   "t": "ORE",
+   "v": 19.0
+  },
+  {
+   "s": "42",
+   "t": "22",
+   "v": 18.9
+  },
+  {
+   "s": "513",
+   "t": "42",
+   "v": 18.9
+  },
+  {
+   "s": "523",
+   "t": "561",
+   "v": 18.8
+  },
+  {
+   "s": "ORE",
+   "t": "721",
+   "v": 18.6
+  },
+  {
+   "s": "311FT",
+   "t": "332",
+   "v": 18.3
+  },
+  {
+   "s": "622",
+   "t": "621",
+   "v": 18.1
+  },
+  {
+   "s": "81",
+   "t": "42",
+   "v": 17.9
+  },
+  {
+   "s": "722",
+   "t": "561",
+   "v": 17.5
+  },
+  {
+   "s": "514",
+   "t": "ORE",
+   "v": 17.5
+  },
+  {
+   "s": "523",
+   "t": "5411",
+   "v": 17.5
+  },
+  {
+   "s": "GFGN",
+   "t": "5415",
+   "v": 17.5
+  },
+  {
+   "s": "525",
+   "t": "524",
+   "v": 17.5
+  },
+  {
+   "s": "GSLE",
+   "t": "42",
+   "v": 17.4
+  },
+  {
+   "s": "521CI",
+   "t": "722",
+   "v": 17.4
+  },
+  {
+   "s": "22",
+   "t": "324",
+   "v": 17.4
+  },
+  {
+   "s": "514",
+   "t": "5415",
+   "v": 17.4
+  },
+  {
+   "s": "481",
+   "t": "532RL",
+   "v": 17.4
+  },
+  {
+   "s": "722",
+   "t": "521CI",
+   "v": 17.3
+  },
+  {
+   "s": "333",
+   "t": "335",
+   "v": 17.3
+  },
+  {
+   "s": "532RL",
+   "t": "524",
+   "v": 17.2
+  },
+  {
+   "s": "4A0",
+   "t": "514",
+   "v": 17.2
+  },
+  {
+   "s": "561",
+   "t": "42",
+   "v": 17.1
+  },
+  {
+   "s": "22",
+   "t": "211",
+   "v": 17.1
+  },
+  {
+   "s": "514",
+   "t": "513",
+   "v": 17.0
+  },
+  {
+   "s": "561",
+   "t": "5415",
+   "v": 17.0
+  },
+  {
+   "s": "321",
+   "t": "113FF",
+   "v": 16.8
+  },
+  {
+   "s": "324",
+   "t": "486",
+   "v": 16.7
+  },
+  {
+   "s": "331",
+   "t": "212",
+   "v": 16.6
+  },
+  {
+   "s": "GSLG",
+   "t": "ORE",
+   "v": 16.4
+  },
+  {
+   "s": "GFGN",
+   "t": "5412OP",
+   "v": 16.3
+  },
+  {
+   "s": "GFGN",
+   "t": "81",
+   "v": 16.2
+  },
+  {
+   "s": "621",
+   "t": "524",
+   "v": 16.2
+  },
+  {
+   "s": "622",
+   "t": "523",
+   "v": 16.2
+  },
+  {
+   "s": "311FT",
+   "t": "5412OP",
+   "v": 16.0
+  },
+  {
+   "s": "561",
+   "t": "3361MV",
+   "v": 15.9
+  },
+  {
+   "s": "485",
+   "t": "524",
+   "v": 15.8
+  },
+  {
+   "s": "22",
+   "t": "5412OP",
+   "v": 15.8
+  },
+  {
+   "s": "722",
+   "t": "81",
+   "v": 15.7
+  },
+  {
+   "s": "211",
+   "t": "42",
+   "v": 15.7
+  },
+  {
+   "s": "GSLG",
+   "t": "621",
+   "v": 15.6
+  },
+  {
+   "s": "ORE",
+   "t": "5411",
+   "v": 15.4
+  },
+  {
+   "s": "484",
+   "t": "524",
+   "v": 15.4
+  },
+  {
+   "s": "GSLG",
+   "t": "326",
+   "v": 15.3
+  },
+  {
+   "s": "325",
+   "t": "111CA",
+   "v": 15.2
+  },
+  {
+   "s": "81",
+   "t": "3361MV",
+   "v": 15.2
+  },
+  {
+   "s": "211",
+   "t": "333",
+   "v": 15.2
+  },
+  {
+   "s": "23",
+   "t": "521CI",
+   "v": 15.1
+  },
+  {
+   "s": "524",
+   "t": "5411",
+   "v": 15.0
+  },
+  {
+   "s": "GFGN",
+   "t": "561",
+   "v": 15.0
+  },
+  {
+   "s": "GSLE",
+   "t": "524",
+   "v": 15.0
+  },
+  {
+   "s": "622",
+   "t": "81",
+   "v": 14.9
+  },
+  {
+   "s": "334",
+   "t": "42",
+   "v": 14.9
+  },
+  {
+   "s": "321",
+   "t": "42",
+   "v": 14.9
+  },
+  {
+   "s": "322",
+   "t": "42",
+   "v": 14.7
+  },
+  {
+   "s": "524",
+   "t": "561",
+   "v": 14.6
+  },
+  {
+   "s": "3364OT",
+   "t": "332",
+   "v": 14.5
+  },
+  {
+   "s": "3361MV",
+   "t": "325",
+   "v": 14.5
+  },
+  {
+   "s": "GFGD",
+   "t": "324",
+   "v": 14.5
+  },
+  {
+   "s": "5412OP",
+   "t": "81",
+   "v": 14.5
+  },
+  {
+   "s": "325",
+   "t": "22",
+   "v": 14.5
+  },
+  {
+   "s": "523",
+   "t": "532RL",
+   "v": 14.5
+  },
+  {
+   "s": "GSLG",
+   "t": "61",
+   "v": 14.4
+  }
+ ],
+ "cover": 0.837,
+ "min_edge": 14.4,
+ "total_bn": 48120,
+ "pub": {
+  "sales": 48120,
+  "inputs": 20399,
+  "wages": 14210,
+  "taxes": 1790,
+  "surplus": 11721,
+  "hh": 18763,
+  "gov": 4733,
+  "K": 34319,
+  "exc_pos": 3724,
+  "exc_net": 3682,
+  "reinv": 545
+ },
+ "owners_gain": {
+  "source": "Damodaran, NYU Stern, market capitalization by industry (US), 31 Dec 2020 and 31 Dec 2025",
+  "unit": "$bn of 2023 dollars a year",
+  "deflator": {
+   "2020": 104.666,
+   "2025": 126.866,
+   "2023": 120.505
+  },
+  "total": 4139.4,
+  "market_value_start_tn": 39.59,
+  "market_value_end_tn": 69.77
+ }
+}

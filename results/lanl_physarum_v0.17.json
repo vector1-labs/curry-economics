@@ -1,0 +1,345 @@
+{
+ "dev_days": [
+  2,
+  10
+ ],
+ "test_days": [
+  11,
+  35
+ ],
+ "dev": {
+  "(None, False, False)": {
+   "red_source_days": 10,
+   "median_rank": 365.5,
+   "in_daily_top_10": 0.1,
+   "red_routes_on_top_10": 0.87,
+   "in_daily_top_50": 0.3,
+   "red_routes_on_top_50": 0.918,
+   "in_daily_top_100": 0.3,
+   "red_routes_on_top_100": 0.918
+  },
+  "(None, False, True)": {
+   "red_source_days": 10,
+   "median_rank": 3345.5,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  },
+  "(None, True, False)": {
+   "red_source_days": 10,
+   "median_rank": 1112.5,
+   "in_daily_top_10": 0.1,
+   "red_routes_on_top_10": 0.87,
+   "in_daily_top_50": 0.2,
+   "red_routes_on_top_50": 0.874,
+   "in_daily_top_100": 0.2,
+   "red_routes_on_top_100": 0.874
+  },
+  "(None, True, True)": {
+   "red_source_days": 10,
+   "median_rank": 8327.5,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  },
+  "(14, False, False)": {
+   "red_source_days": 10,
+   "median_rank": 367.5,
+   "in_daily_top_10": 0.1,
+   "red_routes_on_top_10": 0.87,
+   "in_daily_top_50": 0.3,
+   "red_routes_on_top_50": 0.918,
+   "in_daily_top_100": 0.3,
+   "red_routes_on_top_100": 0.918
+  },
+  "(14, False, True)": {
+   "red_source_days": 10,
+   "median_rank": 7492.0,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  },
+  "(14, True, False)": {
+   "red_source_days": 10,
+   "median_rank": 1112.0,
+   "in_daily_top_10": 0.1,
+   "red_routes_on_top_10": 0.87,
+   "in_daily_top_50": 0.2,
+   "red_routes_on_top_50": 0.874,
+   "in_daily_top_100": 0.2,
+   "red_routes_on_top_100": 0.874
+  },
+  "(14, True, True)": {
+   "red_source_days": 10,
+   "median_rank": 8327.5,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  }
+ },
+ "dev_baselines": {
+  "baseline_most_accounts": {
+   "red_source_days": 10,
+   "median_rank": 2592.0,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.2,
+   "red_routes_on_top_50": 0.874,
+   "in_daily_top_100": 0.3,
+   "red_routes_on_top_100": 0.918
+  },
+  "baseline_most_new_routes": {
+   "red_source_days": 10,
+   "median_rank": 474.5,
+   "in_daily_top_10": 0.1,
+   "red_routes_on_top_10": 0.87,
+   "in_daily_top_50": 0.2,
+   "red_routes_on_top_50": 0.874,
+   "in_daily_top_100": 0.3,
+   "red_routes_on_top_100": 0.879
+  },
+  "random": {
+   "red_source_days": 10,
+   "median_rank": 3799.0,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  }
+ },
+ "chosen_on_dev": [
+  null,
+  false,
+  false
+ ],
+ "test": {
+  "(None, False, False)": {
+   "red_source_days": 19,
+   "median_rank": 1678,
+   "in_daily_top_10": 0.053,
+   "red_routes_on_top_10": 0.502,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.502,
+   "in_daily_top_100": 0.053,
+   "red_routes_on_top_100": 0.502
+  },
+  "baseline_most_accounts": {
+   "red_source_days": 19,
+   "median_rank": 3274,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.316,
+   "red_routes_on_top_50": 0.939,
+   "in_daily_top_100": 0.316,
+   "red_routes_on_top_100": 0.939
+  },
+  "baseline_most_new_routes": {
+   "red_source_days": 19,
+   "median_rank": 1160,
+   "in_daily_top_10": 0.158,
+   "red_routes_on_top_10": 0.769,
+   "in_daily_top_50": 0.158,
+   "red_routes_on_top_50": 0.769,
+   "in_daily_top_100": 0.211,
+   "red_routes_on_top_100": 0.819
+  },
+  "random": {
+   "red_source_days": 19,
+   "median_rank": 7149,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  }
+ },
+ "test_all_configs_for_the_record": {
+  "(None, False, False)": {
+   "red_source_days": 19,
+   "median_rank": 1678,
+   "in_daily_top_10": 0.053,
+   "red_routes_on_top_10": 0.502,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.502,
+   "in_daily_top_100": 0.053,
+   "red_routes_on_top_100": 0.502
+  },
+  "(None, False, True)": {
+   "red_source_days": 19,
+   "median_rank": 5923,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  },
+  "(None, True, False)": {
+   "red_source_days": 19,
+   "median_rank": 1830,
+   "in_daily_top_10": 0.053,
+   "red_routes_on_top_10": 0.502,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.502,
+   "in_daily_top_100": 0.158,
+   "red_routes_on_top_100": 0.769
+  },
+  "(None, True, True)": {
+   "red_source_days": 19,
+   "median_rank": 7802,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.191,
+   "in_daily_top_100": 0.053,
+   "red_routes_on_top_100": 0.191
+  },
+  "(14, False, False)": {
+   "red_source_days": 19,
+   "median_rank": 1778,
+   "in_daily_top_10": 0.053,
+   "red_routes_on_top_10": 0.502,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.502,
+   "in_daily_top_100": 0.053,
+   "red_routes_on_top_100": 0.502
+  },
+  "(14, False, True)": {
+   "red_source_days": 19,
+   "median_rank": 4829,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  },
+  "(14, True, False)": {
+   "red_source_days": 19,
+   "median_rank": 1714,
+   "in_daily_top_10": 0.053,
+   "red_routes_on_top_10": 0.502,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.502,
+   "in_daily_top_100": 0.158,
+   "red_routes_on_top_100": 0.769
+  },
+  "(14, True, True)": {
+   "red_source_days": 19,
+   "median_rank": 7802,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.053,
+   "red_routes_on_top_50": 0.191,
+   "in_daily_top_100": 0.053,
+   "red_routes_on_top_100": 0.191
+  }
+ },
+ "all_days_2_to_35": {
+  "(None, False, False)": {
+   "red_source_days": 29,
+   "median_rank": 1571,
+   "in_daily_top_10": 0.069,
+   "red_routes_on_top_10": 0.669,
+   "in_daily_top_50": 0.138,
+   "red_routes_on_top_50": 0.691,
+   "in_daily_top_100": 0.138,
+   "red_routes_on_top_100": 0.691
+  },
+  "baseline_most_accounts": {
+   "red_source_days": 29,
+   "median_rank": 3139,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.276,
+   "red_routes_on_top_50": 0.909,
+   "in_daily_top_100": 0.31,
+   "red_routes_on_top_100": 0.929
+  },
+  "baseline_most_new_routes": {
+   "red_source_days": 29,
+   "median_rank": 920,
+   "in_daily_top_10": 0.138,
+   "red_routes_on_top_10": 0.815,
+   "in_daily_top_50": 0.172,
+   "red_routes_on_top_50": 0.817,
+   "in_daily_top_100": 0.241,
+   "red_routes_on_top_100": 0.846
+  },
+  "random": {
+   "red_source_days": 29,
+   "median_rank": 5433,
+   "in_daily_top_10": 0.0,
+   "red_routes_on_top_10": 0.0,
+   "in_daily_top_50": 0.0,
+   "red_routes_on_top_50": 0.0,
+   "in_daily_top_100": 0.0,
+   "red_routes_on_top_100": 0.0
+  }
+ },
+ "main_red_source_rank_by_day": {
+  "(None, False, False)": {
+   "2": 48,
+   "3": 213,
+   "6": 2715,
+   "7": 144,
+   "9": 2,
+   "13": 5,
+   "14": 975,
+   "15": 128,
+   "16": 1678,
+   "22": 1572,
+   "27": 1712,
+   "28": 1571,
+   "29": 9913,
+   "30": 8973
+  },
+  "baseline_most_accounts": {
+   "2": 72,
+   "3": 2403,
+   "6": 2382,
+   "7": 50,
+   "9": 20,
+   "13": 29,
+   "14": 34,
+   "15": 33,
+   "16": 37,
+   "22": 3274,
+   "27": 34,
+   "28": 49,
+   "29": 10482,
+   "30": 8278
+  },
+  "baseline_most_new_routes": {
+   "2": 425,
+   "3": 226,
+   "6": 1606,
+   "7": 100,
+   "9": 3,
+   "13": 5,
+   "14": 8,
+   "15": 7,
+   "16": 72,
+   "22": 1160,
+   "27": 553,
+   "28": 6899,
+   "29": 4652,
+   "30": 10087
+  }
+ }
+}

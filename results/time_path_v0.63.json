@@ -1,0 +1,186 @@
+{
+ "h=0.25, support 2 years": {
+  "5": {
+   "share_taken_over": 0.125,
+   "displaced_so_far_m": 16.1,
+   "without_work_m": 9.8,
+   "without_work_and_unsupported_m": 4.2,
+   "transition_income_bn": 336,
+   "transition_stake": 0.029,
+   "dividend_stake": 0.079,
+   "total_stake": 0.107,
+   "dividend_per_person": 2782
+  },
+  "10": {
+   "share_taken_over": 0.25,
+   "displaced_so_far_m": 32.2,
+   "without_work_m": 12.2,
+   "without_work_and_unsupported_m": 6.5,
+   "transition_income_bn": 336,
+   "transition_stake": 0.028,
+   "dividend_stake": 0.175,
+   "total_stake": 0.203,
+   "dividend_per_person": 6444
+  },
+  "15": {
+   "share_taken_over": 0.375,
+   "displaced_so_far_m": 48.3,
+   "without_work_m": 12.7,
+   "without_work_and_unsupported_m": 7.1,
+   "transition_income_bn": 336,
+   "transition_stake": 0.027,
+   "dividend_stake": 0.259,
+   "total_stake": 0.285,
+   "dividend_per_person": 9886
+  },
+  "20": {
+   "share_taken_over": 0.5,
+   "displaced_so_far_m": 64.4,
+   "without_work_m": 12.8,
+   "without_work_and_unsupported_m": 7.2,
+   "transition_income_bn": 336,
+   "transition_stake": 0.026,
+   "dividend_stake": 0.332,
+   "total_stake": 0.357,
+   "dividend_per_person": 13148
+  }
+ },
+ "h=0.25, support 5 years": {
+  "5": {
+   "share_taken_over": 0.125,
+   "displaced_so_far_m": 16.1,
+   "without_work_m": 9.8,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 643,
+   "transition_stake": 0.055,
+   "dividend_stake": 0.049,
+   "total_stake": 0.103,
+   "dividend_per_person": 1728
+  },
+  "10": {
+   "share_taken_over": 0.25,
+   "displaced_so_far_m": 32.2,
+   "without_work_m": 12.2,
+   "without_work_and_unsupported_m": 2.3,
+   "transition_income_bn": 643,
+   "transition_stake": 0.053,
+   "dividend_stake": 0.146,
+   "total_stake": 0.199,
+   "dividend_per_person": 5391
+  },
+  "15": {
+   "share_taken_over": 0.375,
+   "displaced_so_far_m": 48.3,
+   "without_work_m": 12.7,
+   "without_work_and_unsupported_m": 2.9,
+   "transition_income_bn": 643,
+   "transition_stake": 0.051,
+   "dividend_stake": 0.231,
+   "total_stake": 0.282,
+   "dividend_per_person": 8833
+  },
+  "20": {
+   "share_taken_over": 0.5,
+   "displaced_so_far_m": 64.4,
+   "without_work_m": 12.8,
+   "without_work_and_unsupported_m": 3.0,
+   "transition_income_bn": 643,
+   "transition_stake": 0.049,
+   "dividend_stake": 0.305,
+   "total_stake": 0.354,
+   "dividend_per_person": 12095
+  }
+ },
+ "h=0.25, support without limit": {
+  "5": {
+   "share_taken_over": 0.125,
+   "displaced_so_far_m": 16.1,
+   "without_work_m": 9.8,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 643,
+   "transition_stake": 0.055,
+   "dividend_stake": 0.049,
+   "total_stake": 0.103,
+   "dividend_per_person": 1728
+  },
+  "10": {
+   "share_taken_over": 0.25,
+   "displaced_so_far_m": 32.2,
+   "without_work_m": 12.2,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 938,
+   "transition_stake": 0.077,
+   "dividend_stake": 0.119,
+   "total_stake": 0.196,
+   "dividend_per_person": 4377
+  },
+  "15": {
+   "share_taken_over": 0.375,
+   "displaced_so_far_m": 48.3,
+   "without_work_m": 12.7,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 1151,
+   "transition_stake": 0.091,
+   "dividend_stake": 0.185,
+   "total_stake": 0.276,
+   "dividend_per_person": 7090
+  },
+  "20": {
+   "share_taken_over": 0.5,
+   "displaced_so_far_m": 64.4,
+   "without_work_m": 12.8,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 1344,
+   "transition_stake": 0.102,
+   "dividend_stake": 0.244,
+   "total_stake": 0.347,
+   "dividend_per_person": 9691
+  }
+ },
+ "h=0.15, support without limit": {
+  "5": {
+   "share_taken_over": 0.125,
+   "displaced_so_far_m": 16.1,
+   "without_work_m": 11.9,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 741,
+   "transition_stake": 0.063,
+   "dividend_stake": 0.039,
+   "total_stake": 0.102,
+   "dividend_per_person": 1390
+  },
+  "10": {
+   "share_taken_over": 0.25,
+   "displaced_so_far_m": 32.2,
+   "without_work_m": 17.2,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 1174,
+   "transition_stake": 0.096,
+   "dividend_stake": 0.097,
+   "total_stake": 0.193,
+   "dividend_per_person": 3566
+  },
+  "15": {
+   "share_taken_over": 0.375,
+   "displaced_so_far_m": 48.3,
+   "without_work_m": 19.6,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 1470,
+   "transition_stake": 0.116,
+   "dividend_stake": 0.157,
+   "total_stake": 0.273,
+   "dividend_per_person": 5993
+  },
+  "20": {
+   "share_taken_over": 0.5,
+   "displaced_so_far_m": 64.4,
+   "without_work_m": 20.6,
+   "without_work_and_unsupported_m": 0.0,
+   "transition_income_bn": 1705,
+   "transition_stake": 0.13,
+   "dividend_stake": 0.213,
+   "total_stake": 0.343,
+   "dividend_per_person": 8449
+  }
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "file": "25eoextract990.csv",
+ "rows": 364125,
+ "orgs": 338260,
+ "revenue_bn": 4081.68516124,
+ "expenses_bn": 3811.400700074,
+ "contributions_bn": 864.615772374,
+ "program_revenue_bn": 2878.70421801,
+ "net_assets_bn": 5401.750125402,
+ "insider_pay_bn": 63.313092834,
+ "mgmt_fees_bn": 34.193504403,
+ "lobby_fees_bn": 1.621224435,
+ "grants_paid_bn": 361.694866252,
+ "n_1m_plus": 113920,
+ "by_class": [
+  {
+   "k": 0,
+   "n": 21332,
+   "expenses_bn": 580.5502,
+   "contrib_share_med": 0.0,
+   "insider_pay_med": 0.0304,
+   "insider_pay_p90": 0.2128,
+   "reserves_yrs_med": 1.0995,
+   "reserves_p90": 4.3164,
+   "margin_med": 0.0378,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 1,
+   "n": 567,
+   "expenses_bn": 8.1819,
+   "contrib_share_med": 0.8746,
+   "insider_pay_med": 0.0164,
+   "insider_pay_p90": 0.1425,
+   "reserves_yrs_med": 1.0256,
+   "reserves_p90": 5.3763,
+   "margin_med": 0.0221,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 2,
+   "n": 10849,
+   "expenses_bn": 437.4165,
+   "contrib_share_med": 0.1704,
+   "insider_pay_med": 0.0259,
+   "insider_pay_p90": 0.0936,
+   "reserves_yrs_med": 0.7209,
+   "reserves_p90": 2.8278,
+   "margin_med": 0.0245,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 3,
+   "n": 3129,
+   "expenses_bn": 1290.2946,
+   "contrib_share_med": 0.0086,
+   "insider_pay_med": 0.0071,
+   "insider_pay_p90": 0.0438,
+   "reserves_yrs_med": 0.5427,
+   "reserves_p90": 1.6218,
+   "margin_med": 0.0297,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 4,
+   "n": 182,
+   "expenses_bn": 5.306,
+   "contrib_share_med": 0.5638,
+   "insider_pay_med": 0.003,
+   "insider_pay_p90": 0.1043,
+   "reserves_yrs_med": 0.8384,
+   "reserves_p90": 4.0741,
+   "margin_med": 0.0245,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 5,
+   "n": 142,
+   "expenses_bn": 6.084,
+   "contrib_share_med": 0.3923,
+   "insider_pay_med": 0.0366,
+   "insider_pay_p90": 0.1304,
+   "reserves_yrs_med": 0.8109,
+   "reserves_p90": 3.9595,
+   "margin_med": -0.0001,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 6,
+   "n": 799,
+   "expenses_bn": 19.0999,
+   "contrib_share_med": 0.6677,
+   "insider_pay_med": 0.0,
+   "insider_pay_p90": 0.0576,
+   "reserves_yrs_med": 8.2527,
+   "reserves_p90": 17.4869,
+   "margin_med": 0.1819,
+   "grants_out_med": 0.6018
+  },
+  {
+   "k": 7,
+   "n": 45569,
+   "expenses_bn": 639.5783,
+   "contrib_share_med": 0.8691,
+   "insider_pay_med": 0.0429,
+   "insider_pay_p90": 0.133,
+   "reserves_yrs_med": 0.8455,
+   "reserves_p90": 4.5247,
+   "margin_med": 0.0202,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 8,
+   "n": 447,
+   "expenses_bn": 9.4921,
+   "contrib_share_med": 0.6862,
+   "insider_pay_med": 0.0272,
+   "insider_pay_p90": 0.0971,
+   "reserves_yrs_med": 4.1873,
+   "reserves_p90": 16.5509,
+   "margin_med": 0.1663,
+   "grants_out_med": 0.6191
+  },
+  {
+   "k": 9,
+   "n": 25840,
+   "expenses_bn": 540.7152,
+   "contrib_share_med": 0.1586,
+   "insider_pay_med": 0.0287,
+   "insider_pay_p90": 0.13,
+   "reserves_yrs_med": 0.6777,
+   "reserves_p90": 3.1878,
+   "margin_med": 0.0183,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 11,
+   "n": 42,
+   "expenses_bn": 0.8905,
+   "contrib_share_med": 0.018,
+   "insider_pay_med": 0.0,
+   "insider_pay_p90": 0.1827,
+   "reserves_yrs_med": 0.6498,
+   "reserves_p90": 4.276,
+   "margin_med": 0.0431,
+   "grants_out_med": 0.0
+  },
+  {
+   "k": 12,
+   "n": 3156,
+   "expenses_bn": 109.7058,
+   "contrib_share_med": 0.046,
+   "insider_pay_med": 0.0,
+   "insider_pay_p90": 0.0796,
+   "reserves_yrs_med": 2.0539,
+   "reserves_p90": 21.6761,
+   "margin_med": 0.0004,
+   "grants_out_med": 0.0608
+  },
+  {
+   "k": 13,
+   "n": 926,
+   "expenses_bn": 45.5737,
+   "contrib_share_med": 0.0049,
+   "insider_pay_med": 0.0,
+   "insider_pay_p90": 0.1404,
+   "reserves_yrs_med": 1.7653,
+   "reserves_p90": 21.0492,
+   "margin_med": 0.0048,
+   "grants_out_med": 0.0017
+  },
+  {
+   "k": 14,
+   "n": 724,
+   "expenses_bn": 46.1302,
+   "contrib_share_med": 0.01,
+   "insider_pay_med": 0.0001,
+   "insider_pay_p90": 0.1445,
+   "reserves_yrs_med": 1.8665,
+   "reserves_p90": 18.8491,
+   "margin_med": 0.017,
+   "grants_out_med": 0.0022
+  },
+  {
+   "k": 15,
+   "n": 211,
+   "expenses_bn": 1.5588,
+   "contrib_share_med": 0.0,
+   "insider_pay_med": 0.0238,
+   "insider_pay_p90": 0.1265,
+   "reserves_yrs_med": 16.2841,
+   "reserves_p90": 25.5355,
+   "margin_med": 0.1649,
+   "grants_out_med": 0.8732
+  },
+  {
+   "k": 16,
+   "n": 5,
+   "expenses_bn": 0.0676,
+   "contrib_share_med": 0.8711,
+   "insider_pay_med": 0.0678,
+   "insider_pay_p90": 0.1528,
+   "reserves_yrs_med": 7.1151,
+   "reserves_p90": 34.4908,
+   "margin_med": 0.0936,
+   "grants_out_med": 0.052
+  }
+ ],
+ "flags": {
+  "insider pay at least 25% of spending": {
+   "n": 4227,
+   "expenses_bn": 22.9,
+   "amount_bn": 9.43
+  },
+  "outside management fees at least 25% of spending": {
+   "n": 1305,
+   "expenses_bn": 12.8,
+   "amount_bn": 5.75
+  },
+  "reserves at least 10 years of spending, grants under 5% of spending, not hospital or school": {
+   "n": 1811,
+   "expenses_bn": 19.0,
+   "amount_bn": 428.0
+  },
+  "in top 1% of own peer group and size band on insider pay": {
+   "n": 1163,
+   "expenses_bn": 22.8,
+   "amount_bn": null
+  }
+ },
+ "any_flag": 7239
+}

@@ -1,0 +1,89 @@
+{
+ "countries_with_losing_bids": [
+  "HU",
+  "PT",
+  "SE"
+ ],
+ "HU": {
+  "lot_rebuilding": {
+   "rebuilt_lots": 77134,
+   "with_two_or_more_firms": 24344,
+   "share_with_exactly_one_winner": 0.644,
+   "share_of_multi_firm_lots_with_rows_equal_to_recorded_bids": 0.131
+  },
+  "cartel_firms": 85,
+  "cartel_cases": 18,
+  "firms_bidding": 25581,
+  "pairs_that_met": 345875,
+  "cartel_pairs_that_met": 152,
+  "tube_rule": {
+   "auc": 0.803,
+   "cartel_pairs_in_top_100": 2
+  },
+  "plain_count": {
+   "auc": 0.853,
+   "cartel_pairs_in_top_100": 9
+  },
+  "years_met": {
+   "auc": 0.834,
+   "cartel_pairs_in_top_100": 3
+  }
+ },
+ "PT": {
+  "lot_rebuilding": {
+   "rebuilt_lots": 44248,
+   "with_two_or_more_firms": 23561,
+   "share_with_exactly_one_winner": 0.84,
+   "share_of_multi_firm_lots_with_rows_equal_to_recorded_bids": 0.988
+  },
+  "cartel_firms": 10,
+  "cartel_cases": 2,
+  "firms_bidding": 20866,
+  "pairs_that_met": 366994,
+  "cartel_pairs_that_met": 16,
+  "tube_rule": {
+   "auc": 0.919,
+   "cartel_pairs_in_top_100": 1
+  },
+  "plain_count": {
+   "auc": 0.87,
+   "cartel_pairs_in_top_100": 0
+  },
+  "years_met": {
+   "auc": 0.881,
+   "cartel_pairs_in_top_100": 0
+  }
+ },
+ "SE": {
+  "lot_rebuilding": {
+   "rebuilt_lots": 129158,
+   "with_two_or_more_firms": 104703,
+   "share_with_exactly_one_winner": 0.736,
+   "share_of_multi_firm_lots_with_rows_equal_to_recorded_bids": 0.901
+  },
+  "cartel_firms": 13,
+  "cartel_cases": 6,
+  "firms_bidding": 84317,
+  "pairs_that_met": 1558392,
+  "cartel_pairs_that_met": 6,
+  "tube_rule": {
+   "auc": 0.766,
+   "cartel_pairs_in_top_100": 0
+  },
+  "plain_count": {
+   "auc": 0.763,
+   "cartel_pairs_in_top_100": 0
+  },
+  "years_met": {
+   "auc": 0.777,
+   "cartel_pairs_in_top_100": 0
+  }
+ },
+ "pooled": {
+  "tube_rule": 0.828,
+  "plain_count": 0.831,
+  "years_met": 0.817,
+  "pairs": 2271261,
+  "cartel_pairs": 174
+ }
+}

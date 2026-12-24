@@ -1,0 +1,106 @@
+{
+ "summary_tree": {
+  "worlds": 30,
+  "money_in_surfaced_cases": 0.802,
+  "flagged_events_mean": 113.6,
+  "share_of_flagged_events_that_are_fraud": 0.177,
+  "reads_as_share_of_records": {
+   "time_b2": {
+    "mean": 0.207,
+    "sd": 0.022,
+    "max": 0.246
+   },
+   "time_b4": {
+    "mean": 0.189,
+    "sd": 0.02,
+    "max": 0.223
+   },
+   "time_b8": {
+    "mean": 0.228,
+    "sd": 0.023,
+    "max": 0.266
+   },
+   "time_b16": {
+    "mean": 0.307,
+    "sd": 0.03,
+    "max": 0.36
+   },
+   "payee_b2": {
+    "mean": 0.167,
+    "sd": 0.017,
+    "max": 0.202
+   },
+   "payee_b4": {
+    "mean": 0.151,
+    "sd": 0.016,
+    "max": 0.184
+   },
+   "payee_b8": {
+    "mean": 0.181,
+    "sd": 0.019,
+    "max": 0.222
+   },
+   "payee_b16": {
+    "mean": 0.243,
+    "sd": 0.023,
+    "max": 0.29
+   }
+  }
+ },
+ "dijkstra": {
+  "clustered": {
+   "uniform": [
+    0.133,
+    0.443,
+    0.683,
+    0.893,
+    0.997
+   ],
+   "dijkstra": [
+    0.038,
+    0.296,
+    0.512,
+    0.808,
+    0.997
+   ],
+   "forager": [
+    0.269,
+    0.707,
+    0.978,
+    0.997,
+    0.997
+   ],
+   "dijkstra_minus_uniform_at_50pct": {
+    "mean": -0.171,
+    "se": 0.041
+   }
+  },
+  "scattered": {
+   "uniform": [
+    0.121,
+    0.42,
+    0.654,
+    0.868,
+    0.999
+   ],
+   "dijkstra": [
+    0.042,
+    0.316,
+    0.51,
+    0.773,
+    0.999
+   ],
+   "forager": [
+    0.242,
+    0.707,
+    0.952,
+    0.999,
+    0.999
+   ],
+   "dijkstra_minus_uniform_at_50pct": {
+    "mean": -0.144,
+    "se": 0.027
+   }
+  }
+ }
+}

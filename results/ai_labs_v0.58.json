@@ -1,0 +1,50 @@
+{
+ "rule": "see BRIEF.md, AI labs rating rule, 24 December 2026",
+ "use_return_sector": "514 internet and data services",
+ "labs": [
+  {
+   "lab": "Anthropic",
+   "pay_bn": 6.48,
+   "tax_bn": 0.56,
+   "operating_income_bn": 0,
+   "owners_gain_bn": 1687,
+   "claim_bn": 1694.0,
+   "headcount": 5300,
+   "pay_per_head_musd": 1.22,
+   "share_pay_under_cap": 0.104,
+   "income_return": 0.1162,
+   "use_return": 0.511,
+   "curry": 0.314,
+   "rating": 7,
+   "curry_without_owners_gain": 0.343,
+   "returned_bn": 531.2,
+   "not_returned_bn": 1162.8,
+   "basis": "company S-1/A (nine months to 30 Sep 2026, annualized); market value from press; new money about $200bn is a press estimate"
+  },
+  {
+   "lab": "OpenAI",
+   "pay_bn": 9.8,
+   "tax_bn": 0.0,
+   "operating_income_bn": 0,
+   "owners_gain_bn": 430,
+   "claim_bn": 439.8,
+   "headcount": 4500,
+   "pay_per_head_musd": 2.18,
+   "share_pay_under_cap": 0.058,
+   "income_return": 0.0013,
+   "use_return": 0.511,
+   "curry": 0.256,
+   "rating": 8,
+   "curry_without_owners_gain": 0.285,
+   "returned_bn": 112.6,
+   "not_returned_bn": 327.2,
+   "basis": "press reports of investor documents; pay is stock compensation only (cash pay and taxes not reported); completed rounds March 2025 to March 2026"
+  }
+ ],
+ "unrated": [
+  {
+   "lab": "xAI",
+   "why": "merged into SpaceX in February 2026; no separate pay or market value reported"
+  }
+ ]
+}

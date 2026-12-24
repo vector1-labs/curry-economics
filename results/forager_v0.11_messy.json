@@ -1,0 +1,81 @@
+{
+ "seeds": [
+  4200,
+  4229
+ ],
+ "fractions": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "layout": "clustered",
+ "messy": true,
+ "uniform_feedback_spot": {
+  "found_share": [
+   0.121,
+   0.267,
+   0.453,
+   0.586,
+   0.676,
+   0.852,
+   0.972
+  ],
+  "false_findings": [
+   10.7,
+   15.03,
+   17.6,
+   19.6,
+   21.17,
+   23.77,
+   25.3
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 5.63,
+   "cheap_path": 5.3,
+   "conflict": 2.67
+  },
+  "graphs_with_everything_found_by_50pct": 0
+ },
+ "forager_feedback_spot": {
+  "found_share": [
+   0.288,
+   0.579,
+   0.73,
+   0.757,
+   0.97,
+   0.997,
+   0.997
+  ],
+  "false_findings": [
+   11.03,
+   17.37,
+   21.83,
+   33.83,
+   33.87,
+   33.87,
+   33.87
+  ],
+  "by_type_at_30pct": {
+   "cheap_edge": 11.9,
+   "cheap_path": 10,
+   "conflict": 0
+  },
+  "graphs_with_everything_found_by_50pct": 26
+ },
+ "forager_feedback_spot_minus_uniform_feedback_spot_at_30pct": {
+  "mean": 0.277,
+  "se": 0.021,
+  "ahead": 30,
+  "behind": 0
+ },
+ "forager_feedback_spot_minus_uniform_feedback_spot_at_50pct": {
+  "mean": 0.294,
+  "se": 0.024,
+  "ahead": 29,
+  "behind": 0
+ }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curryswarm"
+version = "0.64.1"
+description = "Curry Swarm: an evolving swarm of small detectors that guards money flows against AI-driven fraud"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "Brian James Curry"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["curryswarm*"]
+
+[tool.setuptools.package-data]
+curryswarm = ["standing_tests.json", "standing_tests.seal"]

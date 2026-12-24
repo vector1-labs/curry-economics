@@ -1,0 +1,374 @@
+{
+ "categories": [
+  {
+   "cat": "Food at home",
+   "idx": 0.6961325966850828,
+   "s_low": 12.6,
+   "s_high": 5.5,
+   "fallback": false,
+   "sectors": [
+    "445",
+    "311FT",
+    "111CA",
+    "113FF"
+   ],
+   "need": 0.9500000000000001
+  },
+  {
+   "cat": "Food away from home",
+   "idx": 0.504950495049505,
+   "s_low": 5.1,
+   "s_high": 5.0,
+   "fallback": false,
+   "sectors": [
+    "722"
+   ],
+   "need": 0.675
+  },
+  {
+   "cat": "Shelter",
+   "idx": 0.5833333333333334,
+   "s_low": 25.9,
+   "s_high": 18.5,
+   "fallback": false,
+   "sectors": [
+    "HS",
+    "ORE"
+   ],
+   "need": 0.7552083333333335
+  },
+  {
+   "cat": "Utilities, fuels, and public services",
+   "idx": 0.6833333333333332,
+   "s_low": 8.2,
+   "s_high": 3.8,
+   "fallback": false,
+   "sectors": [
+    "22",
+    "513"
+   ],
+   "need": 0.9270833333333334
+  },
+  {
+   "cat": "Household operations",
+   "idx": 0.44000000000000006,
+   "s_low": 2.2,
+   "s_high": 2.8,
+   "fallback": false,
+   "sectors": [
+    "561"
+   ],
+   "need": 0.5947916666666667
+  },
+  {
+   "cat": "Household furnishings and equipment",
+   "idx": 0.44827586206896547,
+   "s_low": 2.6,
+   "s_high": 3.2,
+   "fallback": false,
+   "sectors": [
+    "337",
+    "335",
+    "4A0",
+    "452"
+   ],
+   "need": 0.6291666666666667
+  },
+  {
+   "cat": "Apparel and services",
+   "idx": 0.5423728813559322,
+   "s_low": 3.2,
+   "s_high": 2.7,
+   "fallback": false,
+   "sectors": [
+    "315AL",
+    "313TT"
+   ],
+   "need": 0.6979166666666667
+  },
+  {
+   "cat": "Vehicle purchases (net outlay)",
+   "idx": 0.425531914893617,
+   "s_low": 6.0,
+   "s_high": 8.1,
+   "fallback": false,
+   "sectors": [
+    "3361MV",
+    "441"
+   ],
+   "need": 0.5604166666666667
+  },
+  {
+   "cat": "Gasoline and other fuels",
+   "idx": 0.6101694915254237,
+   "s_low": 3.6,
+   "s_high": 2.3,
+   "fallback": false,
+   "sectors": [
+    "324",
+    "211",
+    "486"
+   ],
+   "need": 0.8125
+  },
+  {
+   "cat": "Maintenance and repairs",
+   "idx": 0.5,
+   "s_low": 1.0,
+   "s_high": 1.0,
+   "fallback": false,
+   "sectors": [
+    "81"
+   ],
+   "need": 0.6520833333333333
+  },
+  {
+   "cat": "Vehicle insurance",
+   "idx": 0.6153846153846154,
+   "s_low": 2.4,
+   "s_high": 1.5,
+   "fallback": false,
+   "sectors": [
+    "524"
+   ],
+   "need": 0.8354166666666667
+  },
+  {
+   "cat": "Vehicle finance charges",
+   "idx": 0.5714285714285715,
+   "s_low": 0.4,
+   "s_high": 0.3,
+   "fallback": false,
+   "sectors": [
+    "521CI"
+   ],
+   "need": 0.7208333333333334
+  },
+  {
+   "cat": "Vehicle rental, leases, licenses, and other charges",
+   "idx": 0.4117647058823529,
+   "s_low": 0.7,
+   "s_high": 1.0,
+   "fallback": false,
+   "sectors": [
+    "532RL"
+   ],
+   "need": 0.5375000000000001
+  },
+  {
+   "cat": "Public and other transportation",
+   "idx": 0.38709677419354843,
+   "s_low": 1.2,
+   "s_high": 1.9,
+   "fallback": false,
+   "sectors": [
+    "481",
+    "485",
+    "483"
+   ],
+   "need": 0.5145833333333334
+  },
+  {
+   "cat": "Medical services",
+   "idx": 0.5833333333333334,
+   "s_low": 2.1,
+   "s_high": 1.5,
+   "fallback": true,
+   "sectors": [
+    "621",
+    "622",
+    "623"
+   ],
+   "need": 0.7552083333333335
+  },
+  {
+   "cat": "Drugs",
+   "idx": 0.6666666666666666,
+   "s_low": 0.8,
+   "s_high": 0.4,
+   "fallback": false,
+   "sectors": [
+    "325"
+   ],
+   "need": 0.8697916666666667
+  },
+  {
+   "cat": "Medical supplies",
+   "idx": 0.6666666666666667,
+   "s_low": 0.6,
+   "s_high": 0.3,
+   "fallback": true,
+   "sectors": [
+    "339"
+   ],
+   "need": 0.9041666666666667
+  },
+  {
+   "cat": "Fees and admissions",
+   "idx": 0.2,
+   "s_low": 0.5,
+   "s_high": 2.0,
+   "fallback": false,
+   "sectors": [
+    "711AS",
+    "713"
+   ],
+   "need": 0.4229166666666667
+  },
+  {
+   "cat": "Audio and visual equipment and services",
+   "idx": 0.5909090909090908,
+   "s_low": 1.3,
+   "s_high": 0.9,
+   "fallback": false,
+   "sectors": [
+    "512",
+    "334",
+    "514"
+   ],
+   "need": 0.7895833333333334
+  },
+  {
+   "cat": "Reading",
+   "idx": 0.6666666666666666,
+   "s_low": 0.2,
+   "s_high": 0.1,
+   "fallback": false,
+   "sectors": [
+    "511"
+   ],
+   "need": 0.8697916666666667
+  },
+  {
+   "cat": "Education",
+   "idx": 0.25,
+   "s_low": 1.3,
+   "s_high": 3.9,
+   "fallback": true,
+   "sectors": [
+    "61"
+   ],
+   "need": 0.46875
+  },
+  {
+   "cat": "Miscellaneous",
+   "idx": 0.44000000000000006,
+   "s_low": 1.1,
+   "s_high": 1.4,
+   "fallback": false,
+   "sectors": [
+    "5411",
+    "523"
+   ],
+   "need": 0.5947916666666667
+  },
+  {
+   "cat": "Pensions and Social Security",
+   "idx": 0.04301075268817204,
+   "s_low": 0.8,
+   "s_high": 17.8,
+   "fallback": false,
+   "sectors": [
+    "525"
+   ],
+   "need": 0.4
+  },
+  {
+   "cat": "Other lodging",
+   "idx": 0.21428571428571427,
+   "s_low": 0.9,
+   "s_high": 3.3,
+   "fallback": true,
+   "sectors": [
+    "721"
+   ],
+   "need": 0.44583333333333336
+  },
+  {
+   "cat": "Cash contributions",
+   "idx": 0.28846153846153844,
+   "s_low": 1.5,
+   "s_high": 3.7,
+   "fallback": false,
+   "sectors": [
+    "624"
+   ],
+   "need": 0.4916666666666667
+  }
+ ],
+ "sector_need_data": {
+  "111CA": 0.904,
+  "113FF": 0.846,
+  "211": 0.788,
+  "212": 0.773,
+  "213": 0.76,
+  "22": 0.831,
+  "23": 0.782,
+  "321": 0.763,
+  "327": 0.769,
+  "331": 0.749,
+  "332": 0.77,
+  "333": 0.76,
+  "334": 0.783,
+  "335": 0.729,
+  "3361MV": 0.676,
+  "3364OT": 0.812,
+  "337": 0.676,
+  "339": 0.85,
+  "311FT": 0.901,
+  "313TT": 0.711,
+  "315AL": 0.699,
+  "322": 0.779,
+  "323": 0.75,
+  "324": 0.788,
+  "325": 0.816,
+  "326": 0.768,
+  "42": 0.767,
+  "441": 0.591,
+  "445": 0.948,
+  "452": 0.633,
+  "4A0": 0.649,
+  "481": 0.578,
+  "482": 0.786,
+  "483": 0.658,
+  "484": 0.772,
+  "485": 0.652,
+  "486": 0.785,
+  "487OS": 0.731,
+  "493": 0.735,
+  "511": 0.801,
+  "512": 0.781,
+  "513": 0.843,
+  "514": 0.759,
+  "521CI": 0.728,
+  "523": 0.607,
+  "524": 0.777,
+  "525": 0.404,
+  "HS": 0.755,
+  "ORE": 0.717,
+  "532RL": 0.705,
+  "5411": 0.699,
+  "5415": 0.769,
+  "5412OP": 0.762,
+  "55": 0.735,
+  "561": 0.732,
+  "562": 0.755,
+  "61": 0.487,
+  "621": 0.757,
+  "622": 0.755,
+  "623": 0.758,
+  "624": 0.492,
+  "711AS": 0.591,
+  "713": 0.455,
+  "721": 0.546,
+  "722": 0.686,
+  "81": 0.684,
+  "GFGD": 0.9,
+  "GFGN": 0.899,
+  "GFE": 0.733,
+  "GSLG": 0.875,
+  "GSLE": 0.755
+ },
+ "mean_need": 0.7540541409707917,
+ "correlation_with_judged": 0.3545448611936021
+}

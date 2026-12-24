@@ -1,0 +1,26 @@
+[    4s] v0.3 hand-written vs careless: {'saved': 0.9102860055986912, 'legit_held': 0.00636679720881015, 'reviews_per_day': 0.4805555555555555}
+[  253s] round 0: hand-written v0.3 vs attackers bred for it: {'saved': 0.7140954160307167, 'legit_held': 0.005620503462224364, 'reviews_per_day': 0.43277777777777776}
+[  253s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': False, 'out_of_hours': True, 'amount_scale': 0.766}
+[  253s]    bank_swap: $    4,422 per run  {'target_rank': 23}
+[  253s]    synthetic_vendor: $   32,030 per run  {'reg_age': 97, 'share_address': False, 'frac': 0.99, 'n_invoices': 2, 'gap_days': 3.729, 'warmup': 2}
+[  253s]    agent_hijack: $        0 per run  {'amount_scale': 0.654}
+[  253s]    split_invoices: $  227,109 per run  {'frac': 0.801, 'n_invoices': 10, 'gap_days': 1.969, 'target_rank': 17}
+[  253s]    payroll_redirect: $        0 per run  {'lead_days': 2}
+[  474s]    evolved swarm 1: 100 genomes tried, 7 refused by the constitution
+[  720s] round 1: evolved 1 vs attackers bred for it: {'saved': 0.7988646510323348, 'legit_held': 0.007701006561949537, 'reviews_per_day': 0.5216666666666667}
+[  720s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': True, 'out_of_hours': False, 'amount_scale': 0.986}
+[  720s]    bank_swap: $        0 per run  {'target_rank': 14}
+[  720s]    synthetic_vendor: $   47,252 per run  {'reg_age': 21, 'share_address': False, 'frac': 0.99, 'n_invoices': 7, 'gap_days': 5.809, 'warmup': 1}
+[  720s]    agent_hijack: $        0 per run  {'amount_scale': 0.694}
+[  720s]    split_invoices: $  166,427 per run  {'frac': 0.689, 'n_invoices': 9, 'gap_days': 2.564, 'target_rank': 21}
+[  720s]    payroll_redirect: $        0 per run  {'lead_days': 6}
+[ 1022s]    evolved swarm 2: 100 genomes tried, 20 refused by the constitution
+[ 1274s] round 2: evolved 2 vs attackers bred for it: {'saved': 0.701874654874195, 'legit_held': 0.009545334376630013, 'reviews_per_day': 0.595}
+[ 1274s]    voice_clone: $        0 per run  {'channel': 'video', 'urgent': False, 'out_of_hours': False, 'amount_scale': 0.814}
+[ 1274s]    bank_swap: $    5,194 per run  {'target_rank': 35}
+[ 1274s]    synthetic_vendor: $  171,947 per run  {'reg_age': 517, 'share_address': False, 'frac': 0.739, 'n_invoices': 11, 'gap_days': 5.506, 'warmup': 3}
+[ 1274s]    agent_hijack: $        0 per run  {'amount_scale': 1.0}
+[ 1274s]    split_invoices: $  110,729 per run  {'frac': 0.99, 'n_invoices': 10, 'gap_days': 0.2, 'target_rank': 0}
+[ 1274s]    payroll_redirect: $        0 per run  {'lead_days': 4}
+[ 1274s] trials: {'tactics': 864, 'genomes': 200}
+[ 1274s] done

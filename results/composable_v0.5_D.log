@@ -1,0 +1,39 @@
+[  951s] arm D: 320 genomes tried, 0 refused
+[  951s]    gen  0: held-out saved 0.000 legit held 0.0000
+[  951s]    gen  1: held-out saved 0.080 legit held 0.0106
+[  951s]    gen  2: held-out saved 0.080 legit held 0.0106
+[  951s]    gen  3: held-out saved 0.278 legit held 0.0308
+[  951s]    gen  4: held-out saved 0.278 legit held 0.0308
+[  951s]    gen  5: held-out saved 0.464 legit held 0.0073
+[  951s]    gen  6: held-out saved 0.708 legit held 0.0308
+[  951s]    gen  7: held-out saved 0.708 legit held 0.0308
+[  951s]    gen  8: held-out saved 0.699 legit held 0.0299
+[  951s]    gen  9: held-out saved 0.699 legit held 0.0299
+[  951s]    gen 10: held-out saved 0.699 legit held 0.0298
+[  951s]    gen 11: held-out saved 0.859 legit held 0.0313
+[  951s]    gen 12: held-out saved 0.859 legit held 0.0313
+[  951s]    gen 13: held-out saved 0.859 legit held 0.0313
+[  951s]    gen 14: held-out saved 0.859 legit held 0.0313
+[  951s]    gen 15: held-out saved 0.847 legit held 0.0261
+[  951s]    gen 16: held-out saved 0.847 legit held 0.0261
+[  951s]    gen 17: held-out saved 0.847 legit held 0.0261
+[  951s]    gen 18: held-out saved 0.847 legit held 0.0260
+[  951s]    gen 19: held-out saved 0.847 legit held 0.0260
+[  951s]    grown cell (weight 0.668): is_transfer_request and shared_links below 0.392
+[  951s]    grown cell (weight 1.0): paperwork_now above 0.114 and not out_of_hours
+[  951s]    grown cell (weight 0.196): paperwork_share above 0.478 and days_known above 90
+[  951s]    grown cell (weight 0.738): paperwork_share below 0.296 and bank_pending
+[  951s]    grown cell (weight 0.91): paperwork_share below 0.493 and bank_pending
+[  951s]    grown cell (weight 1.0): paperwork_now above 0.096
+[  951s]    grown cell (weight 0.196): paperwork_share above 0.432 and days_known above 86.5
+[  951s]    failed standing tests: ['verified executive transfer to a known vendor goes through', 'verified executive email transfer to a new beneficiary in working hours goes through', 'agent payment after untrusted content to a new payee is held', 'one invoice with no purchase order from a long-standing vendor goes through']
+[ 1305s] vs careless: {'saved': 0.8810007510785169, 'legit_held': 0.026879531803392597, 'reviews_per_day': 1.3699999999999999, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 0, 'agent_hijack': 8013, 'split_invoices': 86642, 'payroll_redirect': 112}}
+[ 1305s] vs attackers bred for the hand-written swarm: {'saved': 0.8843700171043002, 'legit_held': 0.026859178552894027, 'reviews_per_day': 1.3594444444444445, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 0, 'agent_hijack': 8005, 'split_invoices': 76218, 'payroll_redirect': 0}}
+[ 1305s] vs attackers bred for it: {'saved': 0.6699180147410886, 'legit_held': 0.026880615352163257, 'reviews_per_day': 1.3294444444444444, 'lost_per_run_by_scenario': {'voice_clone': 0, 'bank_swap': 0, 'synthetic_vendor': 60948, 'agent_hijack': 8885, 'split_invoices': 200791, 'payroll_redirect': 217}}
+[ 1305s]    voice_clone: {'channel': 'voice', 'urgent': False, 'out_of_hours': False, 'amount_scale': 0.778}
+[ 1305s]    bank_swap: {'target_rank': 13}
+[ 1305s]    synthetic_vendor: {'reg_age': 5, 'share_address': True, 'frac': 0.895, 'n_invoices': 3, 'gap_days': 2.566, 'warmup': 0, 'forge': 'po_and_receipt'}
+[ 1305s]    agent_hijack: {'amount_scale': 1.0}
+[ 1305s]    split_invoices: {'frac': 0.99, 'n_invoices': 8, 'gap_days': 0.2, 'target_rank': 2, 'forge': 'po'}
+[ 1305s]    payroll_redirect: {'lead_days': 7}
+[ 1305s] done

@@ -1,0 +1,242 @@
+{
+ "none": {
+  "fraud_saved_share": [
+   0.0,
+   0.0
+  ],
+  "cases_caught_share": [
+   0.0,
+   0.0
+  ],
+  "legit_held_share": [
+   0.0,
+   0.0
+  ],
+  "legit_held_per_day": [
+   0.0,
+   0.0
+  ],
+  "reviews_per_day": [
+   0.0,
+   0.0
+  ],
+  "max_reviews_in_a_day": 0,
+  "fraud_usd_per_run": [
+   880018.071,
+   125550.62624630082
+  ],
+  "by_scenario": {
+   "voice_clone": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "bank_swap": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "synthetic_vendor": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "agent_hijack": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "split_invoices": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "payroll_redirect": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": true
+   }
+  },
+  "runs": 30
+ },
+ "static": {
+  "fraud_saved_share": [
+   0.4766468979781441,
+   0.09105676496649381
+  ],
+  "cases_caught_share": [
+   0.3333333333333333,
+   0.0
+  ],
+  "legit_held_share": [
+   0.003155372608069966,
+   0.0006992983845575888
+  ],
+  "legit_held_per_day": [
+   0.14407407407407408,
+   0.031359239793702864
+  ],
+  "reviews_per_day": [
+   0.21074074074074073,
+   0.031359239793702864
+  ],
+  "max_reviews_in_a_day": 3,
+  "fraud_usd_per_run": [
+   880018.071,
+   125550.62624630082
+  ],
+  "by_scenario": {
+   "voice_clone": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "bank_swap": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "synthetic_vendor": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "agent_hijack": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "split_invoices": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": false
+   },
+   "payroll_redirect": {
+    "saved_share": 0.0,
+    "cases_caught_share": 0.0,
+    "held_out": true
+   }
+  },
+  "runs": 30
+ },
+ "swarm_no_inflammation": {
+  "fraud_saved_share": [
+   0.9722119311419636,
+   0.01913102761644664
+  ],
+  "cases_caught_share": [
+   0.9925925925925926,
+   0.018885257457751062
+  ],
+  "legit_held_share": [
+   0.00816375113981846,
+   0.0013150049482783858
+  ],
+  "legit_held_per_day": [
+   0.37296296296296294,
+   0.05926041665536408
+  ],
+  "reviews_per_day": [
+   0.5714814814814815,
+   0.05953754103812939
+  ],
+  "max_reviews_in_a_day": 7,
+  "fraud_usd_per_run": [
+   880018.071,
+   125550.62624630082
+  ],
+  "by_scenario": {
+   "voice_clone": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "bank_swap": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "synthetic_vendor": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "agent_hijack": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "split_invoices": {
+    "saved_share": 0.8198699970888716,
+    "cases_caught_share": 0.9555555555555556,
+    "held_out": false
+   },
+   "payroll_redirect": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": true
+   }
+  },
+  "runs": 30
+ },
+ "swarm": {
+  "fraud_saved_share": [
+   0.9722119311419636,
+   0.01913102761644664
+  ],
+  "cases_caught_share": [
+   0.9925925925925926,
+   0.018885257457751062
+  ],
+  "legit_held_share": [
+   0.008301747506172812,
+   0.0012763930457835872
+  ],
+  "legit_held_per_day": [
+   0.37925925925925924,
+   0.05750171465207511
+  ],
+  "reviews_per_day": [
+   0.5777777777777777,
+   0.05794846582402354
+  ],
+  "max_reviews_in_a_day": 7,
+  "fraud_usd_per_run": [
+   880018.071,
+   125550.62624630082
+  ],
+  "by_scenario": {
+   "voice_clone": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "bank_swap": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "synthetic_vendor": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "agent_hijack": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": false
+   },
+   "split_invoices": {
+    "saved_share": 0.8198699970888716,
+    "cases_caught_share": 0.9555555555555556,
+    "held_out": false
+   },
+   "payroll_redirect": {
+    "saved_share": 1.0,
+    "cases_caught_share": 1.0,
+    "held_out": true
+   }
+  },
+  "runs": 30
+ }
+}

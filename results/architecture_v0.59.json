@@ -1,0 +1,65 @@
+{
+ "baseline": {
+  "ratio": 0.6373,
+  "returned_per_person": 53456,
+  "income_return": 0.6229,
+  "use_return": 0.6517,
+  "claim_bn": 27830.2,
+  "pay_under_cap_bn": 12807.3,
+  "of_which_government_bn": 2129.5
+ },
+ "outcome_gaps_closed": {
+  "ratio": 0.6542,
+  "returned_per_person": 54871
+ },
+ "stake_today": {
+  "0.1": {
+   "ratio": 0.6516,
+   "returned_per_person": 54656
+  },
+  "0.25": {
+   "ratio": 0.6731,
+   "returned_per_person": 56456
+  },
+  "0.5": {
+   "ratio": 0.7089,
+   "returned_per_person": 59456
+  },
+  "1.0": {
+   "ratio": 0.7804,
+   "returned_per_person": 65456
+  }
+ },
+ "scenarios": {
+  "0.1": {
+   "pay_moved_bn": 1067.8,
+   "ratio": 0.6208,
+   "returned_per_person": 52069,
+   "lost_per_person": 1388,
+   "stake_to_hold_ratio": 0.105,
+   "ratio_at_full_stake": 0.7785,
+   "with_gaps_closed": 0.6376,
+   "stake_to_hold_with_gaps_closed": 0.0
+  },
+  "0.25": {
+   "pay_moved_bn": 2669.5,
+   "ratio": 0.596,
+   "returned_per_person": 49987,
+   "lost_per_person": 3469,
+   "stake_to_hold_ratio": 0.23,
+   "ratio_at_full_stake": 0.7756,
+   "with_gaps_closed": 0.6128,
+   "stake_to_hold_with_gaps_closed": 0.136
+  },
+  "0.5": {
+   "pay_moved_bn": 5338.9,
+   "ratio": 0.5546,
+   "returned_per_person": 46518,
+   "lost_per_person": 6938,
+   "stake_to_hold_ratio": 0.383,
+   "ratio_at_full_stake": 0.7708,
+   "with_gaps_closed": 0.5715,
+   "stake_to_hold_with_gaps_closed": 0.305
+  }
+ }
+}

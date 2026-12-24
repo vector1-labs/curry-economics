@@ -1,0 +1,744 @@
+{
+ "with_owners_gain": {
+  "claim_bn": 27830.2,
+  "value_returned_bn": 17717.4,
+  "ratio": 0.6366,
+  "value_returned_per_person": 53391,
+  "check_supply_chain": 1.0,
+  "embodied_lowest": [
+   {
+    "sector": "Securities and investments",
+    "claim_per_dollar": 1.26,
+    "returned_per_dollar": 0.51,
+    "embodied_ratio": 0.405,
+    "own_ratio": 0.313,
+    "final_demand_bn": 340.9
+   },
+   {
+    "sector": "Funds and trusts",
+    "claim_per_dollar": 1.172,
+    "returned_per_dollar": 0.508,
+    "embodied_ratio": 0.433,
+    "own_ratio": 0.41,
+    "final_demand_bn": 240.7
+   },
+   {
+    "sector": "Publishing and software",
+    "claim_per_dollar": 1.878,
+    "returned_per_dollar": 0.844,
+    "embodied_ratio": 0.45,
+    "own_ratio": 0.427,
+    "final_demand_bn": 438.2
+   },
+   {
+    "sector": "Banking and credit",
+    "claim_per_dollar": 1.08,
+    "returned_per_dollar": 0.491,
+    "embodied_ratio": 0.455,
+    "own_ratio": 0.423,
+    "final_demand_bn": 528.1
+   },
+   {
+    "sector": "Internet and data services",
+    "claim_per_dollar": 1.556,
+    "returned_per_dollar": 0.712,
+    "embodied_ratio": 0.458,
+    "own_ratio": 0.414,
+    "final_demand_bn": 433.4
+   },
+   {
+    "sector": "Computers and electronics",
+    "claim_per_dollar": 5.715,
+    "returned_per_dollar": 2.648,
+    "embodied_ratio": 0.463,
+    "own_ratio": 0.459,
+    "final_demand_bn": 26.4
+   },
+   {
+    "sector": "Leasing and licensing",
+    "claim_per_dollar": 0.889,
+    "returned_per_dollar": 0.412,
+    "embodied_ratio": 0.463,
+    "own_ratio": 0.341,
+    "final_demand_bn": 142.6
+   },
+   {
+    "sector": "Legal services",
+    "claim_per_dollar": 1.006,
+    "returned_per_dollar": 0.476,
+    "embodied_ratio": 0.473,
+    "own_ratio": 0.453,
+    "final_demand_bn": 159.8
+   },
+   {
+    "sector": "Aircraft, ships, other vehicles",
+    "claim_per_dollar": 1.855,
+    "returned_per_dollar": 0.916,
+    "embodied_ratio": 0.494,
+    "own_ratio": 0.47,
+    "final_demand_bn": 217.6
+   },
+   {
+    "sector": "Real estate",
+    "claim_per_dollar": 0.968,
+    "returned_per_dollar": 0.486,
+    "embodied_ratio": 0.502,
+    "own_ratio": 0.374,
+    "final_demand_bn": 166.7
+   }
+  ],
+  "embodied_highest": [
+   {
+    "sector": "Social assistance",
+    "claim_per_dollar": 0.995,
+    "returned_per_dollar": 0.789,
+    "embodied_ratio": 0.794,
+    "own_ratio": 0.946,
+    "final_demand_bn": 337.3
+   },
+   {
+    "sector": "Federal enterprises",
+    "claim_per_dollar": 0.908,
+    "returned_per_dollar": 0.72,
+    "embodied_ratio": 0.793,
+    "own_ratio": 0.944,
+    "final_demand_bn": 32.7
+   },
+   {
+    "sector": "State and local government",
+    "claim_per_dollar": 0.93,
+    "returned_per_dollar": 0.72,
+    "embodied_ratio": 0.774,
+    "own_ratio": 0.904,
+    "final_demand_bn": 2895.1
+   },
+   {
+    "sector": "Grocery stores",
+    "claim_per_dollar": 0.952,
+    "returned_per_dollar": 0.737,
+    "embodied_ratio": 0.774,
+    "own_ratio": 0.876,
+    "final_demand_bn": 314.6
+   },
+   {
+    "sector": "Education",
+    "claim_per_dollar": 0.971,
+    "returned_per_dollar": 0.74,
+    "embodied_ratio": 0.762,
+    "own_ratio": 0.891,
+    "final_demand_bn": 351.0
+   },
+   {
+    "sector": "Housing (rents)",
+    "claim_per_dollar": 0.768,
+    "returned_per_dollar": 0.58,
+    "embodied_ratio": 0.755,
+    "own_ratio": 0.788,
+    "final_demand_bn": 2896.9
+   },
+   {
+    "sector": "Federal nondefense",
+    "claim_per_dollar": 0.794,
+    "returned_per_dollar": 0.571,
+    "embodied_ratio": 0.72,
+    "own_ratio": 0.872,
+    "final_demand_bn": 540.9
+   },
+   {
+    "sector": "General merchandise stores",
+    "claim_per_dollar": 1.242,
+    "returned_per_dollar": 0.864,
+    "embodied_ratio": 0.696,
+    "own_ratio": 0.744,
+    "final_demand_bn": 292.9
+   },
+   {
+    "sector": "Other services",
+    "claim_per_dollar": 0.994,
+    "returned_per_dollar": 0.684,
+    "embodied_ratio": 0.688,
+    "own_ratio": 0.77,
+    "final_demand_bn": 789.4
+   },
+   {
+    "sector": "Computer systems design",
+    "claim_per_dollar": 0.998,
+    "returned_per_dollar": 0.684,
+    "embodied_ratio": 0.686,
+    "own_ratio": 0.739,
+    "final_demand_bn": 489.3
+   }
+  ],
+  "levy": {
+   "250": {
+    "raised_bn": 250.0,
+    "gain_bn": 98.0,
+    "gain_per_person": 295,
+    "ratio": 0.6401,
+    "sectors": [
+     [
+      "Computers and electronics",
+      250.0
+     ]
+    ]
+   },
+   "500": {
+    "raised_bn": 500.0,
+    "gain_bn": 196.0,
+    "gain_per_person": 591,
+    "ratio": 0.6437,
+    "sectors": [
+     [
+      "Computers and electronics",
+      500.0
+     ]
+    ]
+   },
+   "1000": {
+    "raised_bn": 1000.0,
+    "gain_bn": 392.0,
+    "gain_per_person": 1181,
+    "ratio": 0.6507,
+    "sectors": [
+     [
+      "Internet and data services",
+      276.4
+     ],
+     [
+      "Publishing and software",
+      256.9
+     ],
+     [
+      "Banking and credit",
+      119.3
+     ],
+     [
+      "Securities and investments",
+      94.7
+     ],
+     [
+      "Other retail",
+      46.8
+     ],
+     [
+      "General merchandise stores",
+      45.4
+     ],
+     [
+      "Head offices",
+      31.1
+     ],
+     [
+      "Insurance",
+      21.0
+     ]
+    ]
+   },
+   "ceiling": {
+    "raised_bn": 5642.4,
+    "gain_bn": 1990.9,
+    "gain_per_person": 5999,
+    "ratio": 0.7082,
+    "sectors": [
+     [
+      "Housing (rents)",
+      800.0
+     ],
+     [
+      "Computers and electronics",
+      757.0
+     ],
+     [
+      "Publishing and software",
+      305.1
+     ],
+     [
+      "Banking and credit",
+      304.6
+     ],
+     [
+      "Internet and data services",
+      303.4
+     ],
+     [
+      "Real estate",
+      263.9
+     ],
+     [
+      "Wholesale trade",
+      262.1
+     ],
+     [
+      "Construction",
+      233.3
+     ]
+    ]
+   }
+  },
+  "demand_shift": {
+   "gain_bn": 193.6,
+   "gain_per_person": 583,
+   "change_in_claim_bn": 222.9,
+   "ratio": 0.6385,
+   "moved_bn": 1342.0,
+   "more": [
+    [
+     "State and local government",
+     289.5
+    ],
+    [
+     "Construction",
+     208.1
+    ],
+    [
+     "Wholesale trade",
+     149.7
+    ],
+    [
+     "Restaurants and bars",
+     113.0
+    ],
+    [
+     "Other services",
+     78.9
+    ],
+    [
+     "Computer systems design",
+     48.9
+    ],
+    [
+     "Publishing and software",
+     43.8
+    ],
+    [
+     "Car dealers",
+     43.5
+    ]
+   ],
+   "less": [
+    [
+     "Housing (rents)",
+     -289.7
+    ],
+    [
+     "Outpatient health care",
+     -140.7
+    ],
+    [
+     "Hospitals",
+     -114.3
+    ],
+    [
+     "Other professional services",
+     -82.2
+    ],
+    [
+     "Federal defense",
+     -77.4
+    ],
+    [
+     "Food, drink, tobacco",
+     -70.0
+    ],
+    [
+     "Broadcasting and telecom",
+     -55.0
+    ],
+    [
+     "Federal nondefense",
+     -54.1
+    ]
+   ]
+  },
+  "both_500_and_shift": {
+   "gain_bn": 389.6,
+   "gain_per_person": 1174,
+   "ratio": 0.6455
+  }
+ },
+ "without_owners_gain": {
+  "claim_bn": 23456.8,
+  "value_returned_bn": 16093.7,
+  "ratio": 0.6861,
+  "value_returned_per_person": 48498,
+  "check_supply_chain": 1.0,
+  "embodied_lowest": [
+   {
+    "sector": "Leasing and licensing",
+    "claim_per_dollar": 0.821,
+    "returned_per_dollar": 0.388,
+    "embodied_ratio": 0.473,
+    "own_ratio": 0.341,
+    "final_demand_bn": 142.6
+   },
+   {
+    "sector": "Legal services",
+    "claim_per_dollar": 0.962,
+    "returned_per_dollar": 0.46,
+    "embodied_ratio": 0.478,
+    "own_ratio": 0.453,
+    "final_demand_bn": 159.8
+   },
+   {
+    "sector": "Securities and investments",
+    "claim_per_dollar": 0.912,
+    "returned_per_dollar": 0.447,
+    "embodied_ratio": 0.491,
+    "own_ratio": 0.413,
+    "final_demand_bn": 340.9
+   },
+   {
+    "sector": "Funds and trusts",
+    "claim_per_dollar": 0.896,
+    "returned_per_dollar": 0.445,
+    "embodied_ratio": 0.497,
+    "own_ratio": 0.41,
+    "final_demand_bn": 240.7
+   },
+   {
+    "sector": "Banking and credit",
+    "claim_per_dollar": 0.833,
+    "returned_per_dollar": 0.421,
+    "embodied_ratio": 0.506,
+    "own_ratio": 0.469,
+    "final_demand_bn": 528.1
+   },
+   {
+    "sector": "Real estate",
+    "claim_per_dollar": 0.881,
+    "returned_per_dollar": 0.456,
+    "embodied_ratio": 0.517,
+    "own_ratio": 0.377,
+    "final_demand_bn": 166.7
+   },
+   {
+    "sector": "Refining",
+    "claim_per_dollar": 0.746,
+    "returned_per_dollar": 0.43,
+    "embodied_ratio": 0.576,
+    "own_ratio": 0.45,
+    "final_demand_bn": 315.0
+   },
+   {
+    "sector": "Film and music",
+    "claim_per_dollar": 0.669,
+    "returned_per_dollar": 0.392,
+    "embodied_ratio": 0.586,
+    "own_ratio": 0.584,
+    "final_demand_bn": 84.7
+   },
+   {
+    "sector": "Insurance",
+    "claim_per_dollar": 0.904,
+    "returned_per_dollar": 0.53,
+    "embodied_ratio": 0.587,
+    "own_ratio": 0.583,
+    "final_demand_bn": 451.1
+   },
+   {
+    "sector": "Publishing and software",
+    "claim_per_dollar": 0.775,
+    "returned_per_dollar": 0.458,
+    "embodied_ratio": 0.591,
+    "own_ratio": 0.577,
+    "final_demand_bn": 438.2
+   }
+  ],
+  "embodied_highest": [
+   {
+    "sector": "Federal enterprises",
+    "claim_per_dollar": 0.838,
+    "returned_per_dollar": 0.693,
+    "embodied_ratio": 0.827,
+    "own_ratio": 0.944,
+    "final_demand_bn": 32.7
+   },
+   {
+    "sector": "Social assistance",
+    "claim_per_dollar": 0.926,
+    "returned_per_dollar": 0.763,
+    "embodied_ratio": 0.825,
+    "own_ratio": 0.946,
+    "final_demand_bn": 337.3
+   },
+   {
+    "sector": "State and local government",
+    "claim_per_dollar": 0.852,
+    "returned_per_dollar": 0.69,
+    "embodied_ratio": 0.81,
+    "own_ratio": 0.904,
+    "final_demand_bn": 2895.1
+   },
+   {
+    "sector": "Grocery stores",
+    "claim_per_dollar": 0.883,
+    "returned_per_dollar": 0.708,
+    "embodied_ratio": 0.802,
+    "own_ratio": 0.89,
+    "final_demand_bn": 314.6
+   },
+   {
+    "sector": "General merchandise stores",
+    "claim_per_dollar": 0.884,
+    "returned_per_dollar": 0.707,
+    "embodied_ratio": 0.799,
+    "own_ratio": 0.893,
+    "final_demand_bn": 292.9
+   },
+   {
+    "sector": "Education",
+    "claim_per_dollar": 0.889,
+    "returned_per_dollar": 0.709,
+    "embodied_ratio": 0.798,
+    "own_ratio": 0.891,
+    "final_demand_bn": 351.0
+   },
+   {
+    "sector": "Federal nondefense",
+    "claim_per_dollar": 0.667,
+    "returned_per_dollar": 0.521,
+    "embodied_ratio": 0.781,
+    "own_ratio": 0.872,
+    "final_demand_bn": 540.9
+   },
+   {
+    "sector": "Housing (rents)",
+    "claim_per_dollar": 0.75,
+    "returned_per_dollar": 0.574,
+    "embodied_ratio": 0.765,
+    "own_ratio": 0.788,
+    "final_demand_bn": 2896.9
+   },
+   {
+    "sector": "Computers and electronics",
+    "claim_per_dollar": 0.652,
+    "returned_per_dollar": 0.495,
+    "embodied_ratio": 0.759,
+    "own_ratio": 0.789,
+    "final_demand_bn": 26.4
+   },
+   {
+    "sector": "State and local enterprises",
+    "claim_per_dollar": 0.76,
+    "returned_per_dollar": 0.55,
+    "embodied_ratio": 0.724,
+    "own_ratio": 0.902,
+    "final_demand_bn": 415.4
+   }
+  ],
+  "levy": {
+   "250": {
+    "raised_bn": 250.0,
+    "gain_bn": 97.5,
+    "gain_per_person": 294,
+    "ratio": 0.6903,
+    "sectors": [
+     [
+      "Real estate",
+      250.0
+     ]
+    ]
+   },
+   "500": {
+    "raised_bn": 500.0,
+    "gain_bn": 195.0,
+    "gain_per_person": 588,
+    "ratio": 0.6944,
+    "sectors": [
+     [
+      "Real estate",
+      145.6
+     ],
+     [
+      "Other professional services",
+      120.3
+     ],
+     [
+      "Leasing and licensing",
+      98.7
+     ],
+     [
+      "Administrative services",
+      67.3
+     ],
+     [
+      "Accommodation",
+      30.9
+     ],
+     [
+      "Arts and sports",
+      17.2
+     ],
+     [
+      "Waste management",
+      7.5
+     ],
+     [
+      "Social assistance",
+      5.2
+     ]
+    ]
+   },
+   "1000": {
+    "raised_bn": 1000.0,
+    "gain_bn": 390.0,
+    "gain_per_person": 1175,
+    "ratio": 0.7027,
+    "sectors": [
+     [
+      "Real estate",
+      255.0
+     ],
+     [
+      "Banking and credit",
+      185.3
+     ],
+     [
+      "Other professional services",
+      120.3
+     ],
+     [
+      "Insurance",
+      117.2
+     ],
+     [
+      "Leasing and licensing",
+      98.7
+     ],
+     [
+      "Administrative services",
+      67.3
+     ],
+     [
+      "Broadcasting and telecom",
+      54.2
+     ],
+     [
+      "Accommodation",
+      30.9
+     ]
+    ]
+   },
+   "ceiling": {
+    "raised_bn": 3455.8,
+    "gain_bn": 1133.7,
+    "gain_per_person": 3416,
+    "ratio": 0.7344,
+    "sectors": [
+     [
+      "Housing (rents)",
+      800.0
+     ],
+     [
+      "Real estate",
+      255.0
+     ],
+     [
+      "Wholesale trade",
+      245.4
+     ],
+     [
+      "Construction",
+      211.3
+     ],
+     [
+      "Banking and credit",
+      185.3
+     ],
+     [
+      "Other retail",
+      131.5
+     ],
+     [
+      "Other professional services",
+      120.3
+     ],
+     [
+      "Insurance",
+      117.2
+     ]
+    ]
+   }
+  },
+  "demand_shift": {
+   "gain_bn": 169.5,
+   "gain_per_person": 511,
+   "change_in_claim_bn": 96.2,
+   "ratio": 0.6905,
+   "moved_bn": 1286.0,
+   "more": [
+    [
+     "State and local government",
+     289.5
+    ],
+    [
+     "Construction",
+     208.1
+    ],
+    [
+     "Wholesale trade",
+     149.7
+    ],
+    [
+     "Other retail",
+     138.6
+    ],
+    [
+     "Restaurants and bars",
+     113.0
+    ],
+    [
+     "Other services",
+     78.9
+    ],
+    [
+     "Computer systems design",
+     48.9
+    ],
+    [
+     "Car dealers",
+     43.5
+    ]
+   ],
+   "less": [
+    [
+     "Outpatient health care",
+     -140.7
+    ],
+    [
+     "Hospitals",
+     -114.3
+    ],
+    [
+     "Other professional services",
+     -82.2
+    ],
+    [
+     "Housing (rents)",
+     -77.9
+    ],
+    [
+     "Federal defense",
+     -77.4
+    ],
+    [
+     "Food, drink, tobacco",
+     -70.0
+    ],
+    [
+     "Broadcasting and telecom",
+     -55.0
+    ],
+    [
+     "Federal nondefense",
+     -54.1
+    ]
+   ]
+  },
+  "both_500_and_shift": {
+   "gain_bn": 364.5,
+   "gain_per_person": 1098,
+   "ratio": 0.6988
+  }
+ }
+}

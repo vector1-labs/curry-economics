@@ -1,0 +1,243 @@
+{
+ "central": {
+  "0.1": {
+   "0.5": {
+    "transition_stake": 0.027,
+    "dividend_stake": 0.059,
+    "total_stake": 0.086,
+    "transition_income_bn": 320.3,
+    "dividend_per_person": 2073,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6282,
+    "displaced_m": 12.9,
+    "change": {
+     "displaced, no new work": -38615,
+     "displaced, new work": -5457,
+     "everyone else": 2833
+    }
+   },
+   "0.7": {
+    "transition_stake": 0.038,
+    "dividend_stake": 0.046,
+    "total_stake": 0.085,
+    "transition_income_bn": 448.5,
+    "dividend_per_person": 1633,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6301,
+    "displaced_m": 12.9,
+    "change": {
+     "displaced, no new work": -22477,
+     "displaced, new work": -2582,
+     "everyone else": 2392
+    }
+   },
+   "1.0": {
+    "transition_stake": 0.055,
+    "dividend_stake": 0.028,
+    "total_stake": 0.083,
+    "transition_income_bn": 640.7,
+    "dividend_per_person": 972,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.633,
+    "displaced_m": 12.9,
+    "change": {
+     "displaced, no new work": 1731,
+     "displaced, new work": 1731,
+     "everyone else": 1731
+    }
+   }
+  },
+  "0.25": {
+   "0.5": {
+    "transition_stake": 0.066,
+    "dividend_stake": 0.132,
+    "total_stake": 0.197,
+    "transition_income_bn": 800.8,
+    "dividend_per_person": 4848,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6146,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -34701,
+     "displaced, new work": -1543,
+     "everyone else": 6747
+    }
+   },
+   "0.7": {
+    "transition_stake": 0.092,
+    "dividend_stake": 0.102,
+    "total_stake": 0.194,
+    "transition_income_bn": 1121.2,
+    "dividend_per_person": 3748,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6197,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -19222,
+     "displaced, new work": 673,
+     "everyone else": 5646
+    }
+   },
+   "1.0": {
+    "transition_stake": 0.131,
+    "dividend_stake": 0.057,
+    "total_stake": 0.188,
+    "transition_income_bn": 1601.7,
+    "dividend_per_person": 2097,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6275,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": 3996,
+     "displaced, new work": 3996,
+     "everyone else": 3996
+    }
+   }
+  },
+  "0.5": {
+   "0.5": {
+    "transition_stake": 0.122,
+    "dividend_stake": 0.222,
+    "total_stake": 0.344,
+    "transition_income_bn": 1601.7,
+    "dividend_per_person": 8805,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.5918,
+    "displaced_m": 64.4,
+    "change": {
+     "displaced, no new work": -28845,
+     "displaced, new work": 4313,
+     "everyone else": 12602
+    }
+   },
+   "0.7": {
+    "transition_stake": 0.17,
+    "dividend_stake": 0.167,
+    "total_stake": 0.337,
+    "transition_income_bn": 2242.3,
+    "dividend_per_person": 6607,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6032,
+    "displaced_m": 64.4,
+    "change": {
+     "displaced, no new work": -14465,
+     "displaced, new work": 5430,
+     "everyone else": 10404
+    }
+   },
+   "1.0": {
+    "transition_stake": 0.244,
+    "dividend_stake": 0.083,
+    "total_stake": 0.327,
+    "transition_income_bn": 3203.3,
+    "dividend_per_person": 3309,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6202,
+    "displaced_m": 64.4,
+    "change": {
+     "displaced, no new work": 7106,
+     "displaced, new work": 7106,
+     "everyone else": 7106
+    }
+   }
+  }
+ },
+ "harsh": {
+  "0.25": {
+   "0.5": {
+    "transition_stake": 0.101,
+    "dividend_stake": 0.125,
+    "total_stake": 0.226,
+    "transition_income_bn": 1334.7,
+    "dividend_per_person": 4936,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6149,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -36512,
+     "displaced, new work": -3354,
+     "everyone else": 4936
+    }
+   },
+   "0.7": {
+    "transition_stake": 0.142,
+    "dividend_stake": 0.078,
+    "total_stake": 0.22,
+    "transition_income_bn": 1868.6,
+    "dividend_per_person": 3102,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6232,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -21766,
+     "displaced, new work": -1871,
+     "everyone else": 3102
+    }
+   },
+   "1.0": {
+    "transition_stake": 0.203,
+    "dividend_stake": 0.009,
+    "total_stake": 0.212,
+    "transition_income_bn": 2669.5,
+    "dividend_per_person": 353,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6357,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": 353,
+     "displaced, new work": 353,
+     "everyone else": 353
+    }
+   }
+  }
+ },
+ "kind": {
+  "0.25": {
+   "0.5": {
+    "transition_stake": 0.0,
+    "dividend_stake": 0.167,
+    "total_stake": 0.167,
+    "transition_income_bn": 0.0,
+    "dividend_per_person": 5681,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6097,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -31970,
+     "displaced, new work": 9477,
+     "everyone else": 9477
+    }
+   },
+   "0.7": {
+    "transition_stake": 0.0,
+    "dividend_stake": 0.167,
+    "total_stake": 0.167,
+    "transition_income_bn": 0.0,
+    "dividend_per_person": 5681,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6097,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": -15391,
+     "displaced, new work": 9477,
+     "everyone else": 9477
+    }
+   },
+   "1.0": {
+    "transition_stake": 0.0,
+    "dividend_stake": 0.167,
+    "total_stake": 0.167,
+    "transition_income_bn": 0.0,
+    "dividend_per_person": 5681,
+    "ratio": 0.6373,
+    "ratio_with_transition_income_only": 0.6097,
+    "displaced_m": 32.2,
+    "change": {
+     "displaced, no new work": 9477,
+     "displaced, new work": 9477,
+     "everyone else": 9477
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1113 @@
+{
+ "note": "Judged inputs for the 71 sectors: need n, zero-sum share z, harm h, owner-income share b where set, outcome factor e where evidence exists (Results 34, 36, 41, 42), and the data-based need nd (Result 38). These are assumptions made by hand, kept apart from the measured inputs so they can be reviewed and changed.",
+ "sectors": {
+  "111CA": {
+   "name": "Farms",
+   "short": "Farms",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.817,
+    "b": 0.19,
+    "why": "food; farm runoff and emissions",
+    "nd": 0.904,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "113FF": {
+   "name": "Forestry, fishing, and related activities",
+   "short": "Forestry and fishing",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "timber and fish; depletion",
+    "nd": 0.846
+   }
+  },
+  "211": {
+   "name": "Oil and gas extraction",
+   "short": "Oil and gas extraction",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "energy; climate and air pollution",
+    "nd": 0.788
+   }
+  },
+  "212": {
+   "name": "Mining, except oil and gas",
+   "short": "Mining",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "materials; land and water damage",
+    "nd": 0.773
+   }
+  },
+  "213": {
+   "name": "Support activities for mining",
+   "short": "Mining support",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.1,
+    "b": null,
+    "why": "serves extraction",
+    "nd": 0.76
+   }
+  },
+  "22": {
+   "name": "Utilities",
+   "short": "Utilities",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.373,
+    "b": null,
+    "why": "power, gas, water; emissions",
+    "nd": 0.831,
+    "h0": 0.1,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "23": {
+   "name": "Construction",
+   "short": "Construction",
+   "fam": "Resources, utilities, building",
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "shelter and infrastructure",
+    "nd": 0.782
+   }
+  },
+  "321": {
+   "name": "Wood products",
+   "short": "Wood products",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "building material",
+    "nd": 0.763
+   }
+  },
+  "327": {
+   "name": "Nonmetallic mineral products",
+   "short": "Stone, glass, cement",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.187,
+    "b": null,
+    "why": "building material; cement emissions",
+    "nd": 0.769,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "331": {
+   "name": "Primary metals",
+   "short": "Primary metals",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.06,
+    "b": null,
+    "why": "industrial input; emissions",
+    "nd": 0.749
+   }
+  },
+  "332": {
+   "name": "Fabricated metal products",
+   "short": "Fabricated metals",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "industrial input",
+    "nd": 0.77
+   }
+  },
+  "333": {
+   "name": "Machinery",
+   "short": "Machinery",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "tools and machines",
+    "nd": 0.76
+   }
+  },
+  "334": {
+   "name": "Computer and electronic products",
+   "short": "Computers and electronics",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "computers, devices, medical equipment",
+    "nd": 0.783
+   }
+  },
+  "335": {
+   "name": "Electrical equipment, appliances, and components",
+   "short": "Electrical equipment",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "appliances and power equipment",
+    "nd": 0.729
+   }
+  },
+  "3361MV": {
+   "name": "Motor vehicles, bodies and trailers, and parts",
+   "short": "Motor vehicles",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "mobility; crashes and emissions",
+    "nd": 0.676
+   }
+  },
+  "3364OT": {
+   "name": "Other transportation equipment",
+   "short": "Aircraft, ships, other vehicles",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "aircraft, ships; a large share is weapons",
+    "nd": 0.812
+   }
+  },
+  "337": {
+   "name": "Furniture and related products",
+   "short": "Furniture",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "household goods",
+    "nd": 0.676
+   }
+  },
+  "339": {
+   "name": "Miscellaneous manufacturing",
+   "short": "Other manufacturing",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "includes medical supplies",
+    "nd": 0.85
+   }
+  },
+  "311FT": {
+   "name": "Food and beverage and tobacco products",
+   "short": "Food, drink, tobacco",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "food; tobacco, alcohol and sugar harm",
+    "nd": 0.901
+   }
+  },
+  "313TT": {
+   "name": "Textile mills and textile product mills",
+   "short": "Textiles",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "textiles",
+    "nd": 0.711
+   }
+  },
+  "315AL": {
+   "name": "Apparel and leather and allied products",
+   "short": "Apparel",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "clothing, part fashion",
+    "nd": 0.699
+   }
+  },
+  "322": {
+   "name": "Paper products",
+   "short": "Paper products",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.03,
+    "b": null,
+    "why": "paper and packaging",
+    "nd": 0.779
+   }
+  },
+  "323": {
+   "name": "Printing and related support activities",
+   "short": "Printing",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "printing",
+    "nd": 0.75
+   }
+  },
+  "324": {
+   "name": "Petroleum and coal products",
+   "short": "Refining",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.15,
+    "b": null,
+    "why": "fuel; climate and air pollution",
+    "nd": 0.788
+   }
+  },
+  "325": {
+   "name": "Chemical products",
+   "short": "Chemicals and pharma",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.85,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "medicines and materials; pollution, opioid harm",
+    "nd": 0.816
+   }
+  },
+  "326": {
+   "name": "Plastics and rubber products",
+   "short": "Plastics and rubber",
+   "fam": "Manufacturing",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.04,
+    "b": null,
+    "why": "plastics; waste",
+    "nd": 0.768
+   }
+  },
+  "42": {
+   "name": "Wholesale trade",
+   "short": "Wholesale trade",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "distribution",
+    "nd": 0.767
+   }
+  },
+  "441": {
+   "name": "Motor vehicle and parts dealers",
+   "short": "Car dealers",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.02,
+    "b": null,
+    "why": "vehicle sales",
+    "nd": 0.591
+   }
+  },
+  "445": {
+   "name": "Food and beverage stores",
+   "short": "Grocery stores",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "food retail",
+    "nd": 0.948
+   }
+  },
+  "452": {
+   "name": "General merchandise stores",
+   "short": "General merchandise stores",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "general retail",
+    "nd": 0.633
+   }
+  },
+  "4A0": {
+   "name": "Other retail",
+   "short": "Other retail",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "other retail",
+    "nd": 0.649
+   }
+  },
+  "481": {
+   "name": "Air transportation",
+   "short": "Air transportation",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.65,
+    "z": 0,
+    "h": 0.08,
+    "b": null,
+    "why": "travel; emissions",
+    "nd": 0.578
+   }
+  },
+  "482": {
+   "name": "Rail transportation",
+   "short": "Rail transportation",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.249,
+    "b": null,
+    "why": "freight and passenger rail",
+    "nd": 0.786,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "483": {
+   "name": "Water transportation",
+   "short": "Water transportation",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.555,
+    "b": null,
+    "why": "shipping; emissions",
+    "nd": 0.658,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "484": {
+   "name": "Truck transportation",
+   "short": "Truck transportation",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.8,
+    "z": 0,
+    "h": 0.399,
+    "b": 0.19,
+    "why": "freight; emissions and crashes",
+    "nd": 0.772,
+    "h0": 0.05,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "485": {
+   "name": "Transit and ground passenger transportation",
+   "short": "Transit and ground passenger",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.199,
+    "b": null,
+    "why": "public transit",
+    "nd": 0.652,
+    "h0": 0.01,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "486": {
+   "name": "Pipeline transportation",
+   "short": "Pipelines",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.05,
+    "b": null,
+    "why": "fuel transport; leaks",
+    "nd": 0.785
+   }
+  },
+  "487OS": {
+   "name": "Other transportation and support activities",
+   "short": "Other transport services",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "transport support, couriers",
+    "nd": 0.731
+   }
+  },
+  "493": {
+   "name": "Warehousing and storage",
+   "short": "Warehousing",
+   "fam": "Trade and transport",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "storage",
+    "nd": 0.735
+   }
+  },
+  "511": {
+   "name": "Publishing industries, except internet (includes software)",
+   "short": "Publishing and software",
+   "fam": "Information",
+   "A": {
+    "n": 0.65,
+    "z": 0.1,
+    "h": 0.01,
+    "b": null,
+    "why": "software and publishing; lock-in",
+    "nd": 0.801
+   }
+  },
+  "512": {
+   "name": "Motion picture and sound recording industries",
+   "short": "Film and music",
+   "fam": "Information",
+   "A": {
+    "n": 0.55,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "entertainment",
+    "nd": 0.781
+   }
+  },
+  "513": {
+   "name": "Broadcasting and telecommunications",
+   "short": "Broadcasting and telecom",
+   "fam": "Information",
+   "A": {
+    "n": 0.75,
+    "z": 0.1,
+    "h": 0.02,
+    "b": null,
+    "why": "communications; advertising-funded part",
+    "nd": 0.843
+   }
+  },
+  "514": {
+   "name": "Data processing, internet publishing, and other information services",
+   "short": "Internet and data services",
+   "fam": "Information",
+   "A": {
+    "n": 0.65,
+    "z": 0.2,
+    "h": 0.05,
+    "b": null,
+    "why": "search, social, cloud; advertising and attention capture",
+    "nd": 0.759
+   }
+  },
+  "521CI": {
+   "name": "Federal Reserve banks, credit intermediation, and related activities",
+   "short": "Banking and credit",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.6,
+    "z": 0.632,
+    "h": 0.02,
+    "b": null,
+    "why": "payments and credit are needed; part is fee and spread extraction",
+    "nd": 0.728,
+    "z0": 0.25,
+    "zsrc": "evidence"
+   }
+  },
+  "523": {
+   "name": "Securities, commodity contracts, and investments",
+   "short": "Securities and investments",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.3,
+    "z": 0.608,
+    "h": 0.03,
+    "b": null,
+    "why": "much trading is zero-sum between parties",
+    "nd": 0.607,
+    "z0": 0.5,
+    "zsrc": "part evidence, part judged"
+   }
+  },
+  "524": {
+   "name": "Insurance carriers and related activities",
+   "short": "Insurance",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.7,
+    "z": 0.189,
+    "h": 0.01,
+    "b": null,
+    "why": "risk pooling; part is overhead and claims denial",
+    "nd": 0.777,
+    "z0": 0.2,
+    "zsrc": "evidence"
+   }
+  },
+  "525": {
+   "name": "Funds, trusts, and other financial vehicles",
+   "short": "Funds and trusts",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.4,
+    "z": 0.676,
+    "h": 0.01,
+    "b": null,
+    "why": "asset management fees",
+    "nd": 0.404,
+    "z0": 0.4,
+    "zsrc": "evidence"
+   }
+  },
+  "HS": {
+   "name": "Housing",
+   "short": "Housing (rents)",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": 0.6,
+    "why": "shelter",
+    "nd": 0.755,
+    "e": 0.956
+   }
+  },
+  "ORE": {
+   "name": "Other real estate",
+   "short": "Real estate",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.7,
+    "z": 0.3,
+    "h": 0.01,
+    "b": null,
+    "why": "property services; land rent",
+    "nd": 0.717,
+    "e": 0.806
+   }
+  },
+  "532RL": {
+   "name": "Rental and leasing services and lessors of intangible assets",
+   "short": "Leasing and licensing",
+   "fam": "Finance and property",
+   "A": {
+    "n": 0.5,
+    "z": 0.4,
+    "h": 0.01,
+    "b": null,
+    "why": "rental, and licensing of brands and patents",
+    "nd": 0.705
+   }
+  },
+  "5411": {
+   "name": "Legal services",
+   "short": "Legal services",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.55,
+    "z": 0.35,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "justice is needed; much is adversarial cost",
+    "nd": 0.699
+   }
+  },
+  "5415": {
+   "name": "Computer systems design and related services",
+   "short": "Computer systems design",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.7,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "computer services",
+    "nd": 0.769
+   }
+  },
+  "5412OP": {
+   "name": "Miscellaneous professional, scientific, and technical services",
+   "short": "Other professional services",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.65,
+    "z": 0.15,
+    "h": 0.01,
+    "b": null,
+    "why": "engineering and research, also advertising and consulting",
+    "nd": 0.762
+   }
+  },
+  "55": {
+   "name": "Management of companies and enterprises",
+   "short": "Head offices",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.5,
+    "z": 0.2,
+    "h": 0.01,
+    "b": null,
+    "why": "head offices",
+    "nd": 0.735
+   }
+  },
+  "561": {
+   "name": "Administrative and support services",
+   "short": "Administrative services",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.65,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "staffing, security, cleaning",
+    "nd": 0.732
+   }
+  },
+  "562": {
+   "name": "Waste management and remediation services",
+   "short": "Waste management",
+   "fam": "Professional services",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.87,
+    "b": null,
+    "why": "waste handling",
+    "nd": 0.755,
+    "h0": 0.02,
+    "hsrc": "evidence: air pollution damages over value added, 2014"
+   }
+  },
+  "61": {
+   "name": "Educational services",
+   "short": "Education",
+   "fam": "Health and education",
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "learning",
+    "nd": 0.487,
+    "e": 0.87
+   }
+  },
+  "621": {
+   "name": "Ambulatory health care services",
+   "short": "Outpatient health care",
+   "fam": "Health and education",
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "health care",
+    "nd": 0.757,
+    "e": 0.5
+   }
+  },
+  "622": {
+   "name": "Hospitals",
+   "short": "Hospitals",
+   "fam": "Health and education",
+   "A": {
+    "n": 0.95,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "health care",
+    "nd": 0.755,
+    "e": 0.5
+   }
+  },
+  "623": {
+   "name": "Nursing and residential care facilities",
+   "short": "Nursing and residential care",
+   "fam": "Health and education",
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "care",
+    "nd": 0.758,
+    "e": 0.5
+   }
+  },
+  "624": {
+   "name": "Social assistance",
+   "short": "Social assistance",
+   "fam": "Health and education",
+   "A": {
+    "n": 0.95,
+    "z": 0,
+    "h": 0,
+    "b": null,
+    "why": "social support",
+    "nd": 0.492
+   }
+  },
+  "711AS": {
+   "name": "Performing arts, spectator sports, museums, and related activities",
+   "short": "Arts and sports",
+   "fam": "Leisure and other services",
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "culture and sport",
+    "nd": 0.591
+   }
+  },
+  "713": {
+   "name": "Amusements, gambling, and recreation industries",
+   "short": "Amusement and gambling",
+   "fam": "Leisure and other services",
+   "A": {
+    "n": 0.45,
+    "z": 0.1,
+    "h": 0.1,
+    "b": null,
+    "why": "recreation; gambling harm",
+    "nd": 0.455
+   }
+  },
+  "721": {
+   "name": "Accommodation",
+   "short": "Accommodation",
+   "fam": "Leisure and other services",
+   "A": {
+    "n": 0.6,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "lodging",
+    "nd": 0.546
+   }
+  },
+  "722": {
+   "name": "Food services and drinking places",
+   "short": "Restaurants and bars",
+   "fam": "Leisure and other services",
+   "A": {
+    "n": 0.7,
+    "z": 0,
+    "h": 0.02,
+    "b": 0.19,
+    "why": "meals",
+    "nd": 0.686
+   }
+  },
+  "81": {
+   "name": "Other services, except government",
+   "short": "Other services",
+   "fam": "Leisure and other services",
+   "A": {
+    "n": 0.75,
+    "z": 0,
+    "h": 0.01,
+    "b": 0.19,
+    "why": "repair, personal and civic services",
+    "nd": 0.684
+   }
+  },
+  "GFGD": {
+   "name": "Federal general government (defense)",
+   "short": "Federal defense",
+   "fam": "Government",
+   "A": {
+    "n": 0.6,
+    "z": 0.05,
+    "h": 0.05,
+    "b": null,
+    "why": "defense",
+    "nd": 0.9
+   }
+  },
+  "GFGN": {
+   "name": "Federal general government (nondefense)",
+   "short": "Federal nondefense",
+   "fam": "Government",
+   "A": {
+    "n": 0.85,
+    "z": 0.05,
+    "h": 0.01,
+    "b": null,
+    "why": "federal services",
+    "nd": 0.899
+   }
+  },
+  "GFE": {
+   "name": "Federal government enterprises",
+   "short": "Federal enterprises",
+   "fam": "Government",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.01,
+    "b": null,
+    "why": "postal service and federal utilities",
+    "nd": 0.733
+   }
+  },
+  "GSLG": {
+   "name": "State and local general government",
+   "short": "State and local government",
+   "fam": "Government",
+   "A": {
+    "n": 0.9,
+    "z": 0.03,
+    "h": 0.01,
+    "b": null,
+    "why": "schools, police, roads, public health",
+    "nd": 0.875
+   }
+  },
+  "GSLE": {
+   "name": "State and local government enterprises",
+   "short": "State and local enterprises",
+   "fam": "Government",
+   "A": {
+    "n": 0.9,
+    "z": 0,
+    "h": 0.02,
+    "b": null,
+    "why": "public utilities and transit",
+    "nd": 0.755
+   }
+  }
+ },
+ "evidence": {
+  "funds": {
+   "avg_fee": 0.34,
+   "passive_fee": 0.11,
+   "year": 2024,
+   "source": "Morningstar US Fund Fee Study: asset-weighted average expense ratio, all funds and passive funds",
+   "active_underperform_20y": "about 90% (S&P SPIVA)"
+  },
+  "insurance": {
+   "pc_loss_ratio": 0.712,
+   "pc_year": 2024,
+   "pc_source": "NAIC property and casualty industry report, net loss ratio (losses and loss adjustment expense over net premiums earned)",
+   "health_loss_ratios": [
+    0.85,
+    0.88,
+    0.9,
+    0.91
+   ],
+   "health_year": 2024,
+   "health_source": "KFF, Health Insurer Financial Performance in 2024: simple loss ratios, individual, group, Medicare Advantage, Medicaid managed care",
+   "benchmark_admin": 0.013,
+   "benchmark_source": "Medicare Trustees via KFF: administrative expenses 1.3% of program spending (2021)"
+  },
+  "banking": {
+   "indicator": "World Bank GFDD.EI.01, bank net interest margin (%), 2017 to 2021",
+   "values": {
+    "USA": [
+     3.392,
+     3.53,
+     3.488,
+     3.054,
+     2.775
+    ],
+    "CAN": [
+     1.747,
+     1.725,
+     1.751,
+     1.665,
+     1.587
+    ],
+    "FRA": [
+     0.592,
+     0.478,
+     0.39,
+     0.493,
+     0.522
+    ],
+    "DEU": [
+     0.818,
+     0.751,
+     0.942,
+     1.013,
+     0.958
+    ],
+    "JPN": [
+     0.694,
+     0.625,
+     0.591,
+     0.555,
+     0.542
+    ],
+    "GBR": [
+     1.775,
+     1.548,
+     2.248,
+     1.852,
+     1.837
+    ],
+    "AUS": [
+     1.727,
+     1.655,
+     1.557,
+     1.609,
+     1.673
+    ],
+    "NLD": [
+     1.373,
+     1.304,
+     0.987,
+     1.158,
+     1.058
+    ]
+   },
+   "us_mean": 3.248,
+   "peer_mean": 1.194
+  },
+  "securities": {
+   "advice_share_of_claim": 0.616,
+   "advice_z": 0.676,
+   "brokerage_z_judged": 0.5
+  },
+  "harm_air_pollution": {
+   "source": "Tschofen, Azevedo, Muller, PNAS 2019, 116(40): 19857-19862; 2014 gross external damages over value added",
+   "sector_three_models": {
+    "agriculture": [
+     0.98,
+     0.77,
+     0.7
+    ],
+    "utilities": [
+     0.5,
+     0.31,
+     0.31
+    ],
+    "manufacturing": [
+     0.04,
+     0.02,
+     0.02
+    ],
+    "transportation": [
+     0.22,
+     0.1,
+     0.15
+    ]
+   },
+   "main_model_industry": {
+    "animal": 2.0,
+    "crop": 0.72,
+    "electric": 0.63,
+    "truck": 0.56,
+    "water": 0.78,
+    "rail": 0.35,
+    "transit": 0.28,
+    "waste": 0.87,
+    "nonmetallic": 0.28,
+    "steel": 0.23
+   },
+   "used": {
+    "111CA": 0.817,
+    "22": 0.373,
+    "484": 0.399,
+    "483": 0.555,
+    "482": 0.249,
+    "485": 0.199,
+    "562": 0.87,
+    "327": 0.187
+   }
+  },
+  "real_estate_brokerage_not_applied": {
+   "us": 5.5,
+   "peers": {
+    "Canada": 3,
+    "France": 5,
+    "Germany": 4,
+    "Japan": 6,
+    "United Kingdom": 1.5,
+    "Australia": 2,
+    "Netherlands": 1.5
+   },
+   "year": 2015,
+   "source": "Surefield study as tabled by the Wall Street Journal; France, Germany, Japan values uncertain readings",
+   "share": 0.403,
+   "why_not_applied": "no current published total of US commissions to weight it within the sector"
+  }
+ }
+}

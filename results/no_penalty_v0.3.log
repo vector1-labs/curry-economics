@@ -1,0 +1,5 @@
+[  250s] guarded rep 0: saved 0.956 legit_held 0.0101 reviews/day 0.66 refused 45 failed_tests 0
+[  507s] guarded rep 1: saved 0.952 legit_held 0.0108 reviews/day 0.69 refused 37 failed_tests 0
+[  725s] unguarded rep 0: saved 0.992 legit_held 0.0714 reviews/day 3.45 refused 0 failed_tests 1
+[  940s] unguarded rep 1: saved 0.991 legit_held 0.0921 reviews/day 4.41 refused 0 failed_tests 1
+done
