@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/curry-economics-banner.png" alt="The US economy drawn as 71 sectors orbiting people at the centre: the closer and more golden a sector, the more of its claim it returns" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-0.64.1-blue.svg" alt="Version 0.64.1">
+  <img src="https://img.shields.io/badge/python-3.10+-green.svg" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/license-Apache%202.0%20%7C%20CC%20BY%204.0-lightgrey.svg" alt="Apache 2.0 for code, CC BY 4.0 for writing and results">
+</p>
+
 # Curry Economics: a map of the US economy by how much value each sector returns to people
 
 **Curry Economics: human-first economics. Extending and adapting capitalism for an AI-augmented, post-human-labor world, built for human abundance.** Organizations, systems and AI serve people. Human abundance, plenty of what people need (material goods, time, health, security, capability), is the goal; human return is the principle; the Curry ratio is its measure (value returned to people over value claimed from them); value returned per person is the headline number; Curry Swarm is the engine that maps the economy and searches it.
