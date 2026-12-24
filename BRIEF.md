@@ -342,3 +342,9 @@ The earlier engine note (Claude Doc, version 0.25.0 results) is kept as a dated 
 ## License (24 December 2026, version 0.64.1)
 
 Apache-2.0 for code, CC BY 4.0 for writing and results, copyright Brian James Curry. Repository: github.com/vector1-labs/curry-economics. The author makes the commits.
+
+## Framework, draft 1 (24 December 2026, version 0.65.0)
+
+`docs/FRAMEWORK.md` states the system: measure, uniform stake set yearly by formula to hold the economy-wide ratio, distributed holding, two payments, abundant essentials. Author's choice: the stake is held in a distributed way (personal accounts that cannot be sold, many custodians, no central pool), not in one national fund. Assumptions taken where the author gave no answer, each marked in the document and open to change: the ratio is a system target only and sector ratios are a scoreboard; essentials are met by income plus protected supply, not direct provision; existing taxes and programs stay at the start. No new numbers: every figure is from Results 45, 49 and 55 to 59. Distributed holding is design and is not modeled.
+
+The public demo is live at vector1.ai/demos/curry-economics/. The named-company panel is left out there under the site's no-named-company rule, and the lowest-ten list is headed "Extractive sectors".
