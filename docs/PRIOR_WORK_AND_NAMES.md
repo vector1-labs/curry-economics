@@ -6,6 +6,8 @@ The names appear to be free, and no single earlier work combines the pieces of t
 
 ### Prior use of the names
 
+A later search for "Curry Economic System", the name of the five-part design, also found no use in economics. "Curry System" by itself names compilers for the Curry programming language in computer science, so the full name should not be shortened.
+
 Searches for "Curry ratio" and "Curry Economics" as terms in economics or finance returned nothing: the hits were currency ratios, financial ratios for a UK retailer whose ticker is CURY, and unrelated uses. Neighbouring names do exist. Richard Samans published a book titled Human-Centred Economics that proposes rebuilding macroeconomics around household living standards ([Samans 2024](https://doi.org/10.1007/978-3-031-37435-7)) (not read in full). Keyun Ruan and John Bremen use "human-focused economics" for a model of net societal value in the age of AI, and a 2026 preprint by Ruan, Teubner and Bremen proposes "Flourishing Metrics" and a "Return on Flourishing" as success criteria for AI and post-AGI economic systems ([Ruan 2026](https://arxiv.org/abs/2608.00151)) (not read in full). That last phrase sits close to "human return", and the paper addresses the same question from a conceptual side, so it should be cited and distinguished. "Abundance" is also the name of a current policy movement, and "time prices" of goods in hours of work are an established idea in popular economics; both are from general knowledge and were not searched here.
 
 ## Method

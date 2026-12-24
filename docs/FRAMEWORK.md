@@ -1,14 +1,14 @@
-# Curry Economics: a framework for returning value to people as AI takes over work
+# The Curry Economic System: returning value to people as AI takes over work
 
-Draft 1, 24 December 2026, version 0.65.0. Theoretical work, published for review. Every number comes from the code and results in this repository; design choices that no result settles are marked as choices.
+Draft 1, 24 December 2026, version 0.65.1. Curry Economics is the field and the project; the Curry Economic System is the design set out here. Theoretical work, published for review. Every number comes from the code and results in this repository; design choices that no result settles are marked as choices.
 
 ## The system in one page
 
-Curry Economics keeps capitalism and adds one thing it lacks: a rule that ties what owners gain to what people get back, and that tightens by formula as AI moves income from wages to owners.
+The Curry Economic System keeps capitalism and adds one thing it lacks: a rule that ties what owners gain to what people get back, and that tightens by formula as AI moves income from wages to owners.
 
 Today US sectors claim $27.83 trillion a year and return $17.74 trillion to people, a Curry ratio of 0.637, or $53,456 per person. On a narrower measure that can be tracked over time (state accounts, without owners' gains), the share returned has already fallen, from 0.707 around 1999 to 0.683 around 2023. Wages are the main channel by which value reaches people. If AI takes over a quarter of ordinary pay and nothing else changes, the ratio falls to 0.596.
 
-The framework has five parts. A measure (the Curry ratio). A uniform public stake in owner income, set each year at the level that holds the ratio steady. Distributed holding of that stake in personal accounts, with no central pool. Two payments from it: income for people whose work is displaced, and an equal dividend for everyone. And protection of plentiful supply of the essentials people cannot live without.
+The system has five parts. A measure (the Curry ratio). A uniform public stake in owner income, set each year at the level that holds the ratio steady. Distributed holding of that stake in personal accounts, with no central pool. Two payments from it: income for people whose work is displaced, and an equal dividend for everyone. And protection of plentiful supply of the essentials people cannot live without.
 
 In the central scenario, a stake of 18.8% of owner income covers both payments and leaves every group better off than today by about $4,000 a year.
 

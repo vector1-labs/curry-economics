@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.65.0-blue.svg" alt="Version 0.65.0">
+  <img src="https://img.shields.io/badge/version-0.65.1-blue.svg" alt="Version 0.65.1">
   <img src="https://img.shields.io/badge/python-3.10+-green.svg" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/license-Apache%202.0%20%7C%20CC%20BY%204.0-lightgrey.svg" alt="Apache 2.0 for code, CC BY 4.0 for writing and results">
 </p>
@@ -12,7 +12,7 @@
 
 **Curry Economics: human-first economics. Extending and adapting capitalism for an AI-augmented, post-human-labor world, built for human abundance.** Organizations, systems and AI serve people. Human abundance, plenty of what people need (material goods, time, health, security, capability), is the goal; human return is the principle; the Curry ratio is its measure (value returned to people over value claimed from them); value returned per person is the headline number; Curry Swarm is the engine that maps the economy and searches it.
 
-Version 0.65.0. By Brian James Curry, Vector1 Research, Kansas City. Public US government data plus stated assumptions for the economy; simulation and public research datasets for the engine. No license chosen yet.
+Version 0.65.1. By Brian James Curry, Vector1 Research, Kansas City. Public US government data plus stated assumptions for the economy; simulation and public research datasets for the engine. No license chosen yet.
 
 ## First principles
 
@@ -86,8 +86,8 @@ Raw tables are public and are not in this repository; `BRIEF.md` lists each file
 
 ## Where to read
 
-- **The framework:** [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md) states the proposed system end to end: the measure, a uniform public stake set by formula, distributed holding in personal accounts, transition income and a dividend, and abundant essentials. Start here.
-- **The live map:** [vector1.ai/demos/curry-economics](https://vector1.ai/demos/curry-economics/).
+- **The Curry Economic System:** [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md) states the proposed system end to end: the measure, a uniform public stake set by formula, distributed holding in personal accounts, transition income and a dividend, and abundant essentials. Start here.
+- **On the web:** the system at [vector1.ai/curry-economics](https://vector1.ai/curry-economics) and the live map at [vector1.ai/demos/curry-economics](https://vector1.ai/demos/curry-economics/).
 - **Prior work and names:** [`docs/PRIOR_WORK_AND_NAMES.md`](docs/PRIOR_WORK_AND_NAMES.md).
 - **Part 1, the economy:** Results 25 to 49, in the order they were found. Earlier results in that run (25 to 33) use measures that were later replaced; they are kept because the path matters.
 - **Part 2, the engine:** Curry Swarm, the detectors, amoebas and slime-mold memory, Results 1 to 24, on simulated payments and real security and cartel data.
